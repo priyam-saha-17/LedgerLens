@@ -11,15 +11,14 @@ service hours, for example, are shared within a workspace.
 Repository: `priyam-saha-17/LedgerLens` (private).
 Branch: `main`.
 
-The application lives under `ledgerlens/` in that repository. Create a **new**
-Render Blueprint and set its Blueprint path to
-`ledgerlens/render.yaml`, or create a web service manually:
+The application lives at the repository root. Create a **new**
+Render Blueprint using `render.yaml`, or create a web service manually:
 
 | Setting | Value |
 |---|---|
 | Name | `ledgerlens` (or another new, unused name) |
 | Branch | `main` |
-| Root directory | `ledgerlens` |
+| Root directory | Leave blank (repository root) |
 | Runtime | Docker |
 | Dockerfile | `./Dockerfile` |
 | Docker build context | `.` |

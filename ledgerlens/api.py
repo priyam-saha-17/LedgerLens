@@ -7,11 +7,13 @@ import os
 import base64
 import secrets
 import mimetypes
+import asyncio
 from urllib.parse import quote
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse,Response,JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
+from starlette.concurrency import run_in_threadpool
 from ledgerlens import store
 from ledgerlens.extraction import extract_pdf,extract_structured
 from ledgerlens.classification import CATEGORIES,classify
@@ -20,6 +22,7 @@ from ledgerlens.aml import score as score_aml
 from ledgerlens.currency import resolve_currency
 
 app=FastAPI(title='LedgerLens Level 1',version='0.1.0')
+upload_processing=asyncio.Semaphore(1)
 store.init()
 
 @app.middleware('http')
@@ -134,6 +137,13 @@ async def process_upload(file,account_json,currency,language,country,customer_id
     body=await file.read(30*1024*1024+1)
     if len(body)>30*1024*1024: raise HTTPException(413,'Maximum upload size is 30 MB')
     if not body: raise HTTPException(422,'Empty file')
+    # OCR is synchronous and can take minutes on a small hosted instance.
+    # Keep the event loop available for health checks and serialize model/OCR work.
+    async with upload_processing:
+        return await run_in_threadpool(process_content,file.filename,body,account_json,currency,language,country,customer_id,account_holder_name)
+
+def process_content(filename,body,account_json,currency,language,country,customer_id,account_holder_name=''):
+    suffix=Path(filename).suffix.lower()
     content_hash=hashlib.sha256(body).hexdigest()
     digest=content_hash if customer_id=='UNASSIGNED' else hashlib.sha256((customer_id+'\0'+content_hash).encode()).hexdigest()
     directory=Path(os.environ.get('LEDGERLENS_UPLOAD_DIR','data/uploads')); directory.mkdir(parents=True,exist_ok=True)
@@ -149,7 +159,7 @@ async def process_upload(file,account_json,currency,language,country,customer_id
         metadata.setdefault('ocr_languages',{'ar':'ara+eng','en':'eng','hi':'hin+eng'}.get(language,'ara+eng'))
         d=extract_pdf(target,metadata) if suffix=='.pdf' else extract_structured(target,metadata)
     except Exception as e: raise HTTPException(422,f'Cannot process file: {type(e).__name__}: {e}')
-    d['filename']=Path(file.filename).name;d['id']=digest;d['customer_id']=customer_id
+    d['filename']=Path(filename).name;d['id']=digest;d['customer_id']=customer_id
     if account_holder_name:d['account']['entered_holder_name']=account_holder_name
     for tx in d['transactions']:
         if customer_id!='UNASSIGNED':tx['id']=hashlib.sha256((digest+'\0'+tx['id']).encode()).hexdigest()[:24]

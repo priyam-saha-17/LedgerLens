@@ -51,3 +51,29 @@ def test_only_catalogued_samples_can_be_downloaded(client):
     response=client.get('/api/samples/'+name)
     assert response.status_code==200 and response.content==Path('data/samples',name).read_bytes()
     assert client.get('/api/samples/not-listed.pdf').status_code==404
+
+def test_slow_upload_keeps_event_loop_responsive(monkeypatch):
+    import asyncio
+    import io
+    import threading
+    from fastapi import UploadFile
+    from ledgerlens import api
+
+    async def scenario():
+        entered=asyncio.Event()
+        release=threading.Event()
+        loop=asyncio.get_running_loop()
+        def slow_processing(*args):
+            loop.call_soon_threadsafe(entered.set)
+            release.wait(2)
+            return {'duplicate':False}
+        monkeypatch.setattr(api,'process_content',slow_processing)
+        monkeypatch.setattr(api,'upload_processing',asyncio.Semaphore(1))
+        task=asyncio.create_task(api.process_upload(UploadFile(filename='demo.pdf',file=io.BytesIO(b'demo')),'{}','','auto','','DEMO'))
+        try:
+            await asyncio.wait_for(entered.wait(),1)
+            assert not task.done(), 'Synchronous OCR blocked the request event loop'
+        finally:
+            release.set()
+            await task
+    asyncio.run(scenario())

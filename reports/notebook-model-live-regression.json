@@ -1,0 +1,36 @@
+{
+  "statements": [
+    {
+      "id": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+      "currency": "AED",
+      "scored": 2,
+      "model_version": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f"
+    },
+    {
+      "id": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+      "currency": "AED",
+      "scored": 2,
+      "model_version": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f"
+    },
+    {
+      "id": "c870713b3474c2e9022dd31671b169c5da5da21d529ba1d6d3d48d877e8ea562",
+      "currency": "INR",
+      "scored": 158,
+      "model_version": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f"
+    },
+    {
+      "id": "f5598e6881afa970447dfd1425e719935acfbc3ff3aba5da6e597fd963533080",
+      "currency": "INR",
+      "scored": 160,
+      "model_version": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f"
+    },
+    {
+      "id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "currency": "INR",
+      "scored": 162,
+      "model_version": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f"
+    }
+  ],
+  "incident_repeat_scoring": "passed",
+  "incidents": 45
+}

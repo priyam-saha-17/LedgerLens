@@ -1,0 +1,63 @@
+Encoding all 5,705,821 original training rows for full-data ablations...
+Training onehot_depth8_weight32...
+[0]	validation_0-aucpr:0.06939
+[100]	validation_0-aucpr:0.07056
+[108]	validation_0-aucpr:0.07084
+{"name": "onehot_depth8_weight32", "selection_average_precision": 0.07208415760444857, "selection_roc_auc": 0.7951789433457059, "best_iteration": 48, "max_depth": 8, "scale_pos_weight": 32.0}
+Training onehot_depth12_weight16...
+[0]	validation_0-aucpr:0.06744
+[69]	validation_0-aucpr:0.07095
+{"name": "onehot_depth12_weight16", "selection_average_precision": 0.07200611348365721, "selection_roc_auc": 0.782177448005232, "best_iteration": 9, "max_depth": 12, "scale_pos_weight": 16.0}
+Training onehot_depth8_unweighted...
+[0]	validation_0-aucpr:0.01057
+[100]	validation_0-aucpr:0.07233
+[114]	validation_0-aucpr:0.07196
+{"name": "onehot_depth8_unweighted", "selection_average_precision": 0.07303422244538116, "selection_roc_auc": 0.7950489702282337, "best_iteration": 54, "max_depth": 8, "scale_pos_weight": 1.0}
+Training onehot_depth8_weighted...
+[0]	validation_0-aucpr:0.05804
+[100]	validation_0-aucpr:0.07118
+[110]	validation_0-aucpr:0.07098
+{"name": "onehot_depth8_weighted", "selection_average_precision": 0.07441198712629549, "selection_roc_auc": 0.7894095432942356, "best_iteration": 50, "max_depth": 8, "scale_pos_weight": 991.83469636332}
+{
+  "selected_candidate": "onehot_depth8_weighted",
+  "selection_average_precision": 0.07441198712629549,
+  "threshold": 0.9711941480636597,
+  "test": {
+    "rows": 1898141,
+    "positives": 2136,
+    "positive_rate": 0.0011253115548318065,
+    "accuracy": 0.9989616156017914,
+    "pr_auc_average_precision": 0.09822979533594191,
+    "roc_auc": 0.8098636580303429,
+    "precision": 1.0,
+    "recall": 0.07724719101123595,
+    "f1": 0.14341590612777053,
+    "false_positive_rate": 0.0,
+    "alert_rate": 8.692715662324348e-05,
+    "confusion_matrix": {
+      "tn": 1896005,
+      "fp": 0,
+      "fn": 1971,
+      "tp": 165
+    }
+  },
+  "recall_diagnostic": {
+    "rows": 1898141,
+    "positives": 2136,
+    "positive_rate": 0.0011253115548318065,
+    "accuracy": 0.44719754749515445,
+    "pr_auc_average_precision": 0.09822979533594191,
+    "roc_auc": 0.8098636580303429,
+    "precision": 0.0018164016597857807,
+    "recall": 0.8937265917602997,
+    "f1": 0.003625435018967539,
+    "false_positive_rate": 0.5533055028863321,
+    "alert_rate": 0.5536885826711504,
+    "confusion_matrix": {
+      "tn": 846935,
+      "fp": 1049070,
+      "fn": 227,
+      "tp": 1909
+    }
+  }
+}

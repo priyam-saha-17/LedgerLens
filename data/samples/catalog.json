@@ -1,0 +1,72 @@
+[
+  {
+    "filename": "digital_type1_00001.pdf",
+    "description": "AgamiAI Type 1, sample 1",
+    "source": "AgamiAI/Indian-Bank-Statements public synthetic dataset",
+    "sha256": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+    "bytes": 149533
+  },
+  {
+    "filename": "digital_type2_00001.pdf",
+    "description": "AgamiAI Type 2, sample 1",
+    "source": "AgamiAI/Indian-Bank-Statements public synthetic dataset",
+    "sha256": "299952226bf640e2846bb72503fa1bc59a7cae1d2e4c39b1ea7912fad76795dd",
+    "bytes": 139851
+  },
+  {
+    "filename": "digital_type1_00002.pdf",
+    "description": "AgamiAI Type 1, sample 2",
+    "source": "AgamiAI/Indian-Bank-Statements; downloaded and hash-matched to a locally uploaded sample",
+    "sha256": "f5598e6881afa970447dfd1425e719935acfbc3ff3aba5da6e597fd963533080",
+    "bytes": 149606
+  },
+  {
+    "filename": "digital_type1_00003.pdf",
+    "description": "AgamiAI Type 1, sample 3",
+    "source": "AgamiAI/Indian-Bank-Statements; downloaded and hash-matched to a locally uploaded sample",
+    "sha256": "c870713b3474c2e9022dd31671b169c5da5da21d529ba1d6d3d48d877e8ea562",
+    "bytes": 147211
+  },
+  {
+    "filename": "arabic_aed_digital.pdf",
+    "description": "Synthetic Arabic AED statement: digital",
+    "source": "Generated locally by scripts/make_international_fixtures.py",
+    "sha256": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+    "bytes": 14875
+  },
+  {
+    "filename": "arabic_aed_latin_digits.pdf",
+    "description": "Synthetic Arabic AED statement: latin digits",
+    "source": "Generated locally by scripts/make_international_fixtures.py",
+    "sha256": "eefbd0632b91138b534569a3244ec83f6255941a9b5e296ca1a1e642b789fdb6",
+    "bytes": 14501
+  },
+  {
+    "filename": "arabic_aed_scanned.pdf",
+    "description": "Synthetic Arabic AED statement: scanned",
+    "source": "Generated locally by scripts/make_international_fixtures.py",
+    "sha256": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+    "bytes": 94819
+  },
+  {
+    "filename": "fictional_demo_01.pdf",
+    "description": "Additional fictional demo layout; may require extraction review",
+    "source": "Locally uploaded PDF explicitly marked synthetic and fictional",
+    "sha256": "c3717b76eb69fd8361833b94945e87cb7ec6db5327a503776fb20e38a1d6a289",
+    "bytes": 80972
+  },
+  {
+    "filename": "fictional_demo_02.pdf",
+    "description": "Additional fictional demo layout; may require extraction review",
+    "source": "Locally uploaded PDF explicitly marked synthetic and fictional",
+    "sha256": "b340078dfca5895d21aa3127eeb1fb7c86ad2ecd8187d3b68cab35880db33b5e",
+    "bytes": 76706
+  },
+  {
+    "filename": "structured_example.json",
+    "description": "Structured transaction import example",
+    "source": "Local synthetic example",
+    "sha256": "3547d5670cd9a32d6023415717649048184f9ea6ffb4176c79e8a7d8cf709d16",
+    "bytes": 771
+  }
+]

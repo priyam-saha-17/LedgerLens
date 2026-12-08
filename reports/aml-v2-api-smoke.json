@@ -1,0 +1,6 @@
+{
+  "metrics_serialization": "passed",
+  "model_schema": 2,
+  "rescore_and_incident_idempotency": "passed",
+  "artifact_sha256": "67eb0cdc6a5df2aa79a250fbf29c5aaef93ad2ac9efeed1686f5d2c4a2bc0280"
+}

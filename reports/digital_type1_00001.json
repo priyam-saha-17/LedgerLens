@@ -1,0 +1,5092 @@
+{
+  "id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+  "filename": "digital_type1_00001.pdf",
+  "account": {
+    "bank_name": "Progressive National Bank",
+    "holder": "TRADE LINKS INDIA",
+    "account_number": "78439336112",
+    "currency": "INR",
+    "opening_balance_paise": 5913172,
+    "closing_balance_paise": 2166182,
+    "period_start": "2024-01-01",
+    "period_end": "2024-03-31"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 13,
+      "errors": []
+    },
+    {
+      "page": 2,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 3,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 4,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 5,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 6,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 17,
+      "errors": []
+    }
+  ],
+  "transactions": [
+    {
+      "id": "940da470d40eb97477895f9e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        516.00004,
+        569.4378,
+        538.00004
+      ],
+      "date": "2024-01-01",
+      "timestamp_raw": "01-01-2024 11:30:55",
+      "description": "NEFT Cr-210968206613-ICIC0SF0002-CLOTHING INDUSTRIES LTD--",
+      "debit_paise": 0,
+      "credit_paise": 608663,
+      "balance_paise": 6521835,
+      "reference": "",
+      "raw_cells": [
+        "01-01-2024\n11:30:55",
+        "01 Jan 2024",
+        "",
+        "NEFT Cr-210968206613-ICIC0SF0002-CLOTHING\nINDUSTRIES LTD--",
+        "5749",
+        "",
+        "Rs. 6,086.63",
+        "Rs. 65,218.35"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "0add4d7319472a9e6377715d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        538.00004,
+        569.4378,
+        560.00004
+      ],
+      "date": "2024-01-02",
+      "timestamp_raw": "02-01-2024 12:44:20",
+      "description": "Chq Paid-MICR Inward Clearing-KAUSHIK SAHA-HDFC BANK LTD.",
+      "debit_paise": 2370204,
+      "credit_paise": 0,
+      "balance_paise": 4151631,
+      "reference": "567302",
+      "raw_cells": [
+        "02-01-2024\n12:44:20",
+        "02 Jan 2024",
+        "567302",
+        "Chq Paid-MICR Inward Clearing-KAUSHIK SAHA-HDFC\nBANK LTD.",
+        "3421",
+        "Rs. 23,702.04",
+        "",
+        "Rs. 41,516.31"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1f375fed51971ed12455b087",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        560.00004,
+        569.4378,
+        582.00004
+      ],
+      "date": "2024-01-03",
+      "timestamp_raw": "03-01-2024 13:37:38",
+      "description": "RTGS Dr-CNRBR929510940342-HDFC0004171-BIPLAB CHATTERJEE-/NONE",
+      "debit_paise": 905589,
+      "credit_paise": 0,
+      "balance_paise": 3246042,
+      "reference": "",
+      "raw_cells": [
+        "03-01-2024\n13:37:38",
+        "03 Jan 2024",
+        "",
+        "RTGS Dr-CNRBR929510940342-HDFC0004171-BIPLAB\nCHATTERJEE-/NONE",
+        "5749",
+        "Rs. 9,055.89",
+        "",
+        "Rs. 32,460.42"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b1a188929e00f9594e733ac2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        582.00004,
+        569.4378,
+        604.00004
+      ],
+      "date": "2024-01-04",
+      "timestamp_raw": "04-01-2024 12:04:09",
+      "description": "IMPS Dr-670498159700-SHREYA SENGUPTA",
+      "debit_paise": 217793,
+      "credit_paise": 0,
+      "balance_paise": 3028249,
+      "reference": "",
+      "raw_cells": [
+        "04-01-2024\n12:04:09",
+        "04 Jan 2024",
+        "",
+        "IMPS Dr-670498159700-SHREYA SENGUPTA",
+        "6738",
+        "Rs. 2,177.93",
+        "",
+        "Rs. 30,282.49"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d6c293fd5c0b04cebe79f018",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        604.00004,
+        569.4378,
+        626.00004
+      ],
+      "date": "2024-01-04",
+      "timestamp_raw": "04-01-2024 12:28:35",
+      "description": "CASH-BNA-SELF-PAYEL SAHA",
+      "debit_paise": 0,
+      "credit_paise": 66106,
+      "balance_paise": 3094355,
+      "reference": "",
+      "raw_cells": [
+        "04-01-2024\n12:28:35",
+        "04 Jan 2024",
+        "",
+        "CASH-BNA-SELF-PAYEL SAHA",
+        "6738",
+        "",
+        "Rs. 661.06",
+        "Rs. 30,943.55"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "aab1c26257ae72462f339144",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        626.00004,
+        569.4378,
+        648.00004
+      ],
+      "date": "2024-01-04",
+      "timestamp_raw": "04-01-2024 12:41:19",
+      "description": "CASH-BNA-SELF-ANANYA CHAKRABORTY",
+      "debit_paise": 0,
+      "credit_paise": 178908,
+      "balance_paise": 3273263,
+      "reference": "",
+      "raw_cells": [
+        "04-01-2024\n12:41:19",
+        "04 Jan 2024",
+        "",
+        "CASH-BNA-SELF-ANANYA CHAKRABORTY",
+        "4156",
+        "",
+        "Rs. 1,789.08",
+        "Rs. 32,732.63"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d23c1e23e27455fa7e9ef978",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        648.00004,
+        569.4378,
+        670.00004
+      ],
+      "date": "2024-01-05",
+      "timestamp_raw": "05-01-2024 10:42:14",
+      "description": "IMPS BRN SALARY TRF BY-VITALITY MEDICINES LTD",
+      "debit_paise": 0,
+      "credit_paise": 479506,
+      "balance_paise": 3752769,
+      "reference": "",
+      "raw_cells": [
+        "05-01-2024\n10:42:14",
+        "05 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-VITALITY MEDICINES LTD",
+        "5749",
+        "",
+        "Rs. 4,795.06",
+        "Rs. 37,527.69"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "412893099a05bfeef562261e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        670.00004,
+        569.4378,
+        692.00004
+      ],
+      "date": "2024-01-05",
+      "timestamp_raw": "05-01-2024 13:54:42",
+      "description": "UPI/DR/956616604066/PRIYANKA SENGUPTA/UPI-TRANSFER TO 9097052564",
+      "debit_paise": 65228,
+      "credit_paise": 0,
+      "balance_paise": 3687541,
+      "reference": "",
+      "raw_cells": [
+        "05-01-2024\n13:54:42",
+        "05 Jan 2024",
+        "",
+        "UPI/DR/956616604066/PRIYANKA\nSENGUPTA/UPI-TRANSFER TO 9097052564",
+        "3421",
+        "Rs. 652.28",
+        "",
+        "Rs. 36,875.41"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "c8d738c8cf7824ae48029bf6",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        692.00004,
+        569.4378,
+        714.00004
+      ],
+      "date": "2024-01-05",
+      "timestamp_raw": "05-01-2024 14:57:28",
+      "description": "IMPS BRN SALARY TRF BY-FOUNDATION PROJECTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 121222,
+      "balance_paise": 3808763,
+      "reference": "",
+      "raw_cells": [
+        "05-01-2024\n14:57:28",
+        "05 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-FOUNDATION\nPROJECTS LTD",
+        "6738",
+        "",
+        "Rs. 1,212.22",
+        "Rs. 38,087.63"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f9bc0b06e538b853ecb1dd77",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        714.00004,
+        569.4378,
+        736.00004
+      ],
+      "date": "2024-01-05",
+      "timestamp_raw": "05-01-2024 19:47:11",
+      "description": "IMPS Dr-446289662468-SONALI BOSE",
+      "debit_paise": 40772,
+      "credit_paise": 0,
+      "balance_paise": 3767991,
+      "reference": "",
+      "raw_cells": [
+        "05-01-2024\n19:47:11",
+        "05 Jan 2024",
+        "",
+        "IMPS Dr-446289662468-SONALI BOSE",
+        "5749",
+        "Rs. 407.72",
+        "",
+        "Rs. 37,679.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "6b9b35feef5f16b9cedb4247",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        736.00004,
+        569.4378,
+        758.00004
+      ],
+      "date": "2024-01-06",
+      "timestamp_raw": "06-01-2024 07:16:28",
+      "description": "RTGS Dr-CNRBR368742409288-HDFC0004171-ABHIJI T DAS-/NONE",
+      "debit_paise": 2025380,
+      "credit_paise": 0,
+      "balance_paise": 1742611,
+      "reference": "",
+      "raw_cells": [
+        "06-01-2024\n07:16:28",
+        "06 Jan 2024",
+        "",
+        "RTGS Dr-CNRBR368742409288-HDFC0004171-ABHIJI\nT DAS-/NONE",
+        "4156",
+        "Rs. 20,253.80",
+        "",
+        "Rs. 17,426.11"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "e9ce315775055e7bbd558937",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        758.00004,
+        569.4378,
+        780.00004
+      ],
+      "date": "2024-01-06",
+      "timestamp_raw": "06-01-2024 13:07:11",
+      "description": "IMPS BRN SALARY TRF BY-CREDIT SERVICES LTD",
+      "debit_paise": 0,
+      "credit_paise": 257463,
+      "balance_paise": 2000074,
+      "reference": "",
+      "raw_cells": [
+        "06-01-2024\n13:07:11",
+        "06 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-CREDIT SERVICES LTD",
+        "4156",
+        "",
+        "Rs. 2,574.63",
+        "Rs. 20,000.74"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "20a7e135317401e3d00bfa4b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 1,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        780.00004,
+        569.4378,
+        802.00004
+      ],
+      "date": "2024-01-06",
+      "timestamp_raw": "06-01-2024 16:12:46",
+      "description": "UPI/DR/447951602541/DEBASHIS CHAKRABORTY/UPI-TRANSFER TO 7333183915",
+      "debit_paise": 57124,
+      "credit_paise": 0,
+      "balance_paise": 1942950,
+      "reference": "",
+      "raw_cells": [
+        "06-01-2024\n16:12:46",
+        "06 Jan 2024",
+        "",
+        "UPI/DR/447951602541/DEBASHIS\nCHAKRABORTY/UPI-TRANSFER TO 7333183915",
+        "5749",
+        "Rs. 571.24",
+        "",
+        "Rs. 19,429.50"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "9746f38a498e9902acbf8b98",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        66.00004000000001,
+        569.4378,
+        88.00004000000001
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 14:52:45",
+      "description": "UPI/DR/728341737715/PAYEL BHATTACHARYA/UPI-TRANSFER TO 8557940363",
+      "debit_paise": 51347,
+      "credit_paise": 0,
+      "balance_paise": 1891603,
+      "reference": "",
+      "raw_cells": [
+        "08-01-2024\n14:52:45",
+        "08 Jan 2024",
+        "",
+        "UPI/DR/728341737715/PAYEL\nBHATTACHARYA/UPI-TRANSFER TO 8557940363",
+        "3421",
+        "Rs. 513.47",
+        "",
+        "Rs. 18,916.03"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "791c4ee88bbab3d8ebf666f0",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        88.00004000000001,
+        569.4378,
+        110.00004000000001
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 15:53:04",
+      "description": "IMPS Dr-336203076056-TANMAY GANGULY",
+      "debit_paise": 228752,
+      "credit_paise": 0,
+      "balance_paise": 1662851,
+      "reference": "",
+      "raw_cells": [
+        "08-01-2024\n15:53:04",
+        "08 Jan 2024",
+        "",
+        "IMPS Dr-336203076056-TANMAY GANGULY",
+        "4156",
+        "Rs. 2,287.52",
+        "",
+        "Rs. 16,628.51"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "785b7e4a6a9ec7a456a79129",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        110.00004000000001,
+        569.4378,
+        132.00004
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 16:52:30",
+      "description": "NEFT Cr-947749222922-ICIC0SF0002-SOFTWAVE TECHNOLOGIES--",
+      "debit_paise": 0,
+      "credit_paise": 767595,
+      "balance_paise": 2430446,
+      "reference": "",
+      "raw_cells": [
+        "08-01-2024\n16:52:30",
+        "08 Jan 2024",
+        "",
+        "NEFT Cr-947749222922-ICIC0SF0002-SOFTWAVE\nTECHNOLOGIES--",
+        "5749",
+        "",
+        "Rs. 7,675.95",
+        "Rs. 24,304.46"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "77673a67bd3a3b1736d1ab0a",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        132.00004,
+        569.4378,
+        154.00004
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 17:07:06",
+      "description": "NEFT Cr-851018220366-ICIC0SF0002-DAILY NEEDS LIMITED--",
+      "debit_paise": 0,
+      "credit_paise": 318055,
+      "balance_paise": 2748501,
+      "reference": "",
+      "raw_cells": [
+        "08-01-2024\n17:07:06",
+        "08 Jan 2024",
+        "",
+        "NEFT Cr-851018220366-ICIC0SF0002-DAILY NEEDS\nLIMITED--",
+        "3421",
+        "",
+        "Rs. 3,180.55",
+        "Rs. 27,485.01"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fb13966687ca12c65ca14767",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        154.00004,
+        569.4378,
+        176.00004
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 21:51:37",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), TECHVISION SYSTEMS",
+      "debit_paise": 0,
+      "credit_paise": 320608,
+      "balance_paise": 3069109,
+      "reference": "873579",
+      "raw_cells": [
+        "08-01-2024\n21:51:37",
+        "08 Jan 2024",
+        "873579",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), TECHVISION\nSYSTEMS",
+        "3421",
+        "",
+        "Rs. 3,206.08",
+        "Rs. 30,691.09"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "dbb15d6f627b52f2918e5b99",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        176.00004,
+        569.4378,
+        198.00004
+      ],
+      "date": "2024-01-08",
+      "timestamp_raw": "08-01-2024 21:59:48",
+      "description": "Cash Withdrawal-BIPLAB DUTTA",
+      "debit_paise": 74240,
+      "credit_paise": 0,
+      "balance_paise": 2994869,
+      "reference": "",
+      "raw_cells": [
+        "08-01-2024\n21:59:48",
+        "08 Jan 2024",
+        "",
+        "Cash Withdrawal-BIPLAB DUTTA",
+        "6738",
+        "Rs. 742.40",
+        "",
+        "Rs. 29,948.69"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b3b7208aacf0825999ae8356",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        198.00004,
+        569.4378,
+        220.00004
+      ],
+      "date": "2024-01-09",
+      "timestamp_raw": "09-01-2024 09:30:00",
+      "description": "NEFT Dr-863017303564-UTILITY PAYMENT",
+      "debit_paise": 134760,
+      "credit_paise": 0,
+      "balance_paise": 2038659,
+      "reference": "",
+      "raw_cells": [
+        "09-01-2024\n09:30:00",
+        "09 Jan 2024",
+        "",
+        "NEFT Dr-863017303564-UTILITY PAYMENT",
+        "3421",
+        "Rs. 1,347.60",
+        "",
+        "Rs. 20,386.59"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "57d14905df15816c59873c55",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        220.00004,
+        569.4378,
+        242.00004
+      ],
+      "date": "2024-01-11",
+      "timestamp_raw": "11-01-2024 15:09:37",
+      "description": "NEFT Cr-623097695825-ICIC0SF0002-COMMERCIAL PROPERTIES INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 310369,
+      "balance_paise": 3305238,
+      "reference": "",
+      "raw_cells": [
+        "11-01-2024\n15:09:37",
+        "11 Jan 2024",
+        "",
+        "NEFT Cr-623097695825-ICIC0SF0002-COMMERCIAL\nPROPERTIES INDIA--",
+        "6738",
+        "",
+        "Rs. 3,103.69",
+        "Rs. 33,052.38"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "aa09079d909a3a0b3f0aaa08",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        242.00004,
+        569.4378,
+        264.00004
+      ],
+      "date": "2024-01-11",
+      "timestamp_raw": "11-01-2024 15:58:15",
+      "description": "CASH-BNA-SELF-BIPLAB BHATTACHARYA",
+      "debit_paise": 0,
+      "credit_paise": 137645,
+      "balance_paise": 3442883,
+      "reference": "",
+      "raw_cells": [
+        "11-01-2024\n15:58:15",
+        "11 Jan 2024",
+        "",
+        "CASH-BNA-SELF-BIPLAB BHATTACHARYA",
+        "6738",
+        "",
+        "Rs. 1,376.45",
+        "Rs. 34,428.83"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "798247b02afa6c1e873143ae",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        264.00004,
+        569.4378,
+        286.00004
+      ],
+      "date": "2024-01-11",
+      "timestamp_raw": "11-01-2024 16:07:21",
+      "description": "NEFT Dr-349487998528-HDFC0009038-SOURAV DASGUPTA",
+      "debit_paise": 526764,
+      "credit_paise": 0,
+      "balance_paise": 2916119,
+      "reference": "",
+      "raw_cells": [
+        "11-01-2024\n16:07:21",
+        "11 Jan 2024",
+        "",
+        "NEFT Dr-349487998528-HDFC0009038-SOURAV\nDASGUPTA",
+        "4156",
+        "Rs. 5,267.64",
+        "",
+        "Rs. 29,161.19"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a0e6f8a23d15eb2447f2b322",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        286.00004,
+        569.4378,
+        308.00004
+      ],
+      "date": "2024-01-12",
+      "timestamp_raw": "12-01-2024 09:49:08",
+      "description": "NEFT Dr-857406851540-HDFC0009038-ARIJIT SEN",
+      "debit_paise": 672528,
+      "credit_paise": 0,
+      "balance_paise": 2243591,
+      "reference": "",
+      "raw_cells": [
+        "12-01-2024\n09:49:08",
+        "12 Jan 2024",
+        "",
+        "NEFT Dr-857406851540-HDFC0009038-ARIJIT SEN",
+        "3421",
+        "Rs. 6,725.28",
+        "",
+        "Rs. 22,435.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2f7e5bbc9266b70a13cbf2d7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        308.00004,
+        569.4378,
+        330.00004
+      ],
+      "date": "2024-01-12",
+      "timestamp_raw": "12-01-2024 12:44:59",
+      "description": "Chq Paid-MICR Inward Clearing-RAHUL CHAKRABORTY-HDFC BANK LTD.",
+      "debit_paise": 623358,
+      "credit_paise": 0,
+      "balance_paise": 1620233,
+      "reference": "957010",
+      "raw_cells": [
+        "12-01-2024\n12:44:59",
+        "12 Jan 2024",
+        "957010",
+        "Chq Paid-MICR Inward Clearing-RAHUL\nCHAKRABORTY-HDFC BANK LTD.",
+        "4156",
+        "Rs. 6,233.58",
+        "",
+        "Rs. 16,202.33"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "501872b451830ea64c79ca72",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        330.00004,
+        569.4378,
+        352.00004
+      ],
+      "date": "2024-01-12",
+      "timestamp_raw": "12-01-2024 15:08:59",
+      "description": "Chq Paid-MICR Inward Clearing-ANANYA MAJUMDAR-HDFC BANK LTD.",
+      "debit_paise": 651372,
+      "credit_paise": 0,
+      "balance_paise": 968861,
+      "reference": "126340",
+      "raw_cells": [
+        "12-01-2024\n15:08:59",
+        "12 Jan 2024",
+        "126340",
+        "Chq Paid-MICR Inward Clearing-ANANYA\nMAJUMDAR-HDFC BANK LTD.",
+        "3421",
+        "Rs. 6,513.72",
+        "",
+        "Rs. 9,688.61"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d9fe15c17793a49844f64ab7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 14,
+      "bbox": [
+        25.8378,
+        352.00004,
+        569.4378,
+        374.00004
+      ],
+      "date": "2024-01-12",
+      "timestamp_raw": "12-01-2024 15:56:25",
+      "description": "NEFT Dr-245974395610-HDFC0009038-SUBRATA BOSE",
+      "debit_paise": 332988,
+      "credit_paise": 0,
+      "balance_paise": 635873,
+      "reference": "",
+      "raw_cells": [
+        "12-01-2024\n15:56:25",
+        "12 Jan 2024",
+        "",
+        "NEFT Dr-245974395610-HDFC0009038-SUBRATA\nBOSE",
+        "5749",
+        "Rs. 3,329.88",
+        "",
+        "Rs. 6,358.73"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4fb9f87c2699db7129b4ae3e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 15,
+      "bbox": [
+        25.8378,
+        374.00004,
+        569.4378,
+        396.00004
+      ],
+      "date": "2024-01-13",
+      "timestamp_raw": "13-01-2024 11:11:43",
+      "description": "IMPS Dr-550685841633-RAJIB CHAKRABORTY",
+      "debit_paise": 52374,
+      "credit_paise": 0,
+      "balance_paise": 583499,
+      "reference": "",
+      "raw_cells": [
+        "13-01-2024\n11:11:43",
+        "13 Jan 2024",
+        "",
+        "IMPS Dr-550685841633-RAJIB CHAKRABORTY",
+        "6738",
+        "Rs. 523.74",
+        "",
+        "Rs. 5,834.99"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b3fb1016714e2dbcac54cd01",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 16,
+      "bbox": [
+        25.8378,
+        396.00004,
+        569.4378,
+        418.00004
+      ],
+      "date": "2024-01-13",
+      "timestamp_raw": "13-01-2024 13:13:09",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CREDIT SERVICES LTD",
+      "debit_paise": 0,
+      "credit_paise": 31287,
+      "balance_paise": 614786,
+      "reference": "402358",
+      "raw_cells": [
+        "13-01-2024\n13:13:09",
+        "13 Jan 2024",
+        "402358",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CREDIT\nSERVICES LTD",
+        "4156",
+        "",
+        "Rs. 312.87",
+        "Rs. 6,147.86"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "9845c6463c3cd6f67e4209e9",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 17,
+      "bbox": [
+        25.8378,
+        418.00004,
+        569.4378,
+        440.00004
+      ],
+      "date": "2024-01-13",
+      "timestamp_raw": "13-01-2024 15:12:10",
+      "description": "NEFT Cr-977213384724-ICIC0SF0002-INFOCORE TECHNOLOGIES--",
+      "debit_paise": 0,
+      "credit_paise": 155417,
+      "balance_paise": 770203,
+      "reference": "",
+      "raw_cells": [
+        "13-01-2024\n15:12:10",
+        "13 Jan 2024",
+        "",
+        "NEFT Cr-977213384724-ICIC0SF0002-INFOCORE\nTECHNOLOGIES--",
+        "6738",
+        "",
+        "Rs. 1,554.17",
+        "Rs. 7,702.03"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d4d36cf27ccf6dbcc80deb09",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 18,
+      "bbox": [
+        25.8378,
+        440.00004,
+        569.4378,
+        462.00004
+      ],
+      "date": "2024-01-15",
+      "timestamp_raw": "15-01-2024 13:11:15",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CAPITAL VENTURES INDIA",
+      "debit_paise": 0,
+      "credit_paise": 182818,
+      "balance_paise": 953021,
+      "reference": "715263",
+      "raw_cells": [
+        "15-01-2024\n13:11:15",
+        "15 Jan 2024",
+        "715263",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CAPITAL\nVENTURES INDIA",
+        "3421",
+        "",
+        "Rs. 1,828.18",
+        "Rs. 9,530.21"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "c3c8b6e8c8ea8b021f4f4b97",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 19,
+      "bbox": [
+        25.8378,
+        462.00004,
+        569.4378,
+        484.00004
+      ],
+      "date": "2024-01-16",
+      "timestamp_raw": "16-01-2024 15:13:30",
+      "description": "NEFT Cr-533294388600-ICIC0SF0002-INDUSTRIAL WORKS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 432808,
+      "balance_paise": 1385829,
+      "reference": "",
+      "raw_cells": [
+        "16-01-2024\n15:13:30",
+        "16 Jan 2024",
+        "",
+        "NEFT Cr-533294388600-ICIC0SF0002-INDUSTRIAL\nWORKS INDIA--",
+        "4156",
+        "",
+        "Rs. 4,328.08",
+        "Rs. 13,858.29"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "027df1dbb8e48a8a11926f0d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 20,
+      "bbox": [
+        25.8378,
+        484.00004,
+        569.4378,
+        506.00004
+      ],
+      "date": "2024-01-17",
+      "timestamp_raw": "17-01-2024 17:48:30",
+      "description": "CASH-BNA-SELF-RAHUL SARKAR",
+      "debit_paise": 0,
+      "credit_paise": 115235,
+      "balance_paise": 1501064,
+      "reference": "",
+      "raw_cells": [
+        "17-01-2024\n17:48:30",
+        "17 Jan 2024",
+        "",
+        "CASH-BNA-SELF-RAHUL SARKAR",
+        "6738",
+        "",
+        "Rs. 1,152.35",
+        "Rs. 15,010.64"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "72d7384d7552bb823e39b921",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 21,
+      "bbox": [
+        25.8378,
+        506.00004,
+        569.4378,
+        528.00004
+      ],
+      "date": "2024-01-17",
+      "timestamp_raw": "17-01-2024 21:11:24",
+      "description": "CASH-BNA-SELF-SONALI BISWAS",
+      "debit_paise": 0,
+      "credit_paise": 127923,
+      "balance_paise": 1628987,
+      "reference": "",
+      "raw_cells": [
+        "17-01-2024\n21:11:24",
+        "17 Jan 2024",
+        "",
+        "CASH-BNA-SELF-SONALI BISWAS",
+        "5749",
+        "",
+        "Rs. 1,279.23",
+        "Rs. 16,289.87"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1e41c1b9bdc9c8e0620a4238",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 22,
+      "bbox": [
+        25.8378,
+        528.00004,
+        569.4378,
+        550.00004
+      ],
+      "date": "2024-01-18",
+      "timestamp_raw": "18-01-2024 10:53:12",
+      "description": "IMPS BRN SALARY TRF BY-PHARMACY PRODUCTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 286465,
+      "balance_paise": 1915452,
+      "reference": "",
+      "raw_cells": [
+        "18-01-2024\n10:53:12",
+        "18 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-PHARMACY PRODUCTS\nLTD",
+        "6738",
+        "",
+        "Rs. 2,864.65",
+        "Rs. 19,154.52"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f15b8a6d6e7c642b61ba415f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 23,
+      "bbox": [
+        25.8378,
+        550.00004,
+        569.4378,
+        572.00004
+      ],
+      "date": "2024-01-18",
+      "timestamp_raw": "18-01-2024 11:58:27",
+      "description": "RTGS Dr-CNRBR793975948062-HDFC0004171-PAYEL GHOSH-/NONE",
+      "debit_paise": 825649,
+      "credit_paise": 0,
+      "balance_paise": 1089803,
+      "reference": "",
+      "raw_cells": [
+        "18-01-2024\n11:58:27",
+        "18 Jan 2024",
+        "",
+        "RTGS Dr-CNRBR793975948062-HDFC0004171-PAYEL\nGHOSH-/NONE",
+        "5749",
+        "Rs. 8,256.49",
+        "",
+        "Rs. 10,898.03"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a6d14af369fe3bb6d6a100ac",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 24,
+      "bbox": [
+        25.8378,
+        572.00004,
+        569.4378,
+        594.00004
+      ],
+      "date": "2024-01-18",
+      "timestamp_raw": "18-01-2024 16:47:30",
+      "description": "CASH-BNA-SELF-TAPAS PAUL",
+      "debit_paise": 0,
+      "credit_paise": 21621,
+      "balance_paise": 1111424,
+      "reference": "",
+      "raw_cells": [
+        "18-01-2024\n16:47:30",
+        "18 Jan 2024",
+        "",
+        "CASH-BNA-SELF-TAPAS PAUL",
+        "3421",
+        "",
+        "Rs. 216.21",
+        "Rs. 11,114.24"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "79367059396b236d60fc2f4d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 25,
+      "bbox": [
+        25.8378,
+        594.00004,
+        569.4378,
+        616.00004
+      ],
+      "date": "2024-01-19",
+      "timestamp_raw": "19-01-2024 10:02:14",
+      "description": "Chq Paid-MICR Inward Clearing-DEBASHIS DASGUPTA-HDFC BANK LTD.",
+      "debit_paise": 267773,
+      "credit_paise": 0,
+      "balance_paise": 843651,
+      "reference": "840121",
+      "raw_cells": [
+        "19-01-2024\n10:02:14",
+        "19 Jan 2024",
+        "840121",
+        "Chq Paid-MICR Inward Clearing-DEBASHIS\nDASGUPTA-HDFC BANK LTD.",
+        "6738",
+        "Rs. 2,677.73",
+        "",
+        "Rs. 8,436.51"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "3d7be920b194fdd43459227d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 26,
+      "bbox": [
+        25.8378,
+        616.00004,
+        569.4378,
+        638.00004
+      ],
+      "date": "2024-01-19",
+      "timestamp_raw": "19-01-2024 12:14:02",
+      "description": "NEFT Dr-590187733891-HDFC0009038-AMIT SENGUPTA",
+      "debit_paise": 86679,
+      "credit_paise": 0,
+      "balance_paise": 756972,
+      "reference": "",
+      "raw_cells": [
+        "19-01-2024\n12:14:02",
+        "19 Jan 2024",
+        "",
+        "NEFT Dr-590187733891-HDFC0009038-AMIT\nSENGUPTA",
+        "4156",
+        "Rs. 866.79",
+        "",
+        "Rs. 7,569.72"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4ee7462de37254a205004f62",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 27,
+      "bbox": [
+        25.8378,
+        638.00004,
+        569.4378,
+        660.00004
+      ],
+      "date": "2024-01-20",
+      "timestamp_raw": "20-01-2024 12:01:12",
+      "description": "NEFT Dr-270635188773-HDFC0009038-RIYA GHOSH",
+      "debit_paise": 108771,
+      "credit_paise": 0,
+      "balance_paise": 648201,
+      "reference": "",
+      "raw_cells": [
+        "20-01-2024\n12:01:12",
+        "20 Jan 2024",
+        "",
+        "NEFT Dr-270635188773-HDFC0009038-RIYA GHOSH",
+        "6738",
+        "Rs. 1,087.71",
+        "",
+        "Rs. 6,482.01"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "869b6037b1941c4407030bb9",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 28,
+      "bbox": [
+        25.8378,
+        660.00004,
+        569.4378,
+        682.00004
+      ],
+      "date": "2024-01-20",
+      "timestamp_raw": "20-01-2024 14:18:42",
+      "description": "RTGS Dr-CNRBR163512820044-HDFC0004171-RITAM DAS-/NONE",
+      "debit_paise": 500985,
+      "credit_paise": 0,
+      "balance_paise": 147216,
+      "reference": "",
+      "raw_cells": [
+        "20-01-2024\n14:18:42",
+        "20 Jan 2024",
+        "",
+        "RTGS Dr-CNRBR163512820044-HDFC0004171-RITAM\nDAS-/NONE",
+        "6738",
+        "Rs. 5,009.85",
+        "",
+        "Rs. 1,472.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "747c094c4b810a093c0773d6",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 29,
+      "bbox": [
+        25.8378,
+        682.00004,
+        569.4378,
+        704.00004
+      ],
+      "date": "2024-01-20",
+      "timestamp_raw": "20-01-2024 15:30:00",
+      "description": "NEFT Dr-455142811587-GST PAYMENT-GSTIN 54A8955",
+      "debit_paise": 1047671,
+      "credit_paise": 0,
+      "balance_paise": 990988,
+      "reference": "",
+      "raw_cells": [
+        "20-01-2024\n15:30:00",
+        "20 Jan 2024",
+        "",
+        "NEFT Dr-455142811587-GST PAYMENT-GSTIN\n54A8955",
+        "5749",
+        "Rs. 10,476.71",
+        "",
+        "Rs. 9,909.88"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d61867a0109619b6b789261e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 30,
+      "bbox": [
+        25.8378,
+        704.00004,
+        569.4378,
+        726.00004
+      ],
+      "date": "2024-01-20",
+      "timestamp_raw": "20-01-2024 19:18:07",
+      "description": "NEFT Cr-379809553812-ICIC0SF0002-CURE PHARMACEUTICALS--",
+      "debit_paise": 0,
+      "credit_paise": 97959,
+      "balance_paise": 245175,
+      "reference": "",
+      "raw_cells": [
+        "20-01-2024\n19:18:07",
+        "20 Jan 2024",
+        "",
+        "NEFT Cr-379809553812-ICIC0SF0002-CURE\nPHARMACEUTICALS--",
+        "5749",
+        "",
+        "Rs. 979.59",
+        "Rs. 2,451.75"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1dfd504abc90f98990e2a632",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 31,
+      "bbox": [
+        25.8378,
+        726.00004,
+        569.4378,
+        748.00004
+      ],
+      "date": "2024-01-22",
+      "timestamp_raw": "22-01-2024 13:28:50",
+      "description": "IMPS BRN SALARY TRF BY-ROADWAY INFRATECH",
+      "debit_paise": 0,
+      "credit_paise": 78555,
+      "balance_paise": 323730,
+      "reference": "",
+      "raw_cells": [
+        "22-01-2024\n13:28:50",
+        "22 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-ROADWAY INFRATECH",
+        "3421",
+        "",
+        "Rs. 785.55",
+        "Rs. 3,237.30"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "cc220a46352669235f09fe52",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 32,
+      "bbox": [
+        25.8378,
+        748.00004,
+        569.4378,
+        770.00004
+      ],
+      "date": "2024-01-23",
+      "timestamp_raw": "23-01-2024 17:39:58",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), DAIRY PRODUCTS INDIA",
+      "debit_paise": 0,
+      "credit_paise": 32625,
+      "balance_paise": 356355,
+      "reference": "955072",
+      "raw_cells": [
+        "23-01-2024\n17:39:58",
+        "23 Jan 2024",
+        "955072",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), DAIRY\nPRODUCTS INDIA",
+        "5749",
+        "",
+        "Rs. 326.25",
+        "Rs. 3,563.55"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "3234d98dea46cea0b50ec364",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 2,
+      "row": 33,
+      "bbox": [
+        25.8378,
+        770.00004,
+        569.4378,
+        792.00004
+      ],
+      "date": "2024-01-24",
+      "timestamp_raw": "24-01-2024 07:55:58",
+      "description": "IMPS BRN SALARY TRF BY-CODEBASE SOLUTIONS",
+      "debit_paise": 0,
+      "credit_paise": 71207,
+      "balance_paise": 427562,
+      "reference": "",
+      "raw_cells": [
+        "24-01-2024\n07:55:58",
+        "24 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-CODEBASE SOLUTIONS",
+        "4156",
+        "",
+        "Rs. 712.07",
+        "Rs. 4,275.62"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "bb987ce9ed1803656fac580c",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        66.00004000000001,
+        569.4378,
+        88.00004000000001
+      ],
+      "date": "2024-01-24",
+      "timestamp_raw": "24-01-2024 10:51:40",
+      "description": "NEFT Cr-457834252605-ICIC0SF0002-BRIDGE ENGINEERING CO--",
+      "debit_paise": 0,
+      "credit_paise": 93548,
+      "balance_paise": 521110,
+      "reference": "",
+      "raw_cells": [
+        "24-01-2024\n10:51:40",
+        "24 Jan 2024",
+        "",
+        "NEFT Cr-457834252605-ICIC0SF0002-BRIDGE\nENGINEERING CO--",
+        "6738",
+        "",
+        "Rs. 935.48",
+        "Rs. 5,211.10"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "cd956268b790c0f28b1df135",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        88.00004000000001,
+        569.4378,
+        110.00004000000001
+      ],
+      "date": "2024-01-24",
+      "timestamp_raw": "24-01-2024 12:39:48",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), HOUSING DEVELOPERS CORP",
+      "debit_paise": 0,
+      "credit_paise": 48733,
+      "balance_paise": 569843,
+      "reference": "344189",
+      "raw_cells": [
+        "24-01-2024\n12:39:48",
+        "24 Jan 2024",
+        "344189",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), HOUSING\nDEVELOPERS CORP",
+        "4156",
+        "",
+        "Rs. 487.33",
+        "Rs. 5,698.43"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "44f0a266fe8af2046f4ca344",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        110.00004000000001,
+        569.4378,
+        132.00004
+      ],
+      "date": "2024-01-24",
+      "timestamp_raw": "24-01-2024 14:02:05",
+      "description": "RTGS Cr-ICICR356849853581-ICIC0000011-NETFORG E TECHNOLOGIES--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 783693,
+      "balance_paise": 1353536,
+      "reference": "",
+      "raw_cells": [
+        "24-01-2024\n14:02:05",
+        "24 Jan 2024",
+        "",
+        "RTGS Cr-ICICR356849853581-ICIC0000011-NETFORG\nE TECHNOLOGIES--/URGENT/",
+        "5749",
+        "",
+        "Rs. 7,836.93",
+        "Rs. 13,535.36"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fc2138de9ce95bb8abd53969",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        132.00004,
+        569.4378,
+        154.00004
+      ],
+      "date": "2024-01-24",
+      "timestamp_raw": "24-01-2024 14:23:59",
+      "description": "NEFT Dr-827913570929-HDFC0009038-SWAGATA GUPTA",
+      "debit_paise": 273148,
+      "credit_paise": 0,
+      "balance_paise": 1080388,
+      "reference": "",
+      "raw_cells": [
+        "24-01-2024\n14:23:59",
+        "24 Jan 2024",
+        "",
+        "NEFT Dr-827913570929-HDFC0009038-SWAGATA\nGUPTA",
+        "5749",
+        "Rs. 2,731.48",
+        "",
+        "Rs. 10,803.88"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4195b8bddfdd74846b828b4d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        154.00004,
+        569.4378,
+        176.00004
+      ],
+      "date": "2024-01-25",
+      "timestamp_raw": "25-01-2024 10:19:32",
+      "description": "IMPS BRN SALARY TRF BY-CYBERCRAFT SYSTEMS",
+      "debit_paise": 0,
+      "credit_paise": 16194,
+      "balance_paise": 1096582,
+      "reference": "",
+      "raw_cells": [
+        "25-01-2024\n10:19:32",
+        "25 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-CYBERCRAFT SYSTEMS",
+        "4156",
+        "",
+        "Rs. 161.94",
+        "Rs. 10,965.82"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a090918852e372ee59c774e3",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        176.00004,
+        569.4378,
+        198.00004
+      ],
+      "date": "2024-01-25",
+      "timestamp_raw": "25-01-2024 11:09:39",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), AUTOMOTIVE PARTS CORP",
+      "debit_paise": 0,
+      "credit_paise": 108323,
+      "balance_paise": 1204905,
+      "reference": "574883",
+      "raw_cells": [
+        "25-01-2024\n11:09:39",
+        "25 Jan 2024",
+        "574883",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT),\nAUTOMOTIVE PARTS CORP",
+        "5749",
+        "",
+        "Rs. 1,083.23",
+        "Rs. 12,049.05"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a1ad7a5039788b1531e597e9",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        198.00004,
+        569.4378,
+        220.00004
+      ],
+      "date": "2024-01-25",
+      "timestamp_raw": "25-01-2024 12:52:21",
+      "description": "RTGS Dr-CNRBR273427875612-HDFC0004171-PRIYA NKA CHOWDHURY-/NONE",
+      "debit_paise": 423114,
+      "credit_paise": 0,
+      "balance_paise": 781791,
+      "reference": "",
+      "raw_cells": [
+        "25-01-2024\n12:52:21",
+        "25 Jan 2024",
+        "",
+        "RTGS Dr-CNRBR273427875612-HDFC0004171-PRIYA\nNKA CHOWDHURY-/NONE",
+        "4156",
+        "Rs. 4,231.14",
+        "",
+        "Rs. 7,817.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "0b03b91ed6095cb6c5a7b8f8",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        220.00004,
+        569.4378,
+        242.00004
+      ],
+      "date": "2024-01-25",
+      "timestamp_raw": "25-01-2024 13:06:48",
+      "description": "UPI/CR/650834173112/SHREYA DUTTA/SENT-TRANSFER FROM 8522417469",
+      "debit_paise": 0,
+      "credit_paise": 29782,
+      "balance_paise": 811573,
+      "reference": "",
+      "raw_cells": [
+        "25-01-2024\n13:06:48",
+        "25 Jan 2024",
+        "",
+        "UPI/CR/650834173112/SHREYA\nDUTTA/SENT-TRANSFER FROM 8522417469",
+        "5749",
+        "",
+        "Rs. 297.82",
+        "Rs. 8,115.73"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "c8d6ffcc895435c90ae03bed",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        242.00004,
+        569.4378,
+        264.00004
+      ],
+      "date": "2024-01-27",
+      "timestamp_raw": "27-01-2024 16:59:54",
+      "description": "NEFT Cr-328504307889-ICIC0SF0002-VITALITY MEDICINES LTD--",
+      "debit_paise": 0,
+      "credit_paise": 294762,
+      "balance_paise": 1106335,
+      "reference": "",
+      "raw_cells": [
+        "27-01-2024\n16:59:54",
+        "27 Jan 2024",
+        "",
+        "NEFT Cr-328504307889-ICIC0SF0002-VITALITY\nMEDICINES LTD--",
+        "6738",
+        "",
+        "Rs. 2,947.62",
+        "Rs. 11,063.35"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d80c8e04180724f4da6b9a5b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        264.00004,
+        569.4378,
+        286.00004
+      ],
+      "date": "2024-01-29",
+      "timestamp_raw": "29-01-2024 10:16:19",
+      "description": "UPI/CR/544906412821/TANMAY GUPTA/SENT-TRANSFER FROM 8845256710",
+      "debit_paise": 0,
+      "credit_paise": 35370,
+      "balance_paise": 1141705,
+      "reference": "",
+      "raw_cells": [
+        "29-01-2024\n10:16:19",
+        "29 Jan 2024",
+        "",
+        "UPI/CR/544906412821/TANMAY\nGUPTA/SENT-TRANSFER FROM 8845256710",
+        "6738",
+        "",
+        "Rs. 353.70",
+        "Rs. 11,417.05"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "ee43fd976e692399ad942522",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        286.00004,
+        569.4378,
+        308.00004
+      ],
+      "date": "2024-01-29",
+      "timestamp_raw": "29-01-2024 19:49:53",
+      "description": "NEFT Cr-123815374689-ICIC0SF0002-WELLNESS BRANDS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 322677,
+      "balance_paise": 1464382,
+      "reference": "",
+      "raw_cells": [
+        "29-01-2024\n19:49:53",
+        "29 Jan 2024",
+        "",
+        "NEFT Cr-123815374689-ICIC0SF0002-WELLNESS\nBRANDS INDIA--",
+        "5749",
+        "",
+        "Rs. 3,226.77",
+        "Rs. 14,643.82"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "05d4679934936fa1a3e99e30",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        308.00004,
+        569.4378,
+        330.00004
+      ],
+      "date": "2024-01-30",
+      "timestamp_raw": "30-01-2024 14:57:24",
+      "description": "IMPS BRN SALARY TRF BY-DAIRY PRODUCTS INDIA",
+      "debit_paise": 0,
+      "credit_paise": 205648,
+      "balance_paise": 1670030,
+      "reference": "",
+      "raw_cells": [
+        "30-01-2024\n14:57:24",
+        "30 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-DAIRY PRODUCTS INDIA",
+        "4156",
+        "",
+        "Rs. 2,056.48",
+        "Rs. 16,700.30"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "707670091d4f84aa8b270631",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        330.00004,
+        569.4378,
+        352.00004
+      ],
+      "date": "2024-01-30",
+      "timestamp_raw": "30-01-2024 18:52:00",
+      "description": "UPI/CR/775180999565/AMIT SAHA/SENT-TRANSFER FROM 8731919656",
+      "debit_paise": 0,
+      "credit_paise": 40124,
+      "balance_paise": 1710154,
+      "reference": "",
+      "raw_cells": [
+        "30-01-2024\n18:52:00",
+        "30 Jan 2024",
+        "",
+        "UPI/CR/775180999565/AMIT SAHA/SENT-TRANSFER\nFROM 8731919656",
+        "4156",
+        "",
+        "Rs. 401.24",
+        "Rs. 17,101.54"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "631cbebff33841e928627dea",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 14,
+      "bbox": [
+        25.8378,
+        352.00004,
+        569.4378,
+        374.00004
+      ],
+      "date": "2024-01-30",
+      "timestamp_raw": "30-01-2024 19:31:54",
+      "description": "CASH-BNA-SELF-SWAGATA BANERJEE",
+      "debit_paise": 0,
+      "credit_paise": 81921,
+      "balance_paise": 1792075,
+      "reference": "",
+      "raw_cells": [
+        "30-01-2024\n19:31:54",
+        "30 Jan 2024",
+        "",
+        "CASH-BNA-SELF-SWAGATA BANERJEE",
+        "3421",
+        "",
+        "Rs. 819.21",
+        "Rs. 17,920.75"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2285545c5456c1459aed76c5",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 15,
+      "bbox": [
+        25.8378,
+        374.00004,
+        569.4378,
+        396.00004
+      ],
+      "date": "2024-01-31",
+      "timestamp_raw": "31-01-2024 10:16:19",
+      "description": "REVERSAL-UPI/CR/544906412821/TANMAY GUPTA/SENT-TRANSFER FRO",
+      "debit_paise": 35370,
+      "credit_paise": 0,
+      "balance_paise": 2130812,
+      "reference": "",
+      "raw_cells": [
+        "31-01-2024\n10:16:19",
+        "31 Jan 2024",
+        "",
+        "REVERSAL-UPI/CR/544906412821/TANMAY\nGUPTA/SENT-TRANSFER FRO",
+        "6738",
+        "Rs. 353.70",
+        "",
+        "Rs. 21,308.12"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b9e028885eee93025d846d02",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 16,
+      "bbox": [
+        25.8378,
+        396.00004,
+        569.4378,
+        418.00004
+      ],
+      "date": "2024-01-31",
+      "timestamp_raw": "31-01-2024 10:31:48",
+      "description": "UPI/DR/503125953079/KAUSHIK ROY/UPI-TRANSFER TO 9790400869",
+      "debit_paise": 39636,
+      "credit_paise": 0,
+      "balance_paise": 1752439,
+      "reference": "",
+      "raw_cells": [
+        "31-01-2024\n10:31:48",
+        "31 Jan 2024",
+        "",
+        "UPI/DR/503125953079/KAUSHIK ROY/UPI-TRANSFER\nTO 9790400869",
+        "6738",
+        "Rs. 396.36",
+        "",
+        "Rs. 17,524.39"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b5574ad3656fba4e0f318c16",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 17,
+      "bbox": [
+        25.8378,
+        418.00004,
+        569.4378,
+        440.00004
+      ],
+      "date": "2024-01-31",
+      "timestamp_raw": "31-01-2024 21:00:29",
+      "description": "IMPS BRN SALARY TRF BY-CODEBASE SOLUTIONS",
+      "debit_paise": 0,
+      "credit_paise": 224664,
+      "balance_paise": 1977103,
+      "reference": "",
+      "raw_cells": [
+        "31-01-2024\n21:00:29",
+        "31 Jan 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-CODEBASE SOLUTIONS",
+        "6738",
+        "",
+        "Rs. 2,246.64",
+        "Rs. 19,771.03"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "424944d4ee2f08fb77327346",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 18,
+      "bbox": [
+        25.8378,
+        440.00004,
+        569.4378,
+        462.00004
+      ],
+      "date": "2024-02-01",
+      "timestamp_raw": "01-02-2024 11:30:23",
+      "description": "IMPS Dr-942009840782-RITAM GANGULY",
+      "debit_paise": 128887,
+      "credit_paise": 0,
+      "balance_paise": 1848216,
+      "reference": "",
+      "raw_cells": [
+        "01-02-2024\n11:30:23",
+        "01 Feb 2024",
+        "",
+        "IMPS Dr-942009840782-RITAM GANGULY",
+        "4156",
+        "Rs. 1,288.87",
+        "",
+        "Rs. 18,482.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4f778b4c3d1414fd49276dcb",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 19,
+      "bbox": [
+        25.8378,
+        462.00004,
+        569.4378,
+        484.00004
+      ],
+      "date": "2024-02-02",
+      "timestamp_raw": "02-02-2024 12:05:41",
+      "description": "ATM WDL-ATM CASH 65498",
+      "debit_paise": 948292,
+      "credit_paise": 0,
+      "balance_paise": 899924,
+      "reference": "",
+      "raw_cells": [
+        "02-02-2024\n12:05:41",
+        "02 Feb 2024",
+        "",
+        "ATM WDL-ATM CASH 65498",
+        "5749",
+        "Rs. 9,482.92",
+        "",
+        "Rs. 8,999.24"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "5bfa5213030f786ed3823150",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 20,
+      "bbox": [
+        25.8378,
+        484.00004,
+        569.4378,
+        506.00004
+      ],
+      "date": "2024-02-03",
+      "timestamp_raw": "03-02-2024 11:39:07",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), DIGITAL SOLUTIONS INDIA",
+      "debit_paise": 0,
+      "credit_paise": 152004,
+      "balance_paise": 1051928,
+      "reference": "689437",
+      "raw_cells": [
+        "03-02-2024\n11:39:07",
+        "03 Feb 2024",
+        "689437",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), DIGITAL\nSOLUTIONS INDIA",
+        "6738",
+        "",
+        "Rs. 1,520.04",
+        "Rs. 10,519.28"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2220cbbcec8b1fdf3a16a3fc",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 21,
+      "bbox": [
+        25.8378,
+        506.00004,
+        569.4378,
+        528.00004
+      ],
+      "date": "2024-02-03",
+      "timestamp_raw": "03-02-2024 12:43:03",
+      "description": "RTGS Cr-ICICR751136129026-ICIC0000011-NETPULS E SYSTEMS--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 2041663,
+      "balance_paise": 3093591,
+      "reference": "",
+      "raw_cells": [
+        "03-02-2024\n12:43:03",
+        "03 Feb 2024",
+        "",
+        "RTGS Cr-ICICR751136129026-ICIC0000011-NETPULS\nE SYSTEMS--/URGENT/",
+        "6738",
+        "",
+        "Rs. 20,416.63",
+        "Rs. 30,935.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f1e797f8bca2ccc016eb5511",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 22,
+      "bbox": [
+        25.8378,
+        528.00004,
+        569.4378,
+        550.00004
+      ],
+      "date": "2024-02-03",
+      "timestamp_raw": "03-02-2024 16:34:37",
+      "description": "ATM WDL-ATM CASH 76619",
+      "debit_paise": 1242735,
+      "credit_paise": 0,
+      "balance_paise": 1850856,
+      "reference": "",
+      "raw_cells": [
+        "03-02-2024\n16:34:37",
+        "03 Feb 2024",
+        "",
+        "ATM WDL-ATM CASH 76619",
+        "6738",
+        "Rs. 12,427.35",
+        "",
+        "Rs. 18,508.56"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "6da7c26955b53c3faf8fddfd",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 23,
+      "bbox": [
+        25.8378,
+        550.00004,
+        569.4378,
+        572.00004
+      ],
+      "date": "2024-02-05",
+      "timestamp_raw": "05-02-2024 16:02:16",
+      "description": "UPI/CR/213102212480/ARPITA CHATTERJEE/SENT-TRANSFER FROM 7768799544",
+      "debit_paise": 0,
+      "credit_paise": 37891,
+      "balance_paise": 1888747,
+      "reference": "",
+      "raw_cells": [
+        "05-02-2024\n16:02:16",
+        "05 Feb 2024",
+        "",
+        "UPI/CR/213102212480/ARPITA\nCHATTERJEE/SENT-TRANSFER FROM 7768799544",
+        "6738",
+        "",
+        "Rs. 378.91",
+        "Rs. 18,887.47"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "489b42b78d5209961005f913",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 24,
+      "bbox": [
+        25.8378,
+        572.00004,
+        569.4378,
+        594.00004
+      ],
+      "date": "2024-02-05",
+      "timestamp_raw": "05-02-2024 16:13:02",
+      "description": "IMPS Dr-744362921769-BIPLAB BANERJEE",
+      "debit_paise": 252373,
+      "credit_paise": 0,
+      "balance_paise": 1636374,
+      "reference": "",
+      "raw_cells": [
+        "05-02-2024\n16:13:02",
+        "05 Feb 2024",
+        "",
+        "IMPS Dr-744362921769-BIPLAB BANERJEE",
+        "6738",
+        "Rs. 2,523.73",
+        "",
+        "Rs. 16,363.74"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "5be960c14ada6ed1cbd972cc",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 25,
+      "bbox": [
+        25.8378,
+        594.00004,
+        569.4378,
+        616.00004
+      ],
+      "date": "2024-02-05",
+      "timestamp_raw": "05-02-2024 17:38:51",
+      "description": "Chq Paid-MICR Inward Clearing-RAHUL CHOWDHURY-HDFC BANK LTD.",
+      "debit_paise": 746574,
+      "credit_paise": 0,
+      "balance_paise": 889800,
+      "reference": "251839",
+      "raw_cells": [
+        "05-02-2024\n17:38:51",
+        "05 Feb 2024",
+        "251839",
+        "Chq Paid-MICR Inward Clearing-RAHUL\nCHOWDHURY-HDFC BANK LTD.",
+        "4156",
+        "Rs. 7,465.74",
+        "",
+        "Rs. 8,898.00"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1b358b204b67534bb1833b05",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 26,
+      "bbox": [
+        25.8378,
+        616.00004,
+        569.4378,
+        638.00004
+      ],
+      "date": "2024-02-05",
+      "timestamp_raw": "05-02-2024 21:02:07",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), FINANCE SOLUTIONS INDIA",
+      "debit_paise": 0,
+      "credit_paise": 58389,
+      "balance_paise": 948189,
+      "reference": "893227",
+      "raw_cells": [
+        "05-02-2024\n21:02:07",
+        "05 Feb 2024",
+        "893227",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), FINANCE\nSOLUTIONS INDIA",
+        "6738",
+        "",
+        "Rs. 583.89",
+        "Rs. 9,481.89"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2e17b33e83c4176dcef05fdc",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 27,
+      "bbox": [
+        25.8378,
+        638.00004,
+        569.4378,
+        660.00004
+      ],
+      "date": "2024-02-07",
+      "timestamp_raw": "07-02-2024 14:48:32",
+      "description": "RTGS Dr-CNRBR469171147220-HDFC0004171-SUBRA TA SARKAR-/NONE",
+      "debit_paise": 694461,
+      "credit_paise": 0,
+      "balance_paise": 253728,
+      "reference": "",
+      "raw_cells": [
+        "07-02-2024\n14:48:32",
+        "07 Feb 2024",
+        "",
+        "RTGS Dr-CNRBR469171147220-HDFC0004171-SUBRA\nTA SARKAR-/NONE",
+        "4156",
+        "Rs. 6,944.61",
+        "",
+        "Rs. 2,537.28"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fdfe2a72203e6a225924a60f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 28,
+      "bbox": [
+        25.8378,
+        660.00004,
+        569.4378,
+        682.00004
+      ],
+      "date": "2024-02-08",
+      "timestamp_raw": "08-02-2024 15:26:03",
+      "description": "NEFT Cr-901235775423-ICIC0SF0002-COMMERCIAL PROPERTIES INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 30274,
+      "balance_paise": 284002,
+      "reference": "",
+      "raw_cells": [
+        "08-02-2024\n15:26:03",
+        "08 Feb 2024",
+        "",
+        "NEFT Cr-901235775423-ICIC0SF0002-COMMERCIAL\nPROPERTIES INDIA--",
+        "4156",
+        "",
+        "Rs. 302.74",
+        "Rs. 2,840.02"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1ccdc63a7be0f1d24c1eb5fb",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 29,
+      "bbox": [
+        25.8378,
+        682.00004,
+        569.4378,
+        704.00004
+      ],
+      "date": "2024-02-09",
+      "timestamp_raw": "09-02-2024 09:30:00",
+      "description": "NEFT Dr-731359724204-UTILITY PAYMENT",
+      "debit_paise": 335268,
+      "credit_paise": 0,
+      "balance_paise": 655720,
+      "reference": "",
+      "raw_cells": [
+        "09-02-2024\n09:30:00",
+        "09 Feb 2024",
+        "",
+        "NEFT Dr-731359724204-UTILITY PAYMENT",
+        "3421",
+        "Rs. 3,352.68",
+        "",
+        "Rs. 6,557.20"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "017fc7e649f5f377ebe30ad2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 30,
+      "bbox": [
+        25.8378,
+        704.00004,
+        569.4378,
+        726.00004
+      ],
+      "date": "2024-02-09",
+      "timestamp_raw": "09-02-2024 21:11:45",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), BUILDING SOLUTIONS LTD",
+      "debit_paise": 0,
+      "credit_paise": 43209,
+      "balance_paise": 327211,
+      "reference": "502108",
+      "raw_cells": [
+        "09-02-2024\n21:11:45",
+        "09 Feb 2024",
+        "502108",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), BUILDING\nSOLUTIONS LTD",
+        "6738",
+        "",
+        "Rs. 432.09",
+        "Rs. 3,272.11"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b373b0ce3b65214edf95c4e7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 31,
+      "bbox": [
+        25.8378,
+        726.00004,
+        569.4378,
+        748.00004
+      ],
+      "date": "2024-02-10",
+      "timestamp_raw": "10-02-2024 13:24:24",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CONCRETE STRUCTURES LTD",
+      "debit_paise": 0,
+      "credit_paise": 85356,
+      "balance_paise": 412567,
+      "reference": "329288",
+      "raw_cells": [
+        "10-02-2024\n13:24:24",
+        "10 Feb 2024",
+        "329288",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), CONCRETE\nSTRUCTURES LTD",
+        "5749",
+        "",
+        "Rs. 853.56",
+        "Rs. 4,125.67"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4754c319d95fe49abe1e5b6a",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 32,
+      "bbox": [
+        25.8378,
+        748.00004,
+        569.4378,
+        770.00004
+      ],
+      "date": "2024-02-10",
+      "timestamp_raw": "10-02-2024 16:05:05",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), NETFORGE TECHNOLOGIES",
+      "debit_paise": 0,
+      "credit_paise": 45125,
+      "balance_paise": 457692,
+      "reference": "975529",
+      "raw_cells": [
+        "10-02-2024\n16:05:05",
+        "10 Feb 2024",
+        "975529",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), NETFORGE\nTECHNOLOGIES",
+        "6738",
+        "",
+        "Rs. 451.25",
+        "Rs. 4,576.92"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "e6d9a5730e49212aa4966f75",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 3,
+      "row": 33,
+      "bbox": [
+        25.8378,
+        770.00004,
+        569.4378,
+        792.00004
+      ],
+      "date": "2024-02-10",
+      "timestamp_raw": "10-02-2024 18:05:14",
+      "description": "NEFT Cr-929831790524-ICIC0SF0002-COMMERCIAL VEHICLES LTD--",
+      "debit_paise": 0,
+      "credit_paise": 178519,
+      "balance_paise": 636211,
+      "reference": "",
+      "raw_cells": [
+        "10-02-2024\n18:05:14",
+        "10 Feb 2024",
+        "",
+        "NEFT Cr-929831790524-ICIC0SF0002-COMMERCIAL\nVEHICLES LTD--",
+        "5749",
+        "",
+        "Rs. 1,785.19",
+        "Rs. 6,362.11"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1dfc7a854878e3f0298c4d86",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        66.00004000000001,
+        569.4378,
+        88.00004000000001
+      ],
+      "date": "2024-02-10",
+      "timestamp_raw": "10-02-2024 19:44:14",
+      "description": "UPI/CR/460987990432/SUJIT SAHA/SENT-TRANSFER FROM 9198559983",
+      "debit_paise": 0,
+      "credit_paise": 92996,
+      "balance_paise": 729207,
+      "reference": "",
+      "raw_cells": [
+        "10-02-2024\n19:44:14",
+        "10 Feb 2024",
+        "",
+        "UPI/CR/460987990432/SUJIT SAHA/SENT-TRANSFER\nFROM 9198559983",
+        "5749",
+        "",
+        "Rs. 929.96",
+        "Rs. 7,292.07"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "94dff1ef5c77ebab12d80b50",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        88.00004000000001,
+        569.4378,
+        110.00004000000001
+      ],
+      "date": "2024-02-13",
+      "timestamp_raw": "13-02-2024 09:59:23",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), EXPRESS LOGISTICS INDIA",
+      "debit_paise": 0,
+      "credit_paise": 71298,
+      "balance_paise": 800505,
+      "reference": "829510",
+      "raw_cells": [
+        "13-02-2024\n09:59:23",
+        "13 Feb 2024",
+        "829510",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), EXPRESS\nLOGISTICS INDIA",
+        "4156",
+        "",
+        "Rs. 712.98",
+        "Rs. 8,005.05"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2be719664fa2c103e8e0d4b2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        110.00004000000001,
+        569.4378,
+        132.00004
+      ],
+      "date": "2024-02-13",
+      "timestamp_raw": "13-02-2024 19:44:14",
+      "description": "REVERSAL-UPI/CR/460987990432/SUJIT SAHA/SENT-TRANSFER FROM",
+      "debit_paise": 92996,
+      "credit_paise": 0,
+      "balance_paise": 2037816,
+      "reference": "",
+      "raw_cells": [
+        "13-02-2024\n19:44:14",
+        "13 Feb 2024",
+        "",
+        "REVERSAL-UPI/CR/460987990432/SUJIT\nSAHA/SENT-TRANSFER FROM",
+        "5749",
+        "Rs. 929.96",
+        "",
+        "Rs. 20,378.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "91c67f9f6e9468a7907ec371",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        132.00004,
+        569.4378,
+        154.00004
+      ],
+      "date": "2024-02-14",
+      "timestamp_raw": "14-02-2024 09:42:54",
+      "description": "NEFT Dr-126276538173-HDFC0009038-SOURAV DASGUPTA",
+      "debit_paise": 183056,
+      "credit_paise": 0,
+      "balance_paise": 617449,
+      "reference": "",
+      "raw_cells": [
+        "14-02-2024\n09:42:54",
+        "14 Feb 2024",
+        "",
+        "NEFT Dr-126276538173-HDFC0009038-SOURAV\nDASGUPTA",
+        "4156",
+        "Rs. 1,830.56",
+        "",
+        "Rs. 6,174.49"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f13ff4d96531f61383a7340f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        154.00004,
+        569.4378,
+        176.00004
+      ],
+      "date": "2024-02-14",
+      "timestamp_raw": "14-02-2024 13:18:37",
+      "description": "RTGS Dr-CNRBR443420225559-HDFC0004171-SREYA DASGUPTA-/NONE",
+      "debit_paise": 131051,
+      "credit_paise": 0,
+      "balance_paise": 486398,
+      "reference": "",
+      "raw_cells": [
+        "14-02-2024\n13:18:37",
+        "14 Feb 2024",
+        "",
+        "RTGS Dr-CNRBR443420225559-HDFC0004171-SREYA\nDASGUPTA-/NONE",
+        "5749",
+        "Rs. 1,310.51",
+        "",
+        "Rs. 4,863.98"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "e96241a95944bbaac89a32ce",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        176.00004,
+        569.4378,
+        198.00004
+      ],
+      "date": "2024-02-15",
+      "timestamp_raw": "15-02-2024 06:46:33",
+      "description": "RTGS Cr-ICICR371910036764-ICIC0000011-AUTOMOT IVE PARTS CORP--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 644036,
+      "balance_paise": 1130434,
+      "reference": "",
+      "raw_cells": [
+        "15-02-2024\n06:46:33",
+        "15 Feb 2024",
+        "",
+        "RTGS Cr-ICICR371910036764-ICIC0000011-AUTOMOT\nIVE PARTS CORP--/URGENT/",
+        "3421",
+        "",
+        "Rs. 6,440.36",
+        "Rs. 11,304.34"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "3a186127b2600d71f0f09b84",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        198.00004,
+        569.4378,
+        220.00004
+      ],
+      "date": "2024-02-15",
+      "timestamp_raw": "15-02-2024 13:42:23",
+      "description": "NEFT Cr-213285328597-ICIC0SF0002-CITYSCAPE DEVELOPERS--",
+      "debit_paise": 0,
+      "credit_paise": 545192,
+      "balance_paise": 1675626,
+      "reference": "",
+      "raw_cells": [
+        "15-02-2024\n13:42:23",
+        "15 Feb 2024",
+        "",
+        "NEFT Cr-213285328597-ICIC0SF0002-CITYSCAPE\nDEVELOPERS--",
+        "3421",
+        "",
+        "Rs. 5,451.92",
+        "Rs. 16,756.26"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a26bd7e15392ceb1e7baccf7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        220.00004,
+        569.4378,
+        242.00004
+      ],
+      "date": "2024-02-15",
+      "timestamp_raw": "15-02-2024 17:16:34",
+      "description": "CASH-BNA-SELF-SUSMITA BHATTACHARYA",
+      "debit_paise": 0,
+      "credit_paise": 96242,
+      "balance_paise": 1771868,
+      "reference": "",
+      "raw_cells": [
+        "15-02-2024\n17:16:34",
+        "15 Feb 2024",
+        "",
+        "CASH-BNA-SELF-SUSMITA BHATTACHARYA",
+        "5749",
+        "",
+        "Rs. 962.42",
+        "Rs. 17,718.68"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "711f169a48622ad25674f2e8",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        242.00004,
+        569.4378,
+        264.00004
+      ],
+      "date": "2024-02-17",
+      "timestamp_raw": "17-02-2024 11:02:24",
+      "description": "RTGS Cr-ICICR256761652534-ICIC0000011-BIOCARE INDUSTRIES--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 1903822,
+      "balance_paise": 3675690,
+      "reference": "",
+      "raw_cells": [
+        "17-02-2024\n11:02:24",
+        "17 Feb 2024",
+        "",
+        "RTGS Cr-ICICR256761652534-ICIC0000011-BIOCARE\nINDUSTRIES--/URGENT/",
+        "5749",
+        "",
+        "Rs. 19,038.22",
+        "Rs. 36,756.90"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "5f7fb8c47d564ae7de2e76cc",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        264.00004,
+        569.4378,
+        286.00004
+      ],
+      "date": "2024-02-17",
+      "timestamp_raw": "17-02-2024 12:29:30",
+      "description": "Cash Withdrawal-RIYA DUTTA",
+      "debit_paise": 183242,
+      "credit_paise": 0,
+      "balance_paise": 3492448,
+      "reference": "",
+      "raw_cells": [
+        "17-02-2024\n12:29:30",
+        "17 Feb 2024",
+        "",
+        "Cash Withdrawal-RIYA DUTTA",
+        "4156",
+        "Rs. 1,832.42",
+        "",
+        "Rs. 34,924.48"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d3cf35002dd9959ce5692f91",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        286.00004,
+        569.4378,
+        308.00004
+      ],
+      "date": "2024-02-17",
+      "timestamp_raw": "17-02-2024 16:16:56",
+      "description": "NEFT Cr-285336525867-ICIC0SF0002-COTTON MILLS CORP--",
+      "debit_paise": 0,
+      "credit_paise": 232553,
+      "balance_paise": 3725001,
+      "reference": "",
+      "raw_cells": [
+        "17-02-2024\n16:16:56",
+        "17 Feb 2024",
+        "",
+        "NEFT Cr-285336525867-ICIC0SF0002-COTTON MILLS\nCORP--",
+        "4156",
+        "",
+        "Rs. 2,325.53",
+        "Rs. 37,250.01"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "dbb2e940367afe50ff6abb06",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        308.00004,
+        569.4378,
+        330.00004
+      ],
+      "date": "2024-02-17",
+      "timestamp_raw": "17-02-2024 16:23:16",
+      "description": "RTGS Cr-ICICR211281778829-ICIC0000011-PRECISIO N ENGINEERING WORKS--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 4343634,
+      "balance_paise": 8068635,
+      "reference": "",
+      "raw_cells": [
+        "17-02-2024\n16:23:16",
+        "17 Feb 2024",
+        "",
+        "RTGS Cr-ICICR211281778829-ICIC0000011-PRECISIO\nN ENGINEERING WORKS--/URGENT/",
+        "6738",
+        "",
+        "Rs. 43,436.34",
+        "Rs. 80,686.35"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4a6253bc9fa76eb41aee6b90",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        330.00004,
+        569.4378,
+        352.00004
+      ],
+      "date": "2024-02-17",
+      "timestamp_raw": "17-02-2024 16:24:45",
+      "description": "NEFT Cr-199658371324-ICIC0SF0002-FABRIC PRODUCTS CORP--",
+      "debit_paise": 0,
+      "credit_paise": 1459037,
+      "balance_paise": 9527672,
+      "reference": "",
+      "raw_cells": [
+        "17-02-2024\n16:24:45",
+        "17 Feb 2024",
+        "",
+        "NEFT Cr-199658371324-ICIC0SF0002-FABRIC\nPRODUCTS CORP--",
+        "6738",
+        "",
+        "Rs. 14,590.37",
+        "Rs. 95,276.72"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4303cd5cb673f79cc4a577e5",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 14,
+      "bbox": [
+        25.8378,
+        352.00004,
+        569.4378,
+        374.00004
+      ],
+      "date": "2024-02-19",
+      "timestamp_raw": "19-02-2024 11:37:30",
+      "description": "IMPS Dr-644134271355-SUBRATA SEN",
+      "debit_paise": 865744,
+      "credit_paise": 0,
+      "balance_paise": 8661928,
+      "reference": "",
+      "raw_cells": [
+        "19-02-2024\n11:37:30",
+        "19 Feb 2024",
+        "",
+        "IMPS Dr-644134271355-SUBRATA SEN",
+        "3421",
+        "Rs. 8,657.44",
+        "",
+        "Rs. 86,619.28"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a7a82aa849d2a3f9075618ec",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 15,
+      "bbox": [
+        25.8378,
+        374.00004,
+        569.4378,
+        396.00004
+      ],
+      "date": "2024-02-19",
+      "timestamp_raw": "19-02-2024 14:17:37",
+      "description": "NEFT Dr-541034268128-HDFC0009038-ARPITA GHOSH",
+      "debit_paise": 506747,
+      "credit_paise": 0,
+      "balance_paise": 8155181,
+      "reference": "",
+      "raw_cells": [
+        "19-02-2024\n14:17:37",
+        "19 Feb 2024",
+        "",
+        "NEFT Dr-541034268128-HDFC0009038-ARPITA\nGHOSH",
+        "5749",
+        "Rs. 5,067.47",
+        "",
+        "Rs. 81,551.81"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f1dcb6ba3ae6509dbb301e97",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 16,
+      "bbox": [
+        25.8378,
+        396.00004,
+        569.4378,
+        418.00004
+      ],
+      "date": "2024-02-20",
+      "timestamp_raw": "20-02-2024 11:02:38",
+      "description": "NEFT Cr-357213517799-ICIC0SF0002-RETAIL BRANDS CORP--",
+      "debit_paise": 0,
+      "credit_paise": 2226498,
+      "balance_paise": 10381679,
+      "reference": "",
+      "raw_cells": [
+        "20-02-2024\n11:02:38",
+        "20 Feb 2024",
+        "",
+        "NEFT Cr-357213517799-ICIC0SF0002-RETAIL\nBRANDS CORP--",
+        "6738",
+        "",
+        "Rs. 22,264.98",
+        "Rs. 103,816.79"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "06f3cad4925d2cde2078b75b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 17,
+      "bbox": [
+        25.8378,
+        418.00004,
+        569.4378,
+        440.00004
+      ],
+      "date": "2024-02-20",
+      "timestamp_raw": "20-02-2024 15:30:00",
+      "description": "NEFT Dr-769161930088-GST PAYMENT-GSTIN 71C4171",
+      "debit_paise": 1047671,
+      "credit_paise": 0,
+      "balance_paise": -391951,
+      "reference": "",
+      "raw_cells": [
+        "20-02-2024\n15:30:00",
+        "20 Feb 2024",
+        "",
+        "NEFT Dr-769161930088-GST PAYMENT-GSTIN\n71C4171",
+        "5749",
+        "Rs. 10,476.71",
+        "",
+        "Rs. -3,919.51"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "55293c3d35b74ed52a866b5a",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 18,
+      "bbox": [
+        25.8378,
+        440.00004,
+        569.4378,
+        462.00004
+      ],
+      "date": "2024-02-21",
+      "timestamp_raw": "21-02-2024 13:02:18",
+      "description": "UPI/CR/478426056369/RIYA CHOWDHURY/SENT-TRANSFER FROM 7289768879",
+      "debit_paise": 0,
+      "credit_paise": 10668,
+      "balance_paise": 10392347,
+      "reference": "",
+      "raw_cells": [
+        "21-02-2024\n13:02:18",
+        "21 Feb 2024",
+        "",
+        "UPI/CR/478426056369/RIYA\nCHOWDHURY/SENT-TRANSFER FROM 7289768879",
+        "5749",
+        "",
+        "Rs. 106.68",
+        "Rs. 103,923.47"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a6f4f9cf14f0e14c744c4cdc",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 19,
+      "bbox": [
+        25.8378,
+        462.00004,
+        569.4378,
+        484.00004
+      ],
+      "date": "2024-02-22",
+      "timestamp_raw": "22-02-2024 09:26:33",
+      "description": "Cash Withdrawal-RAJIB MITRA",
+      "debit_paise": 517028,
+      "credit_paise": 0,
+      "balance_paise": 9875319,
+      "reference": "",
+      "raw_cells": [
+        "22-02-2024\n09:26:33",
+        "22 Feb 2024",
+        "",
+        "Cash Withdrawal-RAJIB MITRA",
+        "5749",
+        "Rs. 5,170.28",
+        "",
+        "Rs. 98,753.19"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "cbc13cca7defc54f3b9f4c1d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 20,
+      "bbox": [
+        25.8378,
+        484.00004,
+        569.4378,
+        506.00004
+      ],
+      "date": "2024-02-22",
+      "timestamp_raw": "22-02-2024 09:57:48",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), MINDWAVE CONSULTING",
+      "debit_paise": 0,
+      "credit_paise": 1408158,
+      "balance_paise": 11283477,
+      "reference": "891135",
+      "raw_cells": [
+        "22-02-2024\n09:57:48",
+        "22 Feb 2024",
+        "891135",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), MINDWAVE\nCONSULTING",
+        "5749",
+        "",
+        "Rs. 14,081.58",
+        "Rs. 112,834.77"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a208335e88e6907d9cd92656",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 21,
+      "bbox": [
+        25.8378,
+        506.00004,
+        569.4378,
+        528.00004
+      ],
+      "date": "2024-02-23",
+      "timestamp_raw": "23-02-2024 16:49:43",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), FOUNDATION PROJECTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 1402917,
+      "balance_paise": 12686394,
+      "reference": "968646",
+      "raw_cells": [
+        "23-02-2024\n16:49:43",
+        "23 Feb 2024",
+        "968646",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT),\nFOUNDATION PROJECTS LTD",
+        "3421",
+        "",
+        "Rs. 14,029.17",
+        "Rs. 126,863.94"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fe1fc511ddb9fedfe9aee05a",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 22,
+      "bbox": [
+        25.8378,
+        528.00004,
+        569.4378,
+        550.00004
+      ],
+      "date": "2024-02-24",
+      "timestamp_raw": "24-02-2024 06:00:59",
+      "description": "NEFT Cr-472014442250-ICIC0SF0002-DISTRIBUTION NETWORKS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 4902787,
+      "balance_paise": 17589181,
+      "reference": "",
+      "raw_cells": [
+        "24-02-2024\n06:00:59",
+        "24 Feb 2024",
+        "",
+        "NEFT Cr-472014442250-ICIC0SF0002-DISTRIBUTION\nNETWORKS INDIA--",
+        "3421",
+        "",
+        "Rs. 49,027.87",
+        "Rs. 175,891.81"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "bdb43746c32b924c90ec5904",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 23,
+      "bbox": [
+        25.8378,
+        550.00004,
+        569.4378,
+        572.00004
+      ],
+      "date": "2024-02-24",
+      "timestamp_raw": "24-02-2024 09:16:44",
+      "description": "Chq Paid-MICR Inward Clearing-ANINDYA BANERJEE-HDFC BANK LTD.",
+      "debit_paise": 7199352,
+      "credit_paise": 0,
+      "balance_paise": 10389829,
+      "reference": "853292",
+      "raw_cells": [
+        "24-02-2024\n09:16:44",
+        "24 Feb 2024",
+        "853292",
+        "Chq Paid-MICR Inward Clearing-ANINDYA\nBANERJEE-HDFC BANK LTD.",
+        "4156",
+        "Rs. 71,993.52",
+        "",
+        "Rs. 103,898.29"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "19405f3f659698358e22b421",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 24,
+      "bbox": [
+        25.8378,
+        572.00004,
+        569.4378,
+        594.00004
+      ],
+      "date": "2024-02-24",
+      "timestamp_raw": "24-02-2024 12:59:29",
+      "description": "RTGS Cr-ICICR993498752371-ICIC0000011-APPAREL MAKERS INDIA--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 3717704,
+      "balance_paise": 14107533,
+      "reference": "",
+      "raw_cells": [
+        "24-02-2024\n12:59:29",
+        "24 Feb 2024",
+        "",
+        "RTGS Cr-ICICR993498752371-ICIC0000011-APPAREL\nMAKERS INDIA--/URGENT/",
+        "3421",
+        "",
+        "Rs. 37,177.04",
+        "Rs. 141,075.33"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "960e75e8e5e0d477d484f6e7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 25,
+      "bbox": [
+        25.8378,
+        594.00004,
+        569.4378,
+        616.00004
+      ],
+      "date": "2024-02-24",
+      "timestamp_raw": "24-02-2024 16:49:19",
+      "description": "NEFT Cr-537071536149-ICIC0SF0002-FINANCIAL PARTNERS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 3388933,
+      "balance_paise": 17496466,
+      "reference": "",
+      "raw_cells": [
+        "24-02-2024\n16:49:19",
+        "24 Feb 2024",
+        "",
+        "NEFT Cr-537071536149-ICIC0SF0002-FINANCIAL\nPARTNERS INDIA--",
+        "4156",
+        "",
+        "Rs. 33,889.33",
+        "Rs. 174,964.66"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "0fde63792de8d349bf8bb5ad",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 26,
+      "bbox": [
+        25.8378,
+        616.00004,
+        569.4378,
+        638.00004
+      ],
+      "date": "2024-02-24",
+      "timestamp_raw": "24-02-2024 21:43:43",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), SHIPPING SERVICES INDIA",
+      "debit_paise": 0,
+      "credit_paise": 5178893,
+      "balance_paise": 22675359,
+      "reference": "396084",
+      "raw_cells": [
+        "24-02-2024\n21:43:43",
+        "24 Feb 2024",
+        "396084",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), SHIPPING\nSERVICES INDIA",
+        "4156",
+        "",
+        "Rs. 51,788.93",
+        "Rs. 226,753.59"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "8a1a152130ee296faa442224",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 27,
+      "bbox": [
+        25.8378,
+        638.00004,
+        569.4378,
+        660.00004
+      ],
+      "date": "2024-02-26",
+      "timestamp_raw": "26-02-2024 09:30:00",
+      "description": "NEFT Dr-362713973481-SOFTWARE SUBSCRIPTION",
+      "debit_paise": 175958,
+      "credit_paise": 0,
+      "balance_paise": -567909,
+      "reference": "",
+      "raw_cells": [
+        "26-02-2024\n09:30:00",
+        "26 Feb 2024",
+        "",
+        "NEFT Dr-362713973481-SOFTWARE SUBSCRIPTION",
+        "3421",
+        "Rs. 1,759.58",
+        "",
+        "Rs. -5,679.09"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b54bcba43d3a61612ab3ae36",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 28,
+      "bbox": [
+        25.8378,
+        660.00004,
+        569.4378,
+        682.00004
+      ],
+      "date": "2024-02-26",
+      "timestamp_raw": "26-02-2024 17:52:12",
+      "description": "RTGS Dr-CNRBR165377554004-HDFC0004171-SHREY A SAHA-/NONE",
+      "debit_paise": 6119868,
+      "credit_paise": 0,
+      "balance_paise": 16555491,
+      "reference": "",
+      "raw_cells": [
+        "26-02-2024\n17:52:12",
+        "26 Feb 2024",
+        "",
+        "RTGS Dr-CNRBR165377554004-HDFC0004171-SHREY\nA SAHA-/NONE",
+        "5749",
+        "Rs. 61,198.68",
+        "",
+        "Rs. 165,554.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "8be3d6a78ae381012d4a481f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 29,
+      "bbox": [
+        25.8378,
+        682.00004,
+        569.4378,
+        704.00004
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 06:25:15",
+      "description": "UPI/DR/410866848656/RITAM SENGUPTA/UPI-TRANSFER TO 6249183902",
+      "debit_paise": 162290,
+      "credit_paise": 0,
+      "balance_paise": 16393201,
+      "reference": "",
+      "raw_cells": [
+        "27-02-2024\n06:25:15",
+        "27 Feb 2024",
+        "",
+        "UPI/DR/410866848656/RITAM\nSENGUPTA/UPI-TRANSFER TO 6249183902",
+        "4156",
+        "Rs. 1,622.90",
+        "",
+        "Rs. 163,932.01"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "cea423678d800bd6bde15503",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 30,
+      "bbox": [
+        25.8378,
+        704.00004,
+        569.4378,
+        726.00004
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 06:42:14",
+      "description": "IMPS BRN SALARY TRF BY-BUILDING SOLUTIONS LTD",
+      "debit_paise": 0,
+      "credit_paise": 927167,
+      "balance_paise": 17320368,
+      "reference": "",
+      "raw_cells": [
+        "27-02-2024\n06:42:14",
+        "27 Feb 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-BUILDING SOLUTIONS\nLTD",
+        "5749",
+        "",
+        "Rs. 9,271.67",
+        "Rs. 173,203.68"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b7d3379c8c7aec6262cd478f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 31,
+      "bbox": [
+        25.8378,
+        726.00004,
+        569.4378,
+        748.00004
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 10:48:23",
+      "description": "IMPS BRN SALARY TRF BY-FOUNDATION PROJECTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 2569734,
+      "balance_paise": 19890102,
+      "reference": "",
+      "raw_cells": [
+        "27-02-2024\n10:48:23",
+        "27 Feb 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-FOUNDATION\nPROJECTS LTD",
+        "3421",
+        "",
+        "Rs. 25,697.34",
+        "Rs. 198,901.02"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "4c664ef8d1ffcc88cbe7ef07",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 32,
+      "bbox": [
+        25.8378,
+        748.00004,
+        569.4378,
+        770.00004
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 12:11:06",
+      "description": "Chq Paid-MICR Inward Clearing-MITALI SENGUPTA-HDFC BANK LTD.",
+      "debit_paise": 9903648,
+      "credit_paise": 0,
+      "balance_paise": 9986454,
+      "reference": "543064",
+      "raw_cells": [
+        "27-02-2024\n12:11:06",
+        "27 Feb 2024",
+        "543064",
+        "Chq Paid-MICR Inward Clearing-MITALI\nSENGUPTA-HDFC BANK LTD.",
+        "4156",
+        "Rs. 99,036.48",
+        "",
+        "Rs. 99,864.54"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a83b5b662b98bbc4254f2d7f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 4,
+      "row": 33,
+      "bbox": [
+        25.8378,
+        770.00004,
+        569.4378,
+        792.00004
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 14:41:57",
+      "description": "NEFT Dr-600630105173-HDFC0009038-TAPAS DUTTA",
+      "debit_paise": 3349248,
+      "credit_paise": 0,
+      "balance_paise": 6637206,
+      "reference": "",
+      "raw_cells": [
+        "27-02-2024\n14:41:57",
+        "27 Feb 2024",
+        "",
+        "NEFT Dr-600630105173-HDFC0009038-TAPAS DUTTA",
+        "5749",
+        "Rs. 33,492.48",
+        "",
+        "Rs. 66,372.06"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "7414289d64f6355d4c40903f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        66.00004000000001,
+        569.4378,
+        88.00004000000001
+      ],
+      "date": "2024-02-27",
+      "timestamp_raw": "27-02-2024 16:09:42",
+      "description": "RTGS Dr-CNRBR118549177807-HDFC0004171-SHREY A BISWAS-/NONE",
+      "debit_paise": 1403352,
+      "credit_paise": 0,
+      "balance_paise": 5233854,
+      "reference": "",
+      "raw_cells": [
+        "27-02-2024\n16:09:42",
+        "27 Feb 2024",
+        "",
+        "RTGS Dr-CNRBR118549177807-HDFC0004171-SHREY\nA BISWAS-/NONE",
+        "4156",
+        "Rs. 14,033.52",
+        "",
+        "Rs. 52,338.54"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "76468ad0192110d897729295",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        88.00004000000001,
+        569.4378,
+        110.00004000000001
+      ],
+      "date": "2024-02-28",
+      "timestamp_raw": "28-02-2024 11:31:57",
+      "description": "UPI/CR/931674830862/SANJAY CHATTERJEE/SENT-TRANSFER FROM 6601393596",
+      "debit_paise": 0,
+      "credit_paise": 216329,
+      "balance_paise": 5450183,
+      "reference": "",
+      "raw_cells": [
+        "28-02-2024\n11:31:57",
+        "28 Feb 2024",
+        "",
+        "UPI/CR/931674830862/SANJAY\nCHATTERJEE/SENT-TRANSFER FROM 6601393596",
+        "6738",
+        "",
+        "Rs. 2,163.29",
+        "Rs. 54,501.83"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "2436c2d52f0f9544e1fdc6c7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        110.00004000000001,
+        569.4378,
+        132.00004
+      ],
+      "date": "2024-02-28",
+      "timestamp_raw": "28-02-2024 17:18:44",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), DATABRIDGE INFOTECH",
+      "debit_paise": 0,
+      "credit_paise": 683545,
+      "balance_paise": 6133728,
+      "reference": "909393",
+      "raw_cells": [
+        "28-02-2024\n17:18:44",
+        "28 Feb 2024",
+        "909393",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT),\nDATABRIDGE INFOTECH",
+        "6738",
+        "",
+        "Rs. 6,835.45",
+        "Rs. 61,337.28"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "3ae1c03b8b77dbbdef054da5",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        132.00004,
+        569.4378,
+        154.00004
+      ],
+      "date": "2024-02-28",
+      "timestamp_raw": "28-02-2024 23:59:00",
+      "description": "Service Charges-Demat Account AMC",
+      "debit_paise": 33727,
+      "credit_paise": 0,
+      "balance_paise": -601636,
+      "reference": "",
+      "raw_cells": [
+        "28-02-2024\n23:59:00",
+        "28 Feb 2024",
+        "",
+        "Service Charges-Demat Account AMC",
+        "6738",
+        "Rs. 337.27",
+        "",
+        "Rs. -6,016.36"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "61143437f5751c0457d9f105",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        154.00004,
+        569.4378,
+        176.00004
+      ],
+      "date": "2024-02-28",
+      "timestamp_raw": "28-02-2024 23:59:00",
+      "description": "Service Charges-Online Banking Charges",
+      "debit_paise": 20683,
+      "credit_paise": 0,
+      "balance_paise": -622319,
+      "reference": "",
+      "raw_cells": [
+        "28-02-2024\n23:59:00",
+        "28 Feb 2024",
+        "",
+        "Service Charges-Online Banking Charges",
+        "3421",
+        "Rs. 206.83",
+        "",
+        "Rs. -6,223.19"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "ae64b02d6242012952625339",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        176.00004,
+        569.4378,
+        198.00004
+      ],
+      "date": "2024-02-28",
+      "timestamp_raw": "28-02-2024 23:59:00",
+      "description": "Service Charges-SMS Alert Charges",
+      "debit_paise": 9075,
+      "credit_paise": 0,
+      "balance_paise": -631394,
+      "reference": "",
+      "raw_cells": [
+        "28-02-2024\n23:59:00",
+        "28 Feb 2024",
+        "",
+        "Service Charges-SMS Alert Charges",
+        "5749",
+        "Rs. 90.75",
+        "",
+        "Rs. -6,313.94"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "13832164548a602fe7d8e411",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        198.00004,
+        569.4378,
+        220.00004
+      ],
+      "date": "2024-02-29",
+      "timestamp_raw": "29-02-2024 15:02:49",
+      "description": "Chq Paid-MICR Inward Clearing-ARPITA DASGUPTA-HDFC BANK LTD.",
+      "debit_paise": 2697932,
+      "credit_paise": 0,
+      "balance_paise": 3435796,
+      "reference": "240534",
+      "raw_cells": [
+        "29-02-2024\n15:02:49",
+        "29 Feb 2024",
+        "240534",
+        "Chq Paid-MICR Inward Clearing-ARPITA\nDASGUPTA-HDFC BANK LTD.",
+        "5749",
+        "Rs. 26,979.32",
+        "",
+        "Rs. 34,357.96"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a2e51ecce0cec5aa7c100ad7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        220.00004,
+        569.4378,
+        242.00004
+      ],
+      "date": "2024-02-29",
+      "timestamp_raw": "29-02-2024 16:23:10",
+      "description": "RTGS Dr-CNRBR678992061478-HDFC0004171-SONAL I DUTTA-/NONE",
+      "debit_paise": 2206103,
+      "credit_paise": 0,
+      "balance_paise": 1229693,
+      "reference": "",
+      "raw_cells": [
+        "29-02-2024\n16:23:10",
+        "29 Feb 2024",
+        "",
+        "RTGS Dr-CNRBR678992061478-HDFC0004171-SONAL\nI DUTTA-/NONE",
+        "4156",
+        "Rs. 22,061.03",
+        "",
+        "Rs. 12,296.93"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "63c17c812f9419c1793ef1c5",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        242.00004,
+        569.4378,
+        264.00004
+      ],
+      "date": "2024-03-01",
+      "timestamp_raw": "01-03-2024 16:28:48",
+      "description": "Chq Paid-MICR Inward Clearing-AMIT DASGUPTA-HDFC BANK LTD.",
+      "debit_paise": 609177,
+      "credit_paise": 0,
+      "balance_paise": 620516,
+      "reference": "140933",
+      "raw_cells": [
+        "01-03-2024\n16:28:48",
+        "01 Mar 2024",
+        "140933",
+        "Chq Paid-MICR Inward Clearing-AMIT\nDASGUPTA-HDFC BANK LTD.",
+        "4156",
+        "Rs. 6,091.77",
+        "",
+        "Rs. 6,205.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d041ce9d83a19bc91ac58a54",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        264.00004,
+        569.4378,
+        286.00004
+      ],
+      "date": "2024-03-01",
+      "timestamp_raw": "01-03-2024 16:34:54",
+      "description": "Cash Withdrawal-TANMAY BOSE",
+      "debit_paise": 82312,
+      "credit_paise": 0,
+      "balance_paise": 538204,
+      "reference": "",
+      "raw_cells": [
+        "01-03-2024\n16:34:54",
+        "01 Mar 2024",
+        "",
+        "Cash Withdrawal-TANMAY BOSE",
+        "3421",
+        "Rs. 823.12",
+        "",
+        "Rs. 5,382.04"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "9058393e28d48d54bedd040f",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        286.00004,
+        569.4378,
+        308.00004
+      ],
+      "date": "2024-03-02",
+      "timestamp_raw": "02-03-2024 12:16:20",
+      "description": "RTGS Cr-ICICR844226908288-ICIC0000011-CREDIT SERVICES LTD--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 659541,
+      "balance_paise": 1197745,
+      "reference": "",
+      "raw_cells": [
+        "02-03-2024\n12:16:20",
+        "02 Mar 2024",
+        "",
+        "RTGS Cr-ICICR844226908288-ICIC0000011-CREDIT\nSERVICES LTD--/URGENT/",
+        "4156",
+        "",
+        "Rs. 6,595.41",
+        "Rs. 11,977.45"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "de49120c45b16e13edea2709",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        308.00004,
+        569.4378,
+        330.00004
+      ],
+      "date": "2024-03-04",
+      "timestamp_raw": "04-03-2024 09:28:05",
+      "description": "IMPS BRN SALARY TRF BY-SHIPPING SERVICES INDIA",
+      "debit_paise": 0,
+      "credit_paise": 50300,
+      "balance_paise": 1248045,
+      "reference": "",
+      "raw_cells": [
+        "04-03-2024\n09:28:05",
+        "04 Mar 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-SHIPPING SERVICES\nINDIA",
+        "4156",
+        "",
+        "Rs. 503.00",
+        "Rs. 12,480.45"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fa8c66f3238e1ddb88fcf083",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        330.00004,
+        569.4378,
+        352.00004
+      ],
+      "date": "2024-03-05",
+      "timestamp_raw": "05-03-2024 12:24:14",
+      "description": "IMPS Dr-915641514403-RAJIB MUKHERJEE",
+      "debit_paise": 109733,
+      "credit_paise": 0,
+      "balance_paise": 1138312,
+      "reference": "",
+      "raw_cells": [
+        "05-03-2024\n12:24:14",
+        "05 Mar 2024",
+        "",
+        "IMPS Dr-915641514403-RAJIB MUKHERJEE",
+        "5749",
+        "Rs. 1,097.33",
+        "",
+        "Rs. 11,383.12"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "e99d40359515b08b34562c12",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 14,
+      "bbox": [
+        25.8378,
+        352.00004,
+        569.4378,
+        374.00004
+      ],
+      "date": "2024-03-05",
+      "timestamp_raw": "05-03-2024 21:32:27",
+      "description": "IMPS Dr-534754213825-PAYEL DUTTA",
+      "debit_paise": 156002,
+      "credit_paise": 0,
+      "balance_paise": 982310,
+      "reference": "",
+      "raw_cells": [
+        "05-03-2024\n21:32:27",
+        "05 Mar 2024",
+        "",
+        "IMPS Dr-534754213825-PAYEL DUTTA",
+        "5749",
+        "Rs. 1,560.02",
+        "",
+        "Rs. 9,823.10"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "899158bbd61cfeb0abf3d5c8",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 15,
+      "bbox": [
+        25.8378,
+        374.00004,
+        569.4378,
+        396.00004
+      ],
+      "date": "2024-03-06",
+      "timestamp_raw": "06-03-2024 13:53:55",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), GATEWAY PROJECTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 78787,
+      "balance_paise": 1061097,
+      "reference": "392613",
+      "raw_cells": [
+        "06-03-2024\n13:53:55",
+        "06 Mar 2024",
+        "392613",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), GATEWAY\nPROJECTS LTD",
+        "6738",
+        "",
+        "Rs. 787.87",
+        "Rs. 10,610.97"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "e9359908cf5975482a11df6c",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 16,
+      "bbox": [
+        25.8378,
+        396.00004,
+        569.4378,
+        418.00004
+      ],
+      "date": "2024-03-06",
+      "timestamp_raw": "06-03-2024 14:22:58",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), RETAIL COMMERCE INDIA",
+      "debit_paise": 0,
+      "credit_paise": 193568,
+      "balance_paise": 1254665,
+      "reference": "521060",
+      "raw_cells": [
+        "06-03-2024\n14:22:58",
+        "06 Mar 2024",
+        "521060",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), RETAIL\nCOMMERCE INDIA",
+        "4156",
+        "",
+        "Rs. 1,935.68",
+        "Rs. 12,546.65"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "fa221e7b7f3667c59046208b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 17,
+      "bbox": [
+        25.8378,
+        418.00004,
+        569.4378,
+        440.00004
+      ],
+      "date": "2024-03-06",
+      "timestamp_raw": "06-03-2024 17:03:21",
+      "description": "RTGS Cr-ICICR345775995432-ICIC0000011-CAPITAL VENTURES INDIA--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 1728940,
+      "balance_paise": 2983605,
+      "reference": "",
+      "raw_cells": [
+        "06-03-2024\n17:03:21",
+        "06 Mar 2024",
+        "",
+        "RTGS Cr-ICICR345775995432-ICIC0000011-CAPITAL\nVENTURES INDIA--/URGENT/",
+        "4156",
+        "",
+        "Rs. 17,289.40",
+        "Rs. 29,836.05"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "498e3e0404d0a184be8d0f2e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 18,
+      "bbox": [
+        25.8378,
+        440.00004,
+        569.4378,
+        462.00004
+      ],
+      "date": "2024-03-06",
+      "timestamp_raw": "06-03-2024 18:23:40",
+      "description": "NEFT Cr-959332621698-ICIC0SF0002-APEX HEAVY INDUSTRIES--",
+      "debit_paise": 0,
+      "credit_paise": 1433829,
+      "balance_paise": 4417434,
+      "reference": "",
+      "raw_cells": [
+        "06-03-2024\n18:23:40",
+        "06 Mar 2024",
+        "",
+        "NEFT Cr-959332621698-ICIC0SF0002-APEX HEAVY\nINDUSTRIES--",
+        "3421",
+        "",
+        "Rs. 14,338.29",
+        "Rs. 44,174.34"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f788f8914c25f17c4ba3100d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 19,
+      "bbox": [
+        25.8378,
+        462.00004,
+        569.4378,
+        484.00004
+      ],
+      "date": "2024-03-07",
+      "timestamp_raw": "07-03-2024 06:17:57",
+      "description": "NEFT Cr-182093576973-ICIC0SF0002-PRECISION ENGINEERING WORKS--",
+      "debit_paise": 0,
+      "credit_paise": 317094,
+      "balance_paise": 4734528,
+      "reference": "",
+      "raw_cells": [
+        "07-03-2024\n06:17:57",
+        "07 Mar 2024",
+        "",
+        "NEFT Cr-182093576973-ICIC0SF0002-PRECISION\nENGINEERING WORKS--",
+        "3421",
+        "",
+        "Rs. 3,170.94",
+        "Rs. 47,345.28"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "04151b21c4c42d1d4da7c4cd",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 20,
+      "bbox": [
+        25.8378,
+        484.00004,
+        569.4378,
+        506.00004
+      ],
+      "date": "2024-03-12",
+      "timestamp_raw": "12-03-2024 19:32:29",
+      "description": "NEFT Dr-867251037460-HDFC0009038-SUSMITA SENGUPTA",
+      "debit_paise": 323648,
+      "credit_paise": 0,
+      "balance_paise": 4410880,
+      "reference": "",
+      "raw_cells": [
+        "12-03-2024\n19:32:29",
+        "12 Mar 2024",
+        "",
+        "NEFT Dr-867251037460-HDFC0009038-SUSMITA\nSENGUPTA",
+        "5749",
+        "Rs. 3,236.48",
+        "",
+        "Rs. 44,108.80"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "c0fb8810d6bcc899ce12d4df",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 21,
+      "bbox": [
+        25.8378,
+        506.00004,
+        569.4378,
+        528.00004
+      ],
+      "date": "2024-03-13",
+      "timestamp_raw": "13-03-2024 13:23:51",
+      "description": "NEFT Cr-675084101912-ICIC0SF0002-DAILY NEEDS LIMITED--",
+      "debit_paise": 0,
+      "credit_paise": 2075049,
+      "balance_paise": 6485929,
+      "reference": "",
+      "raw_cells": [
+        "13-03-2024\n13:23:51",
+        "13 Mar 2024",
+        "",
+        "NEFT Cr-675084101912-ICIC0SF0002-DAILY NEEDS\nLIMITED--",
+        "3421",
+        "",
+        "Rs. 20,750.49",
+        "Rs. 64,859.29"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "d80957f1c9734af77f8340a1",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 22,
+      "bbox": [
+        25.8378,
+        528.00004,
+        569.4378,
+        550.00004
+      ],
+      "date": "2024-03-14",
+      "timestamp_raw": "14-03-2024 11:24:48",
+      "description": "RTGS Dr-CNRBR219239255472-HDFC0004171-SANJA Y SARKAR-/NONE",
+      "debit_paise": 4160244,
+      "credit_paise": 0,
+      "balance_paise": 2325685,
+      "reference": "",
+      "raw_cells": [
+        "14-03-2024\n11:24:48",
+        "14 Mar 2024",
+        "",
+        "RTGS Dr-CNRBR219239255472-HDFC0004171-SANJA\nY SARKAR-/NONE",
+        "3421",
+        "Rs. 41,602.44",
+        "",
+        "Rs. 23,256.85"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "68961ed635b509921a1a7407",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 23,
+      "bbox": [
+        25.8378,
+        550.00004,
+        569.4378,
+        572.00004
+      ],
+      "date": "2024-03-14",
+      "timestamp_raw": "14-03-2024 13:39:48",
+      "description": "NEFT Cr-259069608854-ICIC0SF0002-SUPPLY CHAIN CORP--",
+      "debit_paise": 0,
+      "credit_paise": 573373,
+      "balance_paise": 2899058,
+      "reference": "",
+      "raw_cells": [
+        "14-03-2024\n13:39:48",
+        "14 Mar 2024",
+        "",
+        "NEFT Cr-259069608854-ICIC0SF0002-SUPPLY CHAIN\nCORP--",
+        "3421",
+        "",
+        "Rs. 5,733.73",
+        "Rs. 28,990.58"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "cfb2a6b0b92a74273fc70da2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 24,
+      "bbox": [
+        25.8378,
+        572.00004,
+        569.4378,
+        594.00004
+      ],
+      "date": "2024-03-15",
+      "timestamp_raw": "15-03-2024 14:00:00",
+      "description": "Dividend Cr-AUTOMOTIVE PARTS CORP-EQUITY SHARES",
+      "debit_paise": 0,
+      "credit_paise": 135603,
+      "balance_paise": 2173419,
+      "reference": "",
+      "raw_cells": [
+        "15-03-2024\n14:00:00",
+        "15 Mar 2024",
+        "",
+        "Dividend Cr-AUTOMOTIVE PARTS CORP-EQUITY\nSHARES",
+        "4156",
+        "",
+        "Rs. 1,356.03",
+        "Rs. 21,734.19"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a16ff99cbdc75afc2503f49d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 25,
+      "bbox": [
+        25.8378,
+        594.00004,
+        569.4378,
+        616.00004
+      ],
+      "date": "2024-03-15",
+      "timestamp_raw": "15-03-2024 15:52:42",
+      "description": "UPI/CR/394566296733/RAHUL SENGUPTA/SENT-TRANSFER FROM 9841874124",
+      "debit_paise": 0,
+      "credit_paise": 74312,
+      "balance_paise": 2973370,
+      "reference": "",
+      "raw_cells": [
+        "15-03-2024\n15:52:42",
+        "15 Mar 2024",
+        "",
+        "UPI/CR/394566296733/RAHUL\nSENGUPTA/SENT-TRANSFER FROM 9841874124",
+        "3421",
+        "",
+        "Rs. 743.12",
+        "Rs. 29,733.70"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a0a3545e5506783868ccd63a",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 26,
+      "bbox": [
+        25.8378,
+        616.00004,
+        569.4378,
+        638.00004
+      ],
+      "date": "2024-03-15",
+      "timestamp_raw": "15-03-2024 20:22:24",
+      "description": "UPI/DR/936536138846/BIPLAB SEN/UPI-TRANSFER TO 8745951918",
+      "debit_paise": 36152,
+      "credit_paise": 0,
+      "balance_paise": 2937218,
+      "reference": "",
+      "raw_cells": [
+        "15-03-2024\n20:22:24",
+        "15 Mar 2024",
+        "",
+        "UPI/DR/936536138846/BIPLAB SEN/UPI-TRANSFER\nTO 8745951918",
+        "5749",
+        "Rs. 361.52",
+        "",
+        "Rs. 29,372.18"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "6d44f74dca0aa552a9d9187b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 27,
+      "bbox": [
+        25.8378,
+        638.00004,
+        569.4378,
+        660.00004
+      ],
+      "date": "2024-03-16",
+      "timestamp_raw": "16-03-2024 06:43:36",
+      "description": "NEFT Cr-439738889875-ICIC0SF0002-CONSUMER ESSENTIALS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 1149198,
+      "balance_paise": 4086416,
+      "reference": "",
+      "raw_cells": [
+        "16-03-2024\n06:43:36",
+        "16 Mar 2024",
+        "",
+        "NEFT Cr-439738889875-ICIC0SF0002-CONSUMER\nESSENTIALS INDIA--",
+        "6738",
+        "",
+        "Rs. 11,491.98",
+        "Rs. 40,864.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "ed489959134f408e70c4e4b8",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 28,
+      "bbox": [
+        25.8378,
+        660.00004,
+        569.4378,
+        682.00004
+      ],
+      "date": "2024-03-18",
+      "timestamp_raw": "18-03-2024 09:00:00",
+      "description": "Chq Paid-MICR Inward Clearing-MITALI DUTTA-HDFC BANK LTD.",
+      "debit_paise": 1083625,
+      "credit_paise": 0,
+      "balance_paise": 3002791,
+      "reference": "837712",
+      "raw_cells": [
+        "18-03-2024\n09:00:00",
+        "18 Mar 2024",
+        "837712",
+        "Chq Paid-MICR Inward Clearing-MITALI DUTTA-HDFC\nBANK LTD.",
+        "5749",
+        "Rs. 10,836.25",
+        "",
+        "Rs. 30,027.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "30390dfea55b73f733811581",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 29,
+      "bbox": [
+        25.8378,
+        682.00004,
+        569.4378,
+        704.00004
+      ],
+      "date": "2024-03-18",
+      "timestamp_raw": "18-03-2024 10:23:08",
+      "description": "CASH-BNA-SELF-RITAM DUTTA",
+      "debit_paise": 0,
+      "credit_paise": 74526,
+      "balance_paise": 3077317,
+      "reference": "",
+      "raw_cells": [
+        "18-03-2024\n10:23:08",
+        "18 Mar 2024",
+        "",
+        "CASH-BNA-SELF-RITAM DUTTA",
+        "3421",
+        "",
+        "Rs. 745.26",
+        "Rs. 30,773.17"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "baea268dd7fded59d7183aef",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 30,
+      "bbox": [
+        25.8378,
+        704.00004,
+        569.4378,
+        726.00004
+      ],
+      "date": "2024-03-18",
+      "timestamp_raw": "18-03-2024 11:24:36",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), METROPOLITAN BUILDERS",
+      "debit_paise": 0,
+      "credit_paise": 500383,
+      "balance_paise": 3577700,
+      "reference": "101643",
+      "raw_cells": [
+        "18-03-2024\n11:24:36",
+        "18 Mar 2024",
+        "101643",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT),\nMETROPOLITAN BUILDERS",
+        "6738",
+        "",
+        "Rs. 5,003.83",
+        "Rs. 35,777.00"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "22e5825bc6fc3d55790667c7",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 31,
+      "bbox": [
+        25.8378,
+        726.00004,
+        569.4378,
+        748.00004
+      ],
+      "date": "2024-03-19",
+      "timestamp_raw": "19-03-2024 16:23:13",
+      "description": "Chq Paid-MICR Inward Clearing-SOURAV CHATTERJEE-HDFC BANK LTD.",
+      "debit_paise": 1301888,
+      "credit_paise": 0,
+      "balance_paise": 2275812,
+      "reference": "934101",
+      "raw_cells": [
+        "19-03-2024\n16:23:13",
+        "19 Mar 2024",
+        "934101",
+        "Chq Paid-MICR Inward Clearing-SOURAV\nCHATTERJEE-HDFC BANK LTD.",
+        "4156",
+        "Rs. 13,018.88",
+        "",
+        "Rs. 22,758.12"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "adf4f364071be7484240aa51",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 32,
+      "bbox": [
+        25.8378,
+        748.00004,
+        569.4378,
+        770.00004
+      ],
+      "date": "2024-03-20",
+      "timestamp_raw": "20-03-2024 11:02:10",
+      "description": "Chq Paid-MICR Inward Clearing-TAPAS MUKHERJEE-HDFC BANK LTD.",
+      "debit_paise": 1093703,
+      "credit_paise": 0,
+      "balance_paise": 1182109,
+      "reference": "718822",
+      "raw_cells": [
+        "20-03-2024\n11:02:10",
+        "20 Mar 2024",
+        "718822",
+        "Chq Paid-MICR Inward Clearing-TAPAS\nMUKHERJEE-HDFC BANK LTD.",
+        "4156",
+        "Rs. 10,937.03",
+        "",
+        "Rs. 11,821.09"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "5a8b6f8d576d35dd31d343ce",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 5,
+      "row": 33,
+      "bbox": [
+        25.8378,
+        770.00004,
+        569.4378,
+        792.00004
+      ],
+      "date": "2024-03-20",
+      "timestamp_raw": "20-03-2024 14:41:39",
+      "description": "IMPS BRN SALARY TRF BY-PHARMACY PRODUCTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 187307,
+      "balance_paise": 1369416,
+      "reference": "",
+      "raw_cells": [
+        "20-03-2024\n14:41:39",
+        "20 Mar 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-PHARMACY PRODUCTS\nLTD",
+        "6738",
+        "",
+        "Rs. 1,873.07",
+        "Rs. 13,694.16"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "0860f4479f830f7ca9b3536b",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 1,
+      "bbox": [
+        25.8378,
+        66.00000000000011,
+        569.4378,
+        88.00000000000011
+      ],
+      "date": "2024-03-21",
+      "timestamp_raw": "21-03-2024 07:32:53",
+      "description": "Chq Paid-MICR Inward Clearing-SOURAV GANGULY-HDFC BANK LTD.",
+      "debit_paise": 286801,
+      "credit_paise": 0,
+      "balance_paise": 1082615,
+      "reference": "969341",
+      "raw_cells": [
+        "21-03-2024\n07:32:53",
+        "21 Mar 2024",
+        "969341",
+        "Chq Paid-MICR Inward Clearing-SOURAV\nGANGULY-HDFC BANK LTD.",
+        "5749",
+        "Rs. 2,868.01",
+        "",
+        "Rs. 10,826.15"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "78f5bd19804c1fca2de4d6aa",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 2,
+      "bbox": [
+        25.8378,
+        88.00000000000011,
+        569.4378,
+        110.00000000000011
+      ],
+      "date": "2024-03-21",
+      "timestamp_raw": "21-03-2024 12:36:45",
+      "description": "Cash Withdrawal-TAPAS BHATTACHARYA",
+      "debit_paise": 14731,
+      "credit_paise": 0,
+      "balance_paise": 1067884,
+      "reference": "",
+      "raw_cells": [
+        "21-03-2024\n12:36:45",
+        "21 Mar 2024",
+        "",
+        "Cash Withdrawal-TAPAS BHATTACHARYA",
+        "5749",
+        "Rs. 147.31",
+        "",
+        "Rs. 10,678.84"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "1326f31d0af70e1b563fe5e9",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 3,
+      "bbox": [
+        25.8378,
+        110.00000000000011,
+        569.4378,
+        132.0000000000001
+      ],
+      "date": "2024-03-22",
+      "timestamp_raw": "22-03-2024 06:58:40",
+      "description": "NEFT Cr-998034591743-ICIC0SF0002-PERSONAL CARE LTD--",
+      "debit_paise": 0,
+      "credit_paise": 366461,
+      "balance_paise": 1434345,
+      "reference": "",
+      "raw_cells": [
+        "22-03-2024\n06:58:40",
+        "22 Mar 2024",
+        "",
+        "NEFT Cr-998034591743-ICIC0SF0002-PERSONAL\nCARE LTD--",
+        "6738",
+        "",
+        "Rs. 3,664.61",
+        "Rs. 14,343.45"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "a2ba4679daf21eb9671a93db",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 4,
+      "bbox": [
+        25.8378,
+        132.0000000000001,
+        569.4378,
+        154.0000000000001
+      ],
+      "date": "2024-03-22",
+      "timestamp_raw": "22-03-2024 21:54:44",
+      "description": "UPI/CR/341412834258/SONALI CHATTERJEE/SENT-TRANSFER FROM 8444366180",
+      "debit_paise": 0,
+      "credit_paise": 58587,
+      "balance_paise": 1492932,
+      "reference": "",
+      "raw_cells": [
+        "22-03-2024\n21:54:44",
+        "22 Mar 2024",
+        "",
+        "UPI/CR/341412834258/SONALI\nCHATTERJEE/SENT-TRANSFER FROM 8444366180",
+        "6738",
+        "",
+        "Rs. 585.87",
+        "Rs. 14,929.32"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "f0897c3ef7297dca3e660bb3",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 5,
+      "bbox": [
+        25.8378,
+        154.0000000000001,
+        569.4378,
+        176.0000000000001
+      ],
+      "date": "2024-03-23",
+      "timestamp_raw": "23-03-2024 10:18:42",
+      "description": "Chq Paid-MICR Inward Clearing-SUJIT SEN-HDFC BANK LTD.",
+      "debit_paise": 683690,
+      "credit_paise": 0,
+      "balance_paise": 809242,
+      "reference": "834315",
+      "raw_cells": [
+        "23-03-2024\n10:18:42",
+        "23 Mar 2024",
+        "834315",
+        "Chq Paid-MICR Inward Clearing-SUJIT SEN-HDFC\nBANK LTD.",
+        "6738",
+        "Rs. 6,836.90",
+        "",
+        "Rs. 8,092.42"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "306ae2b46da734b9cefc2455",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 6,
+      "bbox": [
+        25.8378,
+        176.0000000000001,
+        569.4378,
+        198.0000000000001
+      ],
+      "date": "2024-03-26",
+      "timestamp_raw": "26-03-2024 06:11:18",
+      "description": "NEFT Cr-754481424204-ICIC0SF0002-TEXTILE SOLUTIONS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 77581,
+      "balance_paise": 886823,
+      "reference": "",
+      "raw_cells": [
+        "26-03-2024\n06:11:18",
+        "26 Mar 2024",
+        "",
+        "NEFT Cr-754481424204-ICIC0SF0002-TEXTILE\nSOLUTIONS INDIA--",
+        "3421",
+        "",
+        "Rs. 775.81",
+        "Rs. 8,868.23"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "697218cbf52cc27b1d1e535c",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 7,
+      "bbox": [
+        25.8378,
+        198.0000000000001,
+        569.4378,
+        220.0000000000001
+      ],
+      "date": "2024-03-26",
+      "timestamp_raw": "26-03-2024 06:35:03",
+      "description": "NEFT Cr-818376489476-ICIC0SF0002-RESIDENTIAL PROJECTS LTD--",
+      "debit_paise": 0,
+      "credit_paise": 325594,
+      "balance_paise": 1212417,
+      "reference": "",
+      "raw_cells": [
+        "26-03-2024\n06:35:03",
+        "26 Mar 2024",
+        "",
+        "NEFT Cr-818376489476-ICIC0SF0002-RESIDENTIAL\nPROJECTS LTD--",
+        "5749",
+        "",
+        "Rs. 3,255.94",
+        "Rs. 12,124.17"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "8c95b15460484f807346949d",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 8,
+      "bbox": [
+        25.8378,
+        220.0000000000001,
+        569.4378,
+        242.0000000000001
+      ],
+      "date": "2024-03-26",
+      "timestamp_raw": "26-03-2024 20:28:17",
+      "description": "NEFT Dr-639820282851-HDFC0009038-ARIJIT CHATTERJEE",
+      "debit_paise": 88556,
+      "credit_paise": 0,
+      "balance_paise": 1123861,
+      "reference": "",
+      "raw_cells": [
+        "26-03-2024\n20:28:17",
+        "26 Mar 2024",
+        "",
+        "NEFT Dr-639820282851-HDFC0009038-ARIJIT\nCHATTERJEE",
+        "6738",
+        "Rs. 885.56",
+        "",
+        "Rs. 11,238.61"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "ce70dfe0fea9bf65424ca7e0",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 9,
+      "bbox": [
+        25.8378,
+        242.0000000000001,
+        569.4378,
+        264.0000000000001
+      ],
+      "date": "2024-03-27",
+      "timestamp_raw": "27-03-2024 14:29:07",
+      "description": "NEFT Cr-633101275754-ICIC0SF0002-FASHION TEXTILES LTD--",
+      "debit_paise": 0,
+      "credit_paise": 436743,
+      "balance_paise": 1560604,
+      "reference": "",
+      "raw_cells": [
+        "27-03-2024\n14:29:07",
+        "27 Mar 2024",
+        "",
+        "NEFT Cr-633101275754-ICIC0SF0002-FASHION\nTEXTILES LTD--",
+        "3421",
+        "",
+        "Rs. 4,367.43",
+        "Rs. 15,606.04"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "27f173f274a114e5600f3fd2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 10,
+      "bbox": [
+        25.8378,
+        264.0000000000001,
+        569.4378,
+        286.0000000000001
+      ],
+      "date": "2024-03-27",
+      "timestamp_raw": "27-03-2024 16:34:50",
+      "description": "IMPS BRN SALARY TRF BY-RESIDENTIAL PROJECTS LTD",
+      "debit_paise": 0,
+      "credit_paise": 36578,
+      "balance_paise": 1597182,
+      "reference": "",
+      "raw_cells": [
+        "27-03-2024\n16:34:50",
+        "27 Mar 2024",
+        "",
+        "IMPS BRN SALARY TRF BY-RESIDENTIAL\nPROJECTS LTD",
+        "4156",
+        "",
+        "Rs. 365.78",
+        "Rs. 15,971.82"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "10278c3aba9da575a8bcb2e4",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 11,
+      "bbox": [
+        25.8378,
+        286.0000000000001,
+        569.4378,
+        308.0000000000001
+      ],
+      "date": "2024-03-28",
+      "timestamp_raw": "28-03-2024 10:19:33",
+      "description": "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), POWER SYSTEMS CORP",
+      "debit_paise": 0,
+      "credit_paise": 113445,
+      "balance_paise": 1710627,
+      "reference": "785873",
+      "raw_cells": [
+        "28-03-2024\n10:19:33",
+        "28 Mar 2024",
+        "785873",
+        "By Clg:DEL ACCTS-CITI BANK N.A.(CIT), POWER\nSYSTEMS CORP",
+        "3421",
+        "",
+        "Rs. 1,134.45",
+        "Rs. 17,106.27"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "5291e1f624d64bf436c2405e",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 12,
+      "bbox": [
+        25.8378,
+        308.0000000000001,
+        569.4378,
+        330.00000000000006
+      ],
+      "date": "2024-03-28",
+      "timestamp_raw": "28-03-2024 11:53:22",
+      "description": "RTGS Cr-ICICR983555220673-ICIC0000011-COTTON MILLS CORP--/URGENT/",
+      "debit_paise": 0,
+      "credit_paise": 2275312,
+      "balance_paise": 3985939,
+      "reference": "",
+      "raw_cells": [
+        "28-03-2024\n11:53:22",
+        "28 Mar 2024",
+        "",
+        "RTGS Cr-ICICR983555220673-ICIC0000011-COTTON\nMILLS CORP--/URGENT/",
+        "3421",
+        "",
+        "Rs. 22,753.12",
+        "Rs. 39,859.39"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "c699caa8cbd07e7acb3d6df2",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 13,
+      "bbox": [
+        25.8378,
+        330.00000000000006,
+        569.4378,
+        352.00000000000006
+      ],
+      "date": "2024-03-28",
+      "timestamp_raw": "28-03-2024 12:15:34",
+      "description": "NEFT Cr-397197036503-ICIC0SF0002-INDUSTRIAL COMPONENTS INDIA--",
+      "debit_paise": 0,
+      "credit_paise": 1603110,
+      "balance_paise": 5589049,
+      "reference": "",
+      "raw_cells": [
+        "28-03-2024\n12:15:34",
+        "28 Mar 2024",
+        "",
+        "NEFT Cr-397197036503-ICIC0SF0002-INDUSTRIAL\nCOMPONENTS INDIA--",
+        "4156",
+        "",
+        "Rs. 16,031.10",
+        "Rs. 55,890.49"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "b7be60c250c7ace661374827",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 14,
+      "bbox": [
+        25.8378,
+        352.00000000000006,
+        569.4378,
+        374.00000000000006
+      ],
+      "date": "2024-03-28",
+      "timestamp_raw": "28-03-2024 23:59:00",
+      "description": "Service Charges-NEFT/RTGS Charges",
+      "debit_paise": 1197,
+      "credit_paise": 0,
+      "balance_paise": -632591,
+      "reference": "",
+      "raw_cells": [
+        "28-03-2024\n23:59:00",
+        "28 Mar 2024",
+        "",
+        "Service Charges-NEFT/RTGS Charges",
+        "6738",
+        "Rs. 11.97",
+        "",
+        "Rs. -6,325.91"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "bf7b53e63b8d62690f59f9ee",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 15,
+      "bbox": [
+        25.8378,
+        374.00000000000006,
+        569.4378,
+        396.00000000000006
+      ],
+      "date": "2024-03-30",
+      "timestamp_raw": "30-03-2024 12:59:54",
+      "description": "NEFT Dr-107800254021-HDFC0009038-BIPLAB BANERJEE",
+      "debit_paise": 2120589,
+      "credit_paise": 0,
+      "balance_paise": 3468460,
+      "reference": "",
+      "raw_cells": [
+        "30-03-2024\n12:59:54",
+        "30 Mar 2024",
+        "",
+        "NEFT Dr-107800254021-HDFC0009038-BIPLAB\nBANERJEE",
+        "6738",
+        "Rs. 21,205.89",
+        "",
+        "Rs. 34,684.60"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "52755dc1ae79ec32b0eead72",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 16,
+      "bbox": [
+        25.8378,
+        396.00000000000006,
+        569.4378,
+        418.00000000000006
+      ],
+      "date": "2024-03-30",
+      "timestamp_raw": "30-03-2024 15:11:53",
+      "description": "NEFT Dr-929459255429-HDFC0009038-SOURAV CHAKRABORTY",
+      "debit_paise": 1377173,
+      "credit_paise": 0,
+      "balance_paise": 2091287,
+      "reference": "",
+      "raw_cells": [
+        "30-03-2024\n15:11:53",
+        "30 Mar 2024",
+        "",
+        "NEFT Dr-929459255429-HDFC0009038-SOURAV\nCHAKRABORTY",
+        "5749",
+        "Rs. 13,771.73",
+        "",
+        "Rs. 20,912.87"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "id": "6be8f11b8cf176a471696d18",
+      "statement_id": "21ebade76538ab5f7a99c90470c24fda0571867aecac5030858de310f20cdc81",
+      "page": 6,
+      "row": 17,
+      "bbox": [
+        25.8378,
+        418.00000000000006,
+        569.4378,
+        440.00000000000006
+      ],
+      "date": "2024-03-30",
+      "timestamp_raw": "30-03-2024 15:37:44",
+      "description": "UPI/CR/484432226569/ARIJIT CHOWDHURY/SENT-TRANSFER FROM 6174365174",
+      "debit_paise": 0,
+      "credit_paise": 74895,
+      "balance_paise": 2166182,
+      "reference": "",
+      "raw_cells": [
+        "30-03-2024\n15:37:44",
+        "30 Mar 2024",
+        "",
+        "UPI/CR/484432226569/ARIJIT\nCHOWDHURY/SENT-TRANSFER FROM 6174365174",
+        "5749",
+        "",
+        "Rs. 748.95",
+        "Rs. 21,661.82"
+      ],
+      "extraction_method": "digital_table"
+    }
+  ],
+  "warnings": [],
+  "reconciliation": {
+    "total_credits_paise": 60780188,
+    "total_debits_paise": 67325951,
+    "computed_closing_paise": -632591,
+    "reported_closing_paise": 2166182,
+    "closing_discrepancy_paise": 2798773,
+    "last_row_matches_closing": true,
+    "row_errors": [
+      {
+        "transaction_id": "b3b7208aacf0825999ae8356",
+        "page": 2,
+        "date": "2024-01-09",
+        "expected_paise": 2860109,
+        "observed_paise": 2038659,
+        "difference_paise": -821450
+      },
+      {
+        "transaction_id": "57d14905df15816c59873c55",
+        "page": 2,
+        "date": "2024-01-11",
+        "expected_paise": 2349028,
+        "observed_paise": 3305238,
+        "difference_paise": 956210
+      },
+      {
+        "transaction_id": "747c094c4b810a093c0773d6",
+        "page": 2,
+        "date": "2024-01-20",
+        "expected_paise": -900455,
+        "observed_paise": 990988,
+        "difference_paise": 1891443
+      },
+      {
+        "transaction_id": "d61867a0109619b6b789261e",
+        "page": 2,
+        "date": "2024-01-20",
+        "expected_paise": 1088947,
+        "observed_paise": 245175,
+        "difference_paise": -843772
+      },
+      {
+        "transaction_id": "2285545c5456c1459aed76c5",
+        "page": 3,
+        "date": "2024-01-31",
+        "expected_paise": 1756705,
+        "observed_paise": 2130812,
+        "difference_paise": 374107
+      },
+      {
+        "transaction_id": "b9e028885eee93025d846d02",
+        "page": 3,
+        "date": "2024-01-31",
+        "expected_paise": 2091176,
+        "observed_paise": 1752439,
+        "difference_paise": -338737
+      },
+      {
+        "transaction_id": "1ccdc63a7be0f1d24c1eb5fb",
+        "page": 3,
+        "date": "2024-02-09",
+        "expected_paise": -51266,
+        "observed_paise": 655720,
+        "difference_paise": 706986
+      },
+      {
+        "transaction_id": "017fc7e649f5f377ebe30ad2",
+        "page": 3,
+        "date": "2024-02-09",
+        "expected_paise": 698929,
+        "observed_paise": 327211,
+        "difference_paise": -371718
+      },
+      {
+        "transaction_id": "2be719664fa2c103e8e0d4b2",
+        "page": 4,
+        "date": "2024-02-13",
+        "expected_paise": 707509,
+        "observed_paise": 2037816,
+        "difference_paise": 1330307
+      },
+      {
+        "transaction_id": "91c67f9f6e9468a7907ec371",
+        "page": 4,
+        "date": "2024-02-14",
+        "expected_paise": 1854760,
+        "observed_paise": 617449,
+        "difference_paise": -1237311
+      },
+      {
+        "transaction_id": "06f3cad4925d2cde2078b75b",
+        "page": 4,
+        "date": "2024-02-20",
+        "expected_paise": 9334008,
+        "observed_paise": -391951,
+        "difference_paise": -9725959
+      },
+      {
+        "transaction_id": "55293c3d35b74ed52a866b5a",
+        "page": 4,
+        "date": "2024-02-21",
+        "expected_paise": -381283,
+        "observed_paise": 10392347,
+        "difference_paise": 10773630
+      },
+      {
+        "transaction_id": "8a1a152130ee296faa442224",
+        "page": 4,
+        "date": "2024-02-26",
+        "expected_paise": 22499401,
+        "observed_paise": -567909,
+        "difference_paise": -23067310
+      },
+      {
+        "transaction_id": "b54bcba43d3a61612ab3ae36",
+        "page": 4,
+        "date": "2024-02-26",
+        "expected_paise": -6687777,
+        "observed_paise": 16555491,
+        "difference_paise": 23243268
+      },
+      {
+        "transaction_id": "3ae1c03b8b77dbbdef054da5",
+        "page": 5,
+        "date": "2024-02-28",
+        "expected_paise": 6100001,
+        "observed_paise": -601636,
+        "difference_paise": -6701637
+      },
+      {
+        "transaction_id": "13832164548a602fe7d8e411",
+        "page": 5,
+        "date": "2024-02-29",
+        "expected_paise": -3329326,
+        "observed_paise": 3435796,
+        "difference_paise": 6765122
+      },
+      {
+        "transaction_id": "cfb2a6b0b92a74273fc70da2",
+        "page": 5,
+        "date": "2024-03-15",
+        "expected_paise": 3034661,
+        "observed_paise": 2173419,
+        "difference_paise": -861242
+      },
+      {
+        "transaction_id": "a16ff99cbdc75afc2503f49d",
+        "page": 5,
+        "date": "2024-03-15",
+        "expected_paise": 2247731,
+        "observed_paise": 2973370,
+        "difference_paise": 725639
+      },
+      {
+        "transaction_id": "b7be60c250c7ace661374827",
+        "page": 6,
+        "date": "2024-03-28",
+        "expected_paise": 5587852,
+        "observed_paise": -632591,
+        "difference_paise": -6220443
+      },
+      {
+        "transaction_id": "bf7b53e63b8d62690f59f9ee",
+        "page": 6,
+        "date": "2024-03-30",
+        "expected_paise": -2753180,
+        "observed_paise": 3468460,
+        "difference_paise": 6221640
+      }
+    ],
+    "status": "discrepancy"
+  }
+}

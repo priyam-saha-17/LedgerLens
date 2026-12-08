@@ -1,0 +1,32 @@
+{
+  "stable_component_checks": [
+    {
+      "path": "ledgerlens/extraction.py",
+      "matches_pushed_version": true
+    },
+    {
+      "path": "ledgerlens/analysis.py",
+      "matches_pushed_version": true
+    },
+    {
+      "path": "ledgerlens/classification.py",
+      "matches_pushed_version": true
+    },
+    {
+      "path": "ledgerlens/store.py",
+      "matches_pushed_version": true
+    },
+    {
+      "path": "ledgerlens/api.py",
+      "matches_pushed_version": true
+    },
+    {
+      "path": "models/classifier.joblib",
+      "matches_pushed_version": true
+    }
+  ],
+  "pytest_passed": 35,
+  "inference_without_training_sampler": "passed",
+  "metrics_api": "passed",
+  "incident_idempotency": "passed"
+}

@@ -1,0 +1,465 @@
+{
+  "model": "XGBoost multiclass; TF-IDF character ngrams + direction + log amount",
+  "seed": 4242,
+  "classes": [
+    "business_receipts",
+    "common_expenses",
+    "internal_transfers",
+    "loan_disbursements",
+    "loan_instalments",
+    "other",
+    "refunds_reversals",
+    "salary"
+  ],
+  "limitations": "Synthetic test only; customer split and one unseen narration template. Not evidence of real bank accuracy. Template-generated labels can be easy shortcuts.",
+  "validation": {
+    "rows": 18494,
+    "accuracy": 0.7879852925273062,
+    "macro_f1": 0.7052091224136047,
+    "per_class": {
+      "business_receipts": {
+        "precision": 1.0,
+        "recall": 0.7584905660377359,
+        "f1-score": 0.8626609442060086,
+        "support": 265.0
+      },
+      "common_expenses": {
+        "precision": 0.992252104596588,
+        "recall": 0.7854110154499351,
+        "f1-score": 0.8767979987492183,
+        "support": 16958.0
+      },
+      "internal_transfers": {
+        "precision": 1.0,
+        "recall": 0.7458333333333333,
+        "f1-score": 0.8544152744630071,
+        "support": 240.0
+      },
+      "loan_disbursements": {
+        "precision": 1.0,
+        "recall": 0.7401960784313726,
+        "f1-score": 0.8507042253521127,
+        "support": 204.0
+      },
+      "loan_instalments": {
+        "precision": 1.0,
+        "recall": 0.7656903765690377,
+        "f1-score": 0.8672985781990521,
+        "support": 239.0
+      },
+      "other": {
+        "precision": 0.09986443741527339,
+        "recall": 0.9692982456140351,
+        "f1-score": 0.1810733306022122,
+        "support": 228.0
+      },
+      "refunds_reversals": {
+        "precision": 0.08199195171026157,
+        "recall": 0.7990196078431373,
+        "f1-score": 0.14872262773722628,
+        "support": 204.0
+      },
+      "salary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 156.0
+      },
+      "accuracy": 0.7879852925273062,
+      "macro avg": {
+        "precision": 0.7717635617152654,
+        "recall": 0.8204924029098233,
+        "f1-score": 0.7052091224136047,
+        "support": 18494.0
+      },
+      "weighted avg": {
+        "precision": 0.9716722526023853,
+        "recall": 0.7879852925273061,
+        "f1-score": 0.8603253723624992,
+        "support": 18494.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        201,
+        0,
+        0,
+        0,
+        0,
+        61,
+        3,
+        0
+      ],
+      [
+        0,
+        13319,
+        0,
+        0,
+        0,
+        1817,
+        1822,
+        0
+      ],
+      [
+        0,
+        0,
+        179,
+        0,
+        0,
+        61,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        151,
+        0,
+        53,
+        0,
+        0
+      ],
+      [
+        0,
+        56,
+        0,
+        0,
+        183,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        0,
+        0,
+        221,
+        0,
+        0
+      ],
+      [
+        0,
+        41,
+        0,
+        0,
+        0,
+        0,
+        163,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        156
+      ]
+    ]
+  },
+  "test": {
+    "rows": 22097,
+    "accuracy": 0.7842693578313799,
+    "macro_f1": 0.7014466573498719,
+    "per_class": {
+      "business_receipts": {
+        "precision": 1.0,
+        "recall": 0.7681159420289855,
+        "f1-score": 0.8688524590163934,
+        "support": 276.0
+      },
+      "common_expenses": {
+        "precision": 0.9898236521079578,
+        "recall": 0.7824913806026083,
+        "f1-score": 0.8740302505999888,
+        "support": 20013.0
+      },
+      "internal_transfers": {
+        "precision": 1.0,
+        "recall": 0.7326732673267327,
+        "f1-score": 0.8457142857142858,
+        "support": 404.0
+      },
+      "loan_disbursements": {
+        "precision": 1.0,
+        "recall": 0.7065217391304348,
+        "f1-score": 0.8280254777070064,
+        "support": 276.0
+      },
+      "loan_instalments": {
+        "precision": 1.0,
+        "recall": 0.7408637873754153,
+        "f1-score": 0.851145038167939,
+        "support": 301.0
+      },
+      "other": {
+        "precision": 0.10465116279069768,
+        "recall": 0.99,
+        "f1-score": 0.18929254302103252,
+        "support": 300.0
+      },
+      "refunds_reversals": {
+        "precision": 0.08668730650154799,
+        "recall": 0.7101449275362319,
+        "f1-score": 0.15451320457232953,
+        "support": 276.0
+      },
+      "salary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 251.0
+      },
+      "accuracy": 0.7842693578313799,
+      "macro avg": {
+        "precision": 0.7726452651750255,
+        "recall": 0.8038513805000511,
+        "f1-score": 0.7014466573498719,
+        "support": 22097.0
+      },
+      "weighted avg": {
+        "precision": 0.9672200658491286,
+        "recall": 0.7842693578313799,
+        "f1-score": 0.8557090261609551,
+        "support": 22097.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        212,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        15660,
+        0,
+        0,
+        0,
+        2288,
+        2065,
+        0
+      ],
+      [
+        0,
+        0,
+        296,
+        0,
+        0,
+        108,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        195,
+        0,
+        81,
+        0,
+        0
+      ],
+      [
+        0,
+        78,
+        0,
+        0,
+        223,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        297,
+        0,
+        0
+      ],
+      [
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        196,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        251
+      ]
+    ]
+  },
+  "unseen_template_test": {
+    "rows": 5567,
+    "accuracy": 0.14370396982216635,
+    "macro_f1": 0.15955405101952605,
+    "per_class": {
+      "business_receipts": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 64.0
+      },
+      "common_expenses": {
+        "precision": 0.807185628742515,
+        "recall": 0.13407598965585837,
+        "f1-score": 0.22995564653701808,
+        "support": 5027.0
+      },
+      "internal_transfers": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 108.0
+      },
+      "loan_disbursements": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 81.0
+      },
+      "loan_instalments": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 78.0
+      },
+      "other": {
+        "precision": 0.023818670764502496,
+        "recall": 0.9538461538461539,
+        "f1-score": 0.046476761619190406,
+        "support": 65.0
+      },
+      "refunds_reversals": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 80.0
+      },
+      "salary": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 64.0
+      },
+      "accuracy": 0.14370396982216635,
+      "macro avg": {
+        "precision": 0.22887553743837719,
+        "recall": 0.26099026793775154,
+        "f1-score": 0.15955405101952605,
+        "support": 5567.0
+      },
+      "weighted avg": {
+        "precision": 0.740662900896051,
+        "recall": 0.14370396982216635,
+        "f1-score": 0.21968888533264547,
+        "support": 5567.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        674,
+        0,
+        0,
+        0,
+        2288,
+        2065,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        108,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        81,
+        0,
+        0
+      ],
+      [
+        0,
+        78,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        62,
+        0,
+        0
+      ],
+      [
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        64
+      ]
+    ]
+  }
+}

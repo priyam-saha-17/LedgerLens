@@ -1,0 +1,11 @@
+{
+  "declared_scope": "Domestic India / INR",
+  "matching_rows": 73,
+  "matching_positive_rows": 2,
+  "required_values": {
+    "Payment_currency": "Indian rupee",
+    "Received_currency": "Indian rupee",
+    "Sender_bank_location": "India",
+    "Receiver_bank_location": "India"
+  }
+}

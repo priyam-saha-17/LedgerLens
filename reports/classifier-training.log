@@ -1,0 +1,30 @@
+{
+  "model": "XGBoost multiclass; 7 stable lexical concepts + direction + log amount; 80 trees, depth 3",
+  "seed": 4242,
+  "classes": [
+    "business_receipts",
+    "common_expenses",
+    "internal_transfers",
+    "loan_disbursements",
+    "loan_instalments",
+    "other",
+    "refunds_reversals",
+    "salary"
+  ],
+  "limitations": "Synthetic development evaluation only; customer split and one unseen narration template. The benchmark informed feature refinement, so this is not an untouched final test. Features are deliberately rule-like lexical concepts; high synthetic scores do not imply semantic understanding or real-statement accuracy. Independent statement labels are still needed.",
+  "validation": {
+    "rows": 18494,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "test": {
+    "rows": 22097,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "unseen_template_test": {
+    "rows": 5569,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  }
+}

@@ -1,0 +1,160 @@
+Loaded full file: 9,504,852 rows
+Training on 5,705,821 rows; validation 1,900,890; test 1,898,141
+{
+  "model": "XGBoost binary AML baseline",
+  "dataset": "https://www.kaggle.com/datasets/berkanoztas/synthetic-transaction-monitoring-dataset-aml",
+  "input_sha256": "5b71ce2ea7b47fe6f19da1aa151776b04ec74560a852c2c077df91d20b8b4ef9",
+  "input_rows": 9504852,
+  "subset_note": "Full input file",
+  "excluded_leakage_columns": [
+    "Is_laundering (target only)",
+    "Laundering_type",
+    "Sender_account",
+    "Receiver_account"
+  ],
+  "features": [
+    "Payment_currency",
+    "Received_currency",
+    "Sender_bank_location",
+    "Receiver_bank_location",
+    "Payment_type",
+    "log_amount",
+    "hour",
+    "day_of_week"
+  ],
+  "categorical_domain": {
+    "Payment_currency": {
+      "UK pounds": 9099293,
+      "Euro": 117164,
+      "Turkish lira": 27996,
+      "Swiss franc": 27492,
+      "Dirham": 27263,
+      "Pakistani rupee": 27196,
+      "Naira": 27143,
+      "US dollar": 26061,
+      "Yen": 25562,
+      "Moroccan dirham": 25395,
+      "Mexican Peso": 24852,
+      "Albanian lek": 24778,
+      "Indian rupee": 24657
+    },
+    "Received_currency": {
+      "UK pounds": 8783655,
+      "Euro": 231911,
+      "Pakistani rupee": 45993,
+      "Yen": 45814,
+      "Moroccan dirham": 45748,
+      "Albanian lek": 45736,
+      "Mexican Peso": 45255,
+      "Naira": 45046,
+      "Indian rupee": 43757,
+      "US dollar": 43664,
+      "Swiss franc": 42931,
+      "Dirham": 42797,
+      "Turkish lira": 42545
+    },
+    "Sender_bank_location": {
+      "UK": 9183088,
+      "Turkey": 20902,
+      "Switzerland": 20503,
+      "Pakistan": 20346,
+      "UAE": 20081,
+      "Nigeria": 20027,
+      "Spain": 19391,
+      "Germany": 19259,
+      "USA": 19027,
+      "Italy": 18895,
+      "France": 18702,
+      "Japan": 18468,
+      "Morocco": 18437,
+      "Austria": 18050,
+      "Mexico": 17662,
+      "Albania": 17648,
+      "India": 17596,
+      "Netherlands": 16770
+    },
+    "Receiver_bank_location": {
+      "UK": 8864634,
+      "Pakistan": 38980,
+      "Austria": 38844,
+      "Albania": 38783,
+      "Japan": 38729,
+      "Morocco": 38704,
+      "Germany": 38540,
+      "France": 38512,
+      "Mexico": 38385,
+      "Nigeria": 38272,
+      "Netherlands": 37314,
+      "Spain": 37288,
+      "India": 36936,
+      "USA": 36850,
+      "Italy": 36517,
+      "Switzerland": 36081,
+      "UAE": 35897,
+      "Turkey": 35586
+    },
+    "Payment_type": {
+      "Credit card": 2012909,
+      "Debit card": 2012103,
+      "Cheque": 2011419,
+      "ACH": 2008807,
+      "Cross-border": 933931,
+      "Cash Withdrawal": 300477,
+      "Cash Deposit": 225206
+    }
+  },
+  "split": "Chronological 60/20/20 on distinct timestamps; training features fitted only on train",
+  "time_ranges": {
+    "train": [
+      "2022-10-07 10:35:19",
+      "2023-04-16 23:01:07"
+    ],
+    "validation": [
+      "2023-04-16 23:01:08",
+      "2023-06-19 23:55:46"
+    ],
+    "test": [
+      "2023-06-19 23:55:48",
+      "2023-08-23 10:57:12"
+    ]
+  },
+  "threshold": 0.9608665704727173,
+  "threshold_selection": "Maximum validation F1; demonstration operating point, not an approved banking policy",
+  "validation": {
+    "rows": 1900890,
+    "positives": 1990,
+    "positive_rate": 0.001046878041338531,
+    "pr_auc_average_precision": 0.07108906345312795,
+    "roc_auc": 0.7988057078006813,
+    "precision": 0.5203252032520326,
+    "recall": 0.06432160804020101,
+    "f1": 0.11449016100178891,
+    "false_positive_rate": 6.214123966506924e-05,
+    "alert_rate": 0.00012941306440667267,
+    "confusion_matrix": {
+      "tn": 1898782,
+      "fp": 118,
+      "fn": 1862,
+      "tp": 128
+    }
+  },
+  "test": {
+    "rows": 1898141,
+    "positives": 2136,
+    "positive_rate": 0.0011253115548318065,
+    "pr_auc_average_precision": 0.09238691396889472,
+    "roc_auc": 0.8100297385591964,
+    "precision": 0.5777027027027027,
+    "recall": 0.0800561797752809,
+    "f1": 0.140625,
+    "false_positive_rate": 6.592809618118096e-05,
+    "alert_rate": 0.00015594205066957618,
+    "confusion_matrix": {
+      "tn": 1895880,
+      "fp": 125,
+      "fn": 1965,
+      "tp": 171
+    }
+  },
+  "limitations": "Synthetic AML detection, not confirmed fraud. Time split includes recurring accounts; IDs are not features. No external real-world validation, no calibrated probabilities. Statement scoring must abstain unless required features are supplied and domain suitability reviewed."
+}

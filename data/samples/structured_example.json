@@ -1,0 +1,17 @@
+{
+  "account": {
+    "holder": "SYNTHETIC DEMO CUSTOMER",
+    "account_number": "DEMO0001",
+    "bank_name": "Demo Bank",
+    "currency": "INR",
+    "period_start": "2024-01-01",
+    "period_end": "2024-01-31",
+    "opening_balance_paise": 1000000,
+    "closing_balance_paise": 10000000
+  },
+  "transactions": [
+    {"date": "2024-01-01", "description": "NEFT SALARY DEMO EMPLOYER", "debit": "", "credit": "50000.00", "balance": "60000.00", "reference": "DEMO1"},
+    {"date": "2024-01-02", "description": "OWN ACCOUNT INTERNAL TRANSFER", "debit": "", "credit": "50000.00", "balance": "110000.00", "reference": "DEMO2"},
+    {"date": "2024-01-03", "description": "NACH RENT PAYMENT", "debit": "10000.00", "credit": "", "balance": "100000.00", "reference": "DEMO3"}
+  ]
+}

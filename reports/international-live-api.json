@@ -1,0 +1,50 @@
+[
+  {
+    "kind": "digital",
+    "id": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+    "currency": "AED",
+    "reconciliation": {
+      "total_credits_paise": 500000,
+      "total_debits_paise": 50000,
+      "computed_closing_paise": 550000,
+      "reported_closing_paise": 550000,
+      "closing_discrepancy_paise": 0,
+      "last_row_matches_closing": true,
+      "row_errors": [],
+      "status": "passed"
+    },
+    "transactions": 2,
+    "aml": {
+      "status": "scored",
+      "declared_geography": "UAE",
+      "parsed_currency": "AED",
+      "scored_transactions": 2,
+      "flagged_transactions": 0,
+      "reason": "Full-dataset SAML-D model uses AED source-currency inputs and recorded country metadata. Missing countries remain unknown for new records. Scores are review signals, not confirmed fraud."
+    }
+  },
+  {
+    "kind": "scanned",
+    "id": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+    "currency": "AED",
+    "reconciliation": {
+      "total_credits_paise": 500000,
+      "total_debits_paise": 50000,
+      "computed_closing_paise": 550000,
+      "reported_closing_paise": 550000,
+      "closing_discrepancy_paise": 0,
+      "last_row_matches_closing": true,
+      "row_errors": [],
+      "status": "passed"
+    },
+    "transactions": 2,
+    "aml": {
+      "status": "scored",
+      "declared_geography": "UAE",
+      "parsed_currency": "AED",
+      "scored_transactions": 2,
+      "flagged_transactions": 0,
+      "reason": "Full-dataset SAML-D model uses AED source-currency inputs and recorded country metadata. Missing countries remain unknown for new records. Scores are review signals, not confirmed fraud."
+    }
+  }
+]

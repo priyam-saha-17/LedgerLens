@@ -1,0 +1,795 @@
+{
+  "id": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+  "filename": "arabic_aed_scanned.pdf",
+  "account": {
+    "holder": "عميل تجريبي",
+    "account_number": "DEMO-AED-001",
+    "country": "UAE",
+    "bank_name": null,
+    "currency": "AED",
+    "minor_unit": 2,
+    "currency_source": "document",
+    "currency_raw": "AED",
+    "schema_version": 2,
+    "language": "ar",
+    "ocr_languages": "ara+eng",
+    "number_locale": "auto",
+    "date_order": "DMY",
+    "opening_balance_paise": 100000,
+    "closing_balance_paise": 550000,
+    "period_start": "2024-01-01",
+    "period_end": "2024-01-31"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "processed",
+      "method": "local_multilingual_ocr",
+      "rows": 2,
+      "errors": [],
+      "ocr_evidence": [
+        {
+          "text": "DEMO-AED-001",
+          "confidence": 0.89,
+          "bbox_pixels": [
+            [
+              743,
+              480
+            ],
+            [
+              1009,
+              480
+            ],
+            [
+              1009,
+              507
+            ],
+            [
+              743,
+              507
+            ]
+          ],
+          "line": [
+            1,
+            1,
+            1
+          ],
+          "order": 4
+        },
+        {
+          "text": "العملة",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1819,
+              579
+            ],
+            [
+              1902,
+              579
+            ],
+            [
+              1902,
+              607
+            ],
+            [
+              1819,
+              607
+            ]
+          ],
+          "line": [
+            2,
+            1,
+            1
+          ],
+          "order": 8
+        },
+        {
+          "text": "AED",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              939,
+              580
+            ],
+            [
+              1010,
+              580
+            ],
+            [
+              1010,
+              606
+            ],
+            [
+              939,
+              606
+            ]
+          ],
+          "line": [
+            3,
+            1,
+            1
+          ],
+          "order": 12
+        },
+        {
+          "text": "الدولة",
+          "confidence": 0.93,
+          "bbox_pixels": [
+            [
+              1822,
+              678
+            ],
+            [
+              1902,
+              678
+            ],
+            [
+              1902,
+              713
+            ],
+            [
+              1822,
+              713
+            ]
+          ],
+          "line": [
+            4,
+            1,
+            1
+          ],
+          "order": 16
+        },
+        {
+          "text": "UAE",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              943,
+              679
+            ],
+            [
+              1010,
+              679
+            ],
+            [
+              1010,
+              705
+            ],
+            [
+              943,
+              705
+            ]
+          ],
+          "line": [
+            5,
+            1,
+            1
+          ],
+          "order": 20
+        },
+        {
+          "text": "01/01/2024",
+          "confidence": 0.92,
+          "bbox_pixels": [
+            [
+              576,
+              777
+            ],
+            [
+              774,
+              777
+            ],
+            [
+              774,
+              807
+            ],
+            [
+              576,
+              807
+            ]
+          ],
+          "line": [
+            6,
+            1,
+            1
+          ],
+          "order": 24
+        },
+        {
+          "text": "-",
+          "confidence": 0.92,
+          "bbox_pixels": [
+            [
+              788,
+              793
+            ],
+            [
+              798,
+              793
+            ],
+            [
+              798,
+              796
+            ],
+            [
+              788,
+              796
+            ]
+          ],
+          "line": [
+            6,
+            1,
+            1
+          ],
+          "order": 25
+        },
+        {
+          "text": "31/01/2024",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              813,
+              777
+            ],
+            [
+              1010,
+              777
+            ],
+            [
+              1010,
+              807
+            ],
+            [
+              813,
+              807
+            ]
+          ],
+          "line": [
+            6,
+            1,
+            1
+          ],
+          "order": 26
+        },
+        {
+          "text": "1,000.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              860,
+              877
+            ],
+            [
+              1010,
+              877
+            ],
+            [
+              1010,
+              907
+            ],
+            [
+              860,
+              907
+            ]
+          ],
+          "line": [
+            7,
+            1,
+            1
+          ],
+          "order": 30
+        },
+        {
+          "text": "الرصيد",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1809,
+              876
+            ],
+            [
+              1902,
+              876
+            ],
+            [
+              1902,
+              912
+            ],
+            [
+              1809,
+              912
+            ]
+          ],
+          "line": [
+            8,
+            1,
+            1
+          ],
+          "order": 34
+        },
+        {
+          "text": "الافتتاحي",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1669,
+              876
+            ],
+            [
+              1793,
+              876
+            ],
+            [
+              1793,
+              912
+            ],
+            [
+              1669,
+              912
+            ]
+          ],
+          "line": [
+            8,
+            1,
+            1
+          ],
+          "order": 35
+        },
+        {
+          "text": "5,500.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              859,
+              976
+            ],
+            [
+              1010,
+              976
+            ],
+            [
+              1010,
+              1006
+            ],
+            [
+              859,
+              1006
+            ]
+          ],
+          "line": [
+            9,
+            1,
+            1
+          ],
+          "order": 39
+        },
+        {
+          "text": "الرصيد",
+          "confidence": 0.92,
+          "bbox_pixels": [
+            [
+              1809,
+              975
+            ],
+            [
+              1902,
+              975
+            ],
+            [
+              1902,
+              1011
+            ],
+            [
+              1809,
+              1011
+            ]
+          ],
+          "line": [
+            10,
+            1,
+            1
+          ],
+          "order": 43
+        },
+        {
+          "text": "الختامي",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1685,
+              975
+            ],
+            [
+              1792,
+              975
+            ],
+            [
+              1792,
+              1011
+            ],
+            [
+              1685,
+              1011
+            ]
+          ],
+          "line": [
+            10,
+            1,
+            1
+          ],
+          "order": 44
+        },
+        {
+          "text": "التاريخ",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1827,
+              1234
+            ],
+            [
+              1912,
+              1234
+            ],
+            [
+              1912,
+              1270
+            ],
+            [
+              1827,
+              1270
+            ]
+          ],
+          "line": [
+            11,
+            1,
+            1
+          ],
+          "order": 48
+        },
+        {
+          "text": "الوصف",
+          "confidence": 0.91,
+          "bbox_pixels": [
+            [
+              1465,
+              1234
+            ],
+            [
+              1565,
+              1234
+            ],
+            [
+              1565,
+              1270
+            ],
+            [
+              1465,
+              1270
+            ]
+          ],
+          "line": [
+            12,
+            1,
+            1
+          ],
+          "order": 52
+        },
+        {
+          "text": "مدين",
+          "confidence": 0.9,
+          "bbox_pixels": [
+            [
+              1000,
+              1246
+            ],
+            [
+              1069,
+              1246
+            ],
+            [
+              1069,
+              1270
+            ],
+            [
+              1000,
+              1270
+            ]
+          ],
+          "line": [
+            13,
+            1,
+            1
+          ],
+          "order": 56
+        },
+        {
+          "text": "دائن",
+          "confidence": 0.92,
+          "bbox_pixels": [
+            [
+              714,
+              1234
+            ],
+            [
+              772,
+              1234
+            ],
+            [
+              772,
+              1270
+            ],
+            [
+              714,
+              1270
+            ]
+          ],
+          "line": [
+            14,
+            1,
+            1
+          ],
+          "order": 60
+        },
+        {
+          "text": "01/01/2024",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              1715,
+              1354
+            ],
+            [
+              1914,
+              1354
+            ],
+            [
+              1914,
+              1384
+            ],
+            [
+              1715,
+              1384
+            ]
+          ],
+          "line": [
+            15,
+            1,
+            1
+          ],
+          "order": 64
+        },
+        {
+          "text": "5,000.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              621,
+              1354
+            ],
+            [
+              772,
+              1354
+            ],
+            [
+              772,
+              1384
+            ],
+            [
+              621,
+              1384
+            ]
+          ],
+          "line": [
+            16,
+            1,
+            1
+          ],
+          "order": 68
+        },
+        {
+          "text": "6,000.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              322,
+              1354
+            ],
+            [
+              474,
+              1354
+            ],
+            [
+              474,
+              1384
+            ],
+            [
+              322,
+              1384
+            ]
+          ],
+          "line": [
+            17,
+            1,
+            1
+          ],
+          "order": 72
+        },
+        {
+          "text": "02/01/2024",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              1715,
+              1473
+            ],
+            [
+              1914,
+              1473
+            ],
+            [
+              1914,
+              1503
+            ],
+            [
+              1715,
+              1503
+            ]
+          ],
+          "line": [
+            18,
+            1,
+            1
+          ],
+          "order": 76
+        },
+        {
+          "text": "500.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              952,
+              1473
+            ],
+            [
+              1070,
+              1473
+            ],
+            [
+              1070,
+              1500
+            ],
+            [
+              952,
+              1500
+            ]
+          ],
+          "line": [
+            19,
+            1,
+            1
+          ],
+          "order": 80
+        },
+        {
+          "text": "5,500.00",
+          "confidence": 0.96,
+          "bbox_pixels": [
+            [
+              323,
+              1473
+            ],
+            [
+              474,
+              1473
+            ],
+            [
+              474,
+              1503
+            ],
+            [
+              323,
+              1503
+            ]
+          ],
+          "line": [
+            20,
+            1,
+            1
+          ],
+          "order": 84
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2024-01-01",
+      "timestamp_raw": "01/01/2024",
+      "description": "راتب شهري",
+      "debit_paise": 0,
+      "credit_paise": 500000,
+      "balance_paise": 600000,
+      "debit_minor": 0,
+      "credit_minor": 500000,
+      "balance_minor": 600000,
+      "currency": "AED",
+      "reference": "",
+      "id": "a84a9eb069d603648df1c89f",
+      "statement_id": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+      "page": 1,
+      "row": 1,
+      "bbox": [
+        42.285714285714285,
+        374.0,
+        552.5714285714286,
+        408.0
+      ],
+      "raw_cells": [
+        "6,000.00",
+        "5,000.00",
+        "",
+        "راتب شهري",
+        "01/01/2024"
+      ],
+      "extraction_method": "local_multilingual_ocr",
+      "ocr_cell_confidence": [
+        96.0,
+        96.0,
+        100,
+        75.0,
+        96.0
+      ]
+    },
+    {
+      "date": "2024-01-02",
+      "timestamp_raw": "02/01/2024",
+      "description": "إيجار شهري",
+      "debit_paise": 50000,
+      "credit_paise": 0,
+      "balance_paise": 550000,
+      "debit_minor": 50000,
+      "credit_minor": 0,
+      "balance_minor": 550000,
+      "currency": "AED",
+      "reference": "",
+      "id": "71267501b7080143df4e7163",
+      "statement_id": "f6fb6f273f79c457995a063d9dbc89ce3744edf448b3d7702901d5b1b36d54ed",
+      "page": 1,
+      "row": 2,
+      "bbox": [
+        42.285714285714285,
+        408.0,
+        552.5714285714286,
+        442.2857142857143
+      ],
+      "raw_cells": [
+        "5,500.00",
+        "",
+        "500.00",
+        "إيجار شهري",
+        "02/01/2024"
+      ],
+      "extraction_method": "local_multilingual_ocr",
+      "ocr_cell_confidence": [
+        96.0,
+        100,
+        96.0,
+        72.0,
+        96.0
+      ]
+    }
+  ],
+  "warnings": [],
+  "reconciliation": {
+    "total_credits_paise": 500000,
+    "total_debits_paise": 50000,
+    "computed_closing_paise": 550000,
+    "reported_closing_paise": 550000,
+    "closing_discrepancy_paise": 0,
+    "last_row_matches_closing": true,
+    "row_errors": [],
+    "status": "passed"
+  }
+}

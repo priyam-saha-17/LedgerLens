@@ -1,0 +1,25 @@
+{
+  "seed": 4242,
+  "upstream_repository": "https://github.com/mbazouz/synthetic-bank-dataset",
+  "upstream_commit": "7418fa18ebc261c81a0133ead633d63e84a03cf9",
+  "source_sha256": "3780a1981a5e3657b200fff9136846b4a8be076c41e5272067b33118736ecb5d",
+  "rows": 107957,
+  "class_counts": {
+    "common_expenses": 97544,
+    "internal_transfers": 1832,
+    "business_receipts": 1621,
+    "other": 1572,
+    "loan_instalments": 1518,
+    "refunds_reversals": 1392,
+    "loan_disbursements": 1392,
+    "salary": 1086
+  },
+  "split_counts": {
+    "train": 67366,
+    "test": 22097,
+    "validation": 18494
+  },
+  "currency": "INR",
+  "amount_scale": 100,
+  "note": "Synthetic localisation adapter, not a validated Indian banking simulator; held-out customers and narration family. No real-data accuracy implied."
+}

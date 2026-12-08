@@ -1,0 +1,140 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "evaluation": "Identical natural-prevalence chronological test rows; thresholds chosen on the same calibration window",
+  "models": {
+    "v1": {
+      "artifact": "models/archive/aml-v1.joblib",
+      "saved_threshold": 0.9608665704727173,
+      "saved_operating_point": {
+        "rows": 1898141,
+        "positives": 2136,
+        "positive_rate": 0.0011253115548318065,
+        "accuracy": 0.9988989226827723,
+        "pr_auc_average_precision": 0.09238691396889472,
+        "roc_auc": 0.8100297385591964,
+        "precision": 0.5777027027027027,
+        "recall": 0.0800561797752809,
+        "f1": 0.140625,
+        "false_positive_rate": 6.592809618118096e-05,
+        "alert_rate": 0.00015594205066957618,
+        "confusion_matrix": {
+          "tn": 1895880,
+          "fp": 125,
+          "fn": 1965,
+          "tp": 171
+        }
+      },
+      "matched_87pct_calibration_recall": {
+        "threshold": 0.32372215390205383,
+        "test": {
+          "rows": 1898141,
+          "positives": 2136,
+          "positive_rate": 0.0011253115548318065,
+          "accuracy": 0.4908128532074277,
+          "pr_auc_average_precision": 0.09238691396889472,
+          "roc_auc": 0.8100297385591964,
+          "precision": 0.0019007223778036947,
+          "recall": 0.8614232209737828,
+          "f1": 0.0037930753698506166,
+          "false_positive_rate": 0.5096046687640592,
+          "alert_rate": 0.5100005742460649,
+          "confusion_matrix": {
+            "tn": 929792,
+            "fp": 966213,
+            "fn": 296,
+            "tp": 1840
+          }
+        }
+      },
+      "calibration_f1_operating_point": {
+        "threshold": 0.9608665704727173,
+        "test": {
+          "rows": 1898141,
+          "positives": 2136,
+          "positive_rate": 0.0011253115548318065,
+          "accuracy": 0.9988989226827723,
+          "pr_auc_average_precision": 0.09238691396889472,
+          "roc_auc": 0.8100297385591964,
+          "precision": 0.5777027027027027,
+          "recall": 0.0800561797752809,
+          "f1": 0.140625,
+          "false_positive_rate": 6.592809618118096e-05,
+          "alert_rate": 0.00015594205066957618,
+          "confusion_matrix": {
+            "tn": 1895880,
+            "fp": 125,
+            "fn": 1965,
+            "tp": 171
+          }
+        }
+      }
+    },
+    "v2": {
+      "artifact": "models/aml.joblib",
+      "saved_threshold": 0.9711941480636597,
+      "saved_operating_point": {
+        "rows": 1898141,
+        "positives": 2136,
+        "positive_rate": 0.0011253115548318065,
+        "accuracy": 0.9989616156017914,
+        "pr_auc_average_precision": 0.09822979533594191,
+        "roc_auc": 0.8098636580303429,
+        "precision": 1.0,
+        "recall": 0.07724719101123595,
+        "f1": 0.14341590612777053,
+        "false_positive_rate": 0.0,
+        "alert_rate": 8.692715662324348e-05,
+        "confusion_matrix": {
+          "tn": 1896005,
+          "fp": 0,
+          "fn": 1971,
+          "tp": 165
+        }
+      },
+      "matched_87pct_calibration_recall": {
+        "threshold": 0.324374258518219,
+        "test": {
+          "rows": 1898141,
+          "positives": 2136,
+          "positive_rate": 0.0011253115548318065,
+          "accuracy": 0.44719754749515445,
+          "pr_auc_average_precision": 0.09822979533594191,
+          "roc_auc": 0.8098636580303429,
+          "precision": 0.0018164016597857807,
+          "recall": 0.8937265917602997,
+          "f1": 0.003625435018967539,
+          "false_positive_rate": 0.5533055028863321,
+          "alert_rate": 0.5536885826711504,
+          "confusion_matrix": {
+            "tn": 846935,
+            "fp": 1049070,
+            "fn": 227,
+            "tp": 1909
+          }
+        }
+      },
+      "calibration_f1_operating_point": {
+        "threshold": 0.9711941480636597,
+        "test": {
+          "rows": 1898141,
+          "positives": 2136,
+          "positive_rate": 0.0011253115548318065,
+          "accuracy": 0.9989616156017914,
+          "pr_auc_average_precision": 0.09822979533594191,
+          "roc_auc": 0.8098636580303429,
+          "precision": 1.0,
+          "recall": 0.07724719101123595,
+          "f1": 0.14341590612777053,
+          "false_positive_rate": 0.0,
+          "alert_rate": 8.692715662324348e-05,
+          "confusion_matrix": {
+            "tn": 1896005,
+            "fp": 0,
+            "fn": 1971,
+            "tp": 165
+          }
+        }
+      }
+    }
+  }
+}

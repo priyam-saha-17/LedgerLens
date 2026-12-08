@@ -1,0 +1,38 @@
+..........F                                                              [100%]
+=================================== FAILURES ===================================
+_________________ test_structured_bad_row_is_retained_as_error _________________
+
+tmp_path = PosixPath('/private/var/folders/q4/7mvv1df14m974164xsbjjl_00000gn/T/pytest-of-priyam/pytest-11/test_structured_bad_row_is_ret0')
+
+    def test_structured_bad_row_is_retained_as_error(tmp_path):
+        p=tmp_path/'input.csv'
+        p.write_text('date,description,debit,credit,balance\n2024-01-01,Salary,,100.00,200.00\n2024-01-02,Unknown,1O0.00,,100.00\n')
+>       d=extract_structured(p,{'opening_balance_paise':10000,'closing_balance_paise':10000})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_extraction.py:35:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ledgerlens/extraction.py:181: in extract_structured
+    account=dict(account);account['currency']=resolve_currency(account.get('currency'))
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+value = None, override = None
+
+    def resolve_currency(value=None,override=None):
+        codes=currency_codes(value or '')
+        if override:
+            selected=unicode_text(override).strip().upper()
+            if selected not in get_global('all_currencies'):raise ValueError('Provide a valid ISO currency code, for example AED or USD')
+            if codes and codes!={selected}:raise ValueError(f'Currency override {selected} conflicts with printed currency {sorted(codes)}')
+            return selected
+        if len(codes)==1:return next(iter(codes))
+        if len(codes)>1:raise ValueError(f'Multiple source currencies found: {sorted(codes)}; select the account currency')
+        if value and any(symbol in unicode_text(value) for symbol in AMBIGUOUS):raise ValueError('Ambiguous currency symbol; confirm an ISO code such as USD, AED, or INR')
+>       raise ValueError('Account currency could not be identified; confirm an ISO currency code')
+E       ValueError: Account currency could not be identified; confirm an ISO currency code
+
+ledgerlens/currency.py:35: ValueError
+=========================== short test summary info ============================
+FAILED tests/test_extraction.py::test_structured_bad_row_is_retained_as_error
+1 failed, 10 passed in 2.98s

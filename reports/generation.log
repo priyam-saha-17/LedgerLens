@@ -1,0 +1,14 @@
+12:07:53 | INFO | === synthetic banking dataset ===
+12:07:53 | INFO | Customers: 120 | country: uk | window: 2024-01-01 -> 2024-12-31 | seed: 4242
+12:07:53 | INFO | Bank presets: retail_mass, private, young_neobank, regional
+12:07:58 | INFO | Generated 120 customers in 4.7s
+12:07:59 | INFO | Generated 355 accounts in 0.6s
+12:07:59 | INFO | Generated 120 trajectories in 0.0s
+12:07:59 | INFO | Generated 219 cards in 0.1s
+12:07:59 | INFO | Generated 848 subscriptions in 0.0s
+12:07:59 | INFO | Generated 37 loans in 0.0s
+12:07:59 | INFO | Generating transactions over 366 days for 120 customers...
+Customers:   0%|          | 0/120 [00:00<?, ?cust/s]Customers:   1%|          | 1/120 [00:00<00:14,  8.15cust/s]Customers:   2%|▏         | 2/120 [00:00<00:26,  4.39cust/s]Customers:   2%|▎         | 3/120 [00:00<00:29,  3.99cust/s]Customers:   3%|▎         | 4/120 [00:00<00:26,  4.33cust/s]Customers:   4%|▍         | 5/120 [00:01<00:21,  5.24cust/s]Customers:   5%|▌         | 6/120 [00:01<00:19,  5.91cust/s]Customers:   7%|▋         | 8/120 [00:01<00:13,  8.45cust/s]Customers:   8%|▊         | 9/120 [00:01<00:14,  7.56cust/s]Customers:   8%|▊         | 10/120 [00:01<00:14,  7.49cust/s]Customers:  10%|█         | 12/120 [00:01<00:11,  9.36cust/s]Customers:  12%|█▎        | 15/120 [00:01<00:07, 13.16cust/s]Customers:  15%|█▌        | 18/120 [00:01<00:06, 16.67cust/s]Customers:  18%|█▊        | 22/120 [00:02<00:04, 21.66cust/s]Customers:  22%|██▏       | 26/120 [00:02<00:03, 24.04cust/s]Customers:  27%|██▋       | 32/120 [00:02<00:02, 32.24cust/s]Customers:  32%|███▏      | 38/120 [00:02<00:02, 38.57cust/s]Customers:  38%|███▊      | 45/120 [00:02<00:01, 46.51cust/s]Customers:  42%|████▏     | 50/120 [00:02<00:01, 41.68cust/s]Customers:  46%|████▌     | 55/120 [00:02<00:01, 39.59cust/s]Customers:  50%|█████     | 60/120 [00:03<00:01, 35.86cust/s]Customers:  53%|█████▎    | 64/120 [00:03<00:01, 30.39cust/s]Customers:  57%|█████▋    | 68/120 [00:03<00:01, 30.95cust/s]Customers:  60%|██████    | 72/120 [00:03<00:01, 32.80cust/s]Customers:  64%|██████▍   | 77/120 [00:03<00:01, 34.38cust/s]Customers:  68%|██████▊   | 82/120 [00:03<00:01, 36.63cust/s]Customers:  72%|███████▎  | 87/120 [00:03<00:00, 38.99cust/s]Customers:  77%|███████▋  | 92/120 [00:04<00:01, 21.03cust/s]Customers:  80%|████████  | 96/120 [00:04<00:01, 23.02cust/s]Customers:  83%|████████▎ | 100/120 [00:04<00:00, 24.32cust/s]Customers:  87%|████████▋ | 104/120 [00:04<00:00, 26.65cust/s]Customers:  92%|█████████▏| 110/120 [00:04<00:00, 33.08cust/s]Customers:  96%|█████████▌| 115/120 [00:04<00:00, 34.24cust/s]Customers:  99%|█████████▉| 119/120 [00:05<00:00, 11.14cust/s]Customers: 100%|██████████| 120/120 [00:05<00:00, 20.13cust/s]
+12:08:05 | INFO | Wrote 100997 transactions in 6.0s (16737 tx/s)
+12:08:05 | INFO | Generation done in 11.5s
+12:08:05 | INFO | Report: data/generated/upstream/generation_report.json

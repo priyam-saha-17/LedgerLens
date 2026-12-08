@@ -1,0 +1,76 @@
+Full dataset 9,504,852; train 5,705,821; validation 1,900,890; test 1,898,141
+Training-only notebook-style temporal CV tuning...
+Fitting 2 folds for each of 9 candidates, totalling 18 fits
+[CV] END .......model__learning_rate=0.1, model__max_depth=4; total time=   3.6s
+[CV] END .......model__learning_rate=0.1, model__max_depth=4; total time=   5.9s
+[CV] END .......model__learning_rate=0.1, model__max_depth=8; total time=   3.2s
+[CV] END .......model__learning_rate=0.1, model__max_depth=8; total time=   6.5s
+[CV] END ......model__learning_rate=0.1, model__max_depth=16; total time=   4.0s
+[CV] END ......model__learning_rate=0.1, model__max_depth=16; total time=   7.3s
+[CV] END .......model__learning_rate=0.2, model__max_depth=4; total time=   3.0s
+[CV] END .......model__learning_rate=0.2, model__max_depth=4; total time=   5.8s
+[CV] END .......model__learning_rate=0.2, model__max_depth=8; total time=   3.4s
+[CV] END .......model__learning_rate=0.2, model__max_depth=8; total time=   6.4s
+[CV] END ......model__learning_rate=0.2, model__max_depth=16; total time=   3.8s
+[CV] END ......model__learning_rate=0.2, model__max_depth=16; total time=   7.1s
+[CV] END .......model__learning_rate=0.3, model__max_depth=4; total time=   3.1s
+[CV] END .......model__learning_rate=0.3, model__max_depth=4; total time=   6.3s
+[CV] END .......model__learning_rate=0.3, model__max_depth=8; total time=   4.8s
+[CV] END .......model__learning_rate=0.3, model__max_depth=8; total time=   7.1s
+[CV] END ......model__learning_rate=0.3, model__max_depth=16; total time=   3.7s
+[CV] END ......model__learning_rate=0.3, model__max_depth=16; total time=   7.5s
+Best training-only CV parameters: {'learning_rate': 0.3, 'max_depth': 4}
+Train class counts: normal=5,700,074; positive=5,747
+Applying SMOTENC to training rows only...
+Training full-data candidate smotenc...
+[0]	validation_0-aucpr:0.03196
+[78]	validation_0-aucpr:0.03488
+Training full-data candidate weighted...
+[0]	validation_0-aucpr:0.03188
+[100]	validation_0-aucpr:0.02648
+[103]	validation_0-aucpr:0.02616
+Selected smotenc using first validation window only
+{
+  "candidate": ".runtime/aml-v2-run/aml.joblib",
+  "selected_candidate": "smotenc",
+  "threshold": 0.023793382570147514,
+  "test": {
+    "rows": 1898141,
+    "positives": 2136,
+    "positive_rate": 0.0011253115548318065,
+    "accuracy": 0.4407306938736374,
+    "pr_auc_average_precision": 0.07539810578834137,
+    "roc_auc": 0.7958997767551202,
+    "precision": 0.0017607554694407345,
+    "recall": 0.8764044943820225,
+    "f1": 0.0035144501725309675,
+    "false_positive_rate": 0.5597601272148544,
+    "alert_rate": 0.56011645078,
+    "confusion_matrix": {
+      "tn": 834697,
+      "fp": 1061308,
+      "fn": 264,
+      "tp": 1872
+    }
+  },
+  "test_at_f1_threshold": {
+    "rows": 1898141,
+    "positives": 2136,
+    "positive_rate": 0.0011253115548318065,
+    "accuracy": 0.9989442301704667,
+    "pr_auc_average_precision": 0.07539810578834137,
+    "roc_auc": 0.7958997767551202,
+    "precision": 0.9647887323943662,
+    "recall": 0.06413857677902622,
+    "f1": 0.1202809482001756,
+    "false_positive_rate": 2.6371238472472382e-06,
+    "alert_rate": 7.48100378212156e-05,
+    "confusion_matrix": {
+      "tn": 1896000,
+      "fp": 5,
+      "fn": 1999,
+      "tp": 137
+    }
+  },
+  "elapsed_seconds": 373.26
+}

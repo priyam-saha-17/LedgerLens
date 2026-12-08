@@ -1,0 +1,42 @@
+.explanation-intro>p{font-size:13px;color:#647567;max-width:760px}
+.explanation-flow{display:flex;flex-wrap:wrap;gap:12px 22px;list-style:none;padding:0;margin:22px 0 30px}
+.explanation-flow li{display:flex;align-items:center;gap:8px;font-size:11px;color:#5f7563}
+.explanation-flow li>span{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#eaf1e9;color:#4b7151;font-size:10px}
+.method-badge{display:inline-block;flex-shrink:0;font-size:10px;color:#5e7b5c;background:#edf3e9;border-radius:5px;padding:6px 9px;white-space:nowrap}
+.explanation-table{white-space:normal;min-width:720px;table-layout:fixed}
+.explanation-table th{font-size:11px;letter-spacing:0}
+.explanation-table thead th:first-child{width:17%}
+.explanation-table thead th:nth-child(2){width:30%}
+.explanation-table thead th:nth-child(3){width:29%}
+.explanation-table th[scope=row]{background:white;font-size:12px;color:#47644a;font-weight:550;vertical-align:top;line-height:1.65;border-top:0}
+.explanation-table td{font-size:12px;line-height:1.75;color:#667665;vertical-align:top;padding-top:15px;padding-bottom:15px;overflow-wrap:anywhere}
+.technology-table thead th:first-child{width:21%}.technology-table thead th:nth-child(2){width:36%}.technology-table thead th:nth-child(3){width:43%}.technology-table td:nth-child(2){font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11px;color:#4f6b4b;line-height:1.85}.explanation-models .method-badge{white-space:normal;text-align:center;max-width:135px;line-height:1.5}
+.explanation-note{font-size:11px;line-height:1.65;padding:15px 22px 19px;color:#7b8a74}
+.explanation-context{background:#f6f9f2;border-top:1px solid #e8eee1;padding:16px 22px;margin-top:0}
+.explanation-context strong{font-size:11px;font-weight:550;color:#58724e}
+.explanation-context p{font-size:11px;margin:6px 0 0;color:#788b6d}
+.explanation-heading{margin:30px 0 17px}
+.explanation-heading p{font-size:12px;margin-top:7px}
+.explanation-models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.explanation-models .card-heading{padding-bottom:14px;align-items:center}
+.explanation-models .card-heading h3{margin:0;font-size:14px;color:#3f5f43;font-weight:600}
+.explanation-body{padding:0 22px 22px}
+.explanation-body>p{font-size:12px;line-height:1.75;color:#65755f}
+.explanation-body dl{margin:18px 0 0}
+.explanation-body dl>div{border-top:1px solid #edf1e7;padding:12px 0;display:grid;grid-template-columns:76px 1fr;gap:13px}
+.explanation-body dt{font-size:11px;font-weight:550;color:#596f50;line-height:1.7}
+.explanation-body dd{margin:0;font-size:12px;line-height:1.75;color:#728167;overflow-wrap:anywhere}
+.explanation-body details{border-top:1px solid #edf1e7;padding-top:14px;margin-top:12px;color:#648159;font-size:11px}
+.explanation-body summary{cursor:pointer;line-height:1.7}
+.explanation-body details p{font-size:12px;line-height:1.75;margin-top:12px;color:#728167}
+.indicator-list{padding-left:17px;margin:12px 0 0;color:#6c7e60;font-size:11px;line-height:1.9}
+.indicator-list li{margin-bottom:6px}
+.explanation-body .explanation-caution{margin-top:10px;font-size:11px;color:#8a7956}
+.explanation-body dl.explanation-steps>div{grid-template-columns:minmax(155px,29%) 1fr;padding:15px 0}
+.explanation-details>summary{padding:21px 22px;cursor:pointer;font-size:13px;color:#58764e;font-weight:500}
+.explanation-details>.explanation-body{padding-top:0}
+.modal .explanation-table{min-width:650px}
+.modal .explanation-note{padding-left:0;padding-right:0}
+.modal .explanation-context{border-radius:7px;border:0;padding:14px}
+@media(max-width:1100px){.explanation-models{grid-template-columns:1fr;gap:0}}
+@media(max-width:760px){.explanation-flow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:24px}.explanation-flow li{font-size:10px}.explanation-body{padding:0 16px 18px}.explanation-note{padding:14px 16px}.explanation-context{padding:15px 16px}.explanation-body dl.explanation-steps>div{grid-template-columns:1fr;gap:5px}.method-badge{font-size:9px;padding:5px 7px}.explanation-models .card-heading h3{font-size:13px}.explanation-heading{margin-top:25px}.explanation-details>summary{padding:18px 16px}}

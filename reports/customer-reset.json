@@ -1,0 +1,18 @@
+{
+  "removed_records": {
+    "incident_events": 1,
+    "aml_assessments": 1444,
+    "corrections": 0,
+    "incidents": 46,
+    "statements": 6
+  },
+  "removed_transactions": 484,
+  "remaining": {
+    "incident_events": 0,
+    "aml_assessments": 0,
+    "corrections": 0,
+    "incidents": 0,
+    "statements": 0
+  },
+  "backup": ".runtime/backups/before-customer-reset-20261031-182643.db"
+}

@@ -1,0 +1,23 @@
+# Create a NEW Blueprint from this file; it does not reference Bolna services.
+services:
+  - type: web
+    name: ledgerlens
+    runtime: docker
+    repo: https://github.com/priyam-saha-17/LedgerLens
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: LEDGERLENS_DATABASE_URL
+        sync: false
+      - key: LEDGERLENS_ACCESS_USER
+        value: ledgerlens
+      - key: LEDGERLENS_ACCESS_PASSWORD
+        generateValue: true
+      - key: OMP_NUM_THREADS
+        value: "2"
+      - key: OPENBLAS_NUM_THREADS
+        value: "2"

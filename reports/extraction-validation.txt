@@ -1,0 +1,422 @@
+digital_type2_00001.pdf {
+  "pages": 6,
+  "rows": 160,
+  "page_statuses": [
+    {
+      "page": 1,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 15,
+      "errors": []
+    },
+    {
+      "page": 2,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 34,
+      "errors": []
+    },
+    {
+      "page": 3,
+      "status": "partial",
+      "method": "digital_table",
+      "rows": 34,
+      "errors": [
+        {
+          "row": 15,
+          "error": "Required monetary value is missing",
+          "raw_cells": [
+            "64",
+            "S74004038",
+            "08/02/2024",
+            "08/02/2024 01:26:29 PM",
+            "-",
+            "FAILED-INSUFFICIENT FUNDS-CASH\nWITHDRAWAL-Karthik Menon",
+            "DR",
+            "",
+            "3,112,885.59"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 35,
+      "errors": []
+    },
+    {
+      "page": 5,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 35,
+      "errors": []
+    },
+    {
+      "page": 6,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 7,
+      "errors": []
+    }
+  ],
+  "reconciliation": {
+    "total_credits_paise": 3417352347,
+    "total_debits_paise": 3534330156,
+    "computed_closing_paise": 10929408,
+    "reported_closing_paise": 11011037,
+    "closing_discrepancy_paise": 81629,
+    "last_row_matches_closing": true,
+    "row_errors": [
+      {
+        "transaction_id": "a40eac029a21f99d33f9b585",
+        "page": 2,
+        "date": "2024-01-12",
+        "expected_paise": 50264226,
+        "observed_paise": 54943679,
+        "difference_paise": 4679453
+      },
+      {
+        "transaction_id": "69399df124c423d5387c0887",
+        "page": 2,
+        "date": "2024-01-13",
+        "expected_paise": 64743514,
+        "observed_paise": 85326722,
+        "difference_paise": 20583208
+      },
+      {
+        "transaction_id": "52c28c97b171d87bed0ea423",
+        "page": 2,
+        "date": "2024-01-20",
+        "expected_paise": 47327062,
+        "observed_paise": 43011491,
+        "difference_paise": -4315571
+      },
+      {
+        "transaction_id": "16cd6cf4c2a1f9185fa5fb41",
+        "page": 2,
+        "date": "2024-01-22",
+        "expected_paise": 26604766,
+        "observed_paise": 42852525,
+        "difference_paise": 16247759
+      },
+      {
+        "transaction_id": "c514344349bca563d2d3bb67",
+        "page": 4,
+        "date": "2024-02-20",
+        "expected_paise": 150404674,
+        "observed_paise": 25966452,
+        "difference_paise": -124438222
+      },
+      {
+        "transaction_id": "b8a3e906292c259beeeab32c",
+        "page": 4,
+        "date": "2024-02-21",
+        "expected_paise": 24561301,
+        "observed_paise": 166044562,
+        "difference_paise": 141483261
+      },
+      {
+        "transaction_id": "7a3c6359bd1d69d2ac2f17e6",
+        "page": 4,
+        "date": "2024-02-28",
+        "expected_paise": 289819924,
+        "observed_paise": 25943012,
+        "difference_paise": -263876912
+      },
+      {
+        "transaction_id": "52fa27ddb865e9dc761c12f5",
+        "page": 4,
+        "date": "2024-02-28",
+        "expected_paise": 25935532,
+        "observed_paise": 25958972,
+        "difference_paise": 23440
+      },
+      {
+        "transaction_id": "52a0841e8d662db5bbdbe9d8",
+        "page": 4,
+        "date": "2024-02-28",
+        "expected_paise": 25921551,
+        "observed_paise": 25905591,
+        "difference_paise": -15960
+      },
+      {
+        "transaction_id": "2908fea2aa522821bf2b3850",
+        "page": 4,
+        "date": "2024-02-29",
+        "expected_paise": 33291912,
+        "observed_paise": 297222205,
+        "difference_paise": 263930293
+      },
+      {
+        "transaction_id": "a560a80d68535839ce2d4ff8",
+        "page": 4,
+        "date": "2024-03-04",
+        "expected_paise": 413337672,
+        "observed_paise": 80206340,
+        "difference_paise": -333131332
+      },
+      {
+        "transaction_id": "9b53f30734c3e8d76e02a8ce",
+        "page": 4,
+        "date": "2024-03-04",
+        "expected_paise": 79521349,
+        "observed_paise": 420039002,
+        "difference_paise": 340517653
+      },
+      {
+        "transaction_id": "23c28d12a2b8f1a5a6ef7dce",
+        "page": 5,
+        "date": "2024-03-20",
+        "expected_paise": 567021349,
+        "observed_paise": 11025017,
+        "difference_paise": -555996332
+      },
+      {
+        "transaction_id": "21501bb13fc634bb6fa25636",
+        "page": 5,
+        "date": "2024-03-20",
+        "expected_paise": -85793434,
+        "observed_paise": 485083472,
+        "difference_paise": 570876906
+      },
+      {
+        "transaction_id": "9911e1f9cf6ba0a0a404228d",
+        "page": 6,
+        "date": "2024-03-28",
+        "expected_paise": 87534420,
+        "observed_paise": 10952796,
+        "difference_paise": -76581624
+      },
+      {
+        "transaction_id": "b858cf4815768522198b87f6",
+        "page": 6,
+        "date": "2024-03-28",
+        "expected_paise": 10915428,
+        "observed_paise": 11011037,
+        "difference_paise": 95609
+      }
+    ],
+    "status": "incomplete"
+  }
+}
+digital_type1_00001.pdf {
+  "pages": 6,
+  "rows": 162,
+  "page_statuses": [
+    {
+      "page": 1,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 13,
+      "errors": []
+    },
+    {
+      "page": 2,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 3,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 4,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 5,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 33,
+      "errors": []
+    },
+    {
+      "page": 6,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 17,
+      "errors": []
+    }
+  ],
+  "reconciliation": {
+    "total_credits_paise": 60780188,
+    "total_debits_paise": 67325951,
+    "computed_closing_paise": -632591,
+    "reported_closing_paise": 2166182,
+    "closing_discrepancy_paise": 2798773,
+    "last_row_matches_closing": true,
+    "row_errors": [
+      {
+        "transaction_id": "b3b7208aacf0825999ae8356",
+        "page": 2,
+        "date": "2024-01-09",
+        "expected_paise": 2860109,
+        "observed_paise": 2038659,
+        "difference_paise": -821450
+      },
+      {
+        "transaction_id": "57d14905df15816c59873c55",
+        "page": 2,
+        "date": "2024-01-11",
+        "expected_paise": 2349028,
+        "observed_paise": 3305238,
+        "difference_paise": 956210
+      },
+      {
+        "transaction_id": "747c094c4b810a093c0773d6",
+        "page": 2,
+        "date": "2024-01-20",
+        "expected_paise": -900455,
+        "observed_paise": 990988,
+        "difference_paise": 1891443
+      },
+      {
+        "transaction_id": "d61867a0109619b6b789261e",
+        "page": 2,
+        "date": "2024-01-20",
+        "expected_paise": 1088947,
+        "observed_paise": 245175,
+        "difference_paise": -843772
+      },
+      {
+        "transaction_id": "2285545c5456c1459aed76c5",
+        "page": 3,
+        "date": "2024-01-31",
+        "expected_paise": 1756705,
+        "observed_paise": 2130812,
+        "difference_paise": 374107
+      },
+      {
+        "transaction_id": "b9e028885eee93025d846d02",
+        "page": 3,
+        "date": "2024-01-31",
+        "expected_paise": 2091176,
+        "observed_paise": 1752439,
+        "difference_paise": -338737
+      },
+      {
+        "transaction_id": "1ccdc63a7be0f1d24c1eb5fb",
+        "page": 3,
+        "date": "2024-02-09",
+        "expected_paise": -51266,
+        "observed_paise": 655720,
+        "difference_paise": 706986
+      },
+      {
+        "transaction_id": "017fc7e649f5f377ebe30ad2",
+        "page": 3,
+        "date": "2024-02-09",
+        "expected_paise": 698929,
+        "observed_paise": 327211,
+        "difference_paise": -371718
+      },
+      {
+        "transaction_id": "2be719664fa2c103e8e0d4b2",
+        "page": 4,
+        "date": "2024-02-13",
+        "expected_paise": 707509,
+        "observed_paise": 2037816,
+        "difference_paise": 1330307
+      },
+      {
+        "transaction_id": "91c67f9f6e9468a7907ec371",
+        "page": 4,
+        "date": "2024-02-14",
+        "expected_paise": 1854760,
+        "observed_paise": 617449,
+        "difference_paise": -1237311
+      },
+      {
+        "transaction_id": "06f3cad4925d2cde2078b75b",
+        "page": 4,
+        "date": "2024-02-20",
+        "expected_paise": 9334008,
+        "observed_paise": -391951,
+        "difference_paise": -9725959
+      },
+      {
+        "transaction_id": "55293c3d35b74ed52a866b5a",
+        "page": 4,
+        "date": "2024-02-21",
+        "expected_paise": -381283,
+        "observed_paise": 10392347,
+        "difference_paise": 10773630
+      },
+      {
+        "transaction_id": "8a1a152130ee296faa442224",
+        "page": 4,
+        "date": "2024-02-26",
+        "expected_paise": 22499401,
+        "observed_paise": -567909,
+        "difference_paise": -23067310
+      },
+      {
+        "transaction_id": "b54bcba43d3a61612ab3ae36",
+        "page": 4,
+        "date": "2024-02-26",
+        "expected_paise": -6687777,
+        "observed_paise": 16555491,
+        "difference_paise": 23243268
+      },
+      {
+        "transaction_id": "3ae1c03b8b77dbbdef054da5",
+        "page": 5,
+        "date": "2024-02-28",
+        "expected_paise": 6100001,
+        "observed_paise": -601636,
+        "difference_paise": -6701637
+      },
+      {
+        "transaction_id": "13832164548a602fe7d8e411",
+        "page": 5,
+        "date": "2024-02-29",
+        "expected_paise": -3329326,
+        "observed_paise": 3435796,
+        "difference_paise": 6765122
+      },
+      {
+        "transaction_id": "cfb2a6b0b92a74273fc70da2",
+        "page": 5,
+        "date": "2024-03-15",
+        "expected_paise": 3034661,
+        "observed_paise": 2173419,
+        "difference_paise": -861242
+      },
+      {
+        "transaction_id": "a16ff99cbdc75afc2503f49d",
+        "page": 5,
+        "date": "2024-03-15",
+        "expected_paise": 2247731,
+        "observed_paise": 2973370,
+        "difference_paise": 725639
+      },
+      {
+        "transaction_id": "b7be60c250c7ace661374827",
+        "page": 6,
+        "date": "2024-03-28",
+        "expected_paise": 5587852,
+        "observed_paise": -632591,
+        "difference_paise": -6220443
+      },
+      {
+        "transaction_id": "bf7b53e63b8d62690f59f9ee",
+        "page": 6,
+        "date": "2024-03-30",
+        "expected_paise": -2753180,
+        "observed_paise": 3468460,
+        "difference_paise": 6221640
+      }
+    ],
+    "status": "discrepancy"
+  }
+}

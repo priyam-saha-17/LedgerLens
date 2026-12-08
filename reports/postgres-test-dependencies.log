@@ -1,0 +1,14 @@
+Collecting pgserver==0.1.4
+  Downloading pgserver-0.1.4-cp312-cp312-macosx_11_0_arm64.whl.metadata (5.0 kB)
+Collecting fasteners>=0.19 (from pgserver==0.1.4)
+  Downloading fasteners-0.20-py3-none-any.whl.metadata (4.8 kB)
+Requirement already satisfied: platformdirs>=4.0.0 in ./.venv/lib/python3.12/site-packages (from pgserver==0.1.4) (4.14.0)
+Requirement already satisfied: psutil>=5.9.0 in ./.venv/lib/python3.12/site-packages (from pgserver==0.1.4) (7.2.2)
+Downloading pgserver-0.1.4-cp312-cp312-macosx_11_0_arm64.whl (9.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.8/9.8 MB 5.7 MB/s eta 0:00:00
+Downloading fasteners-0.20-py3-none-any.whl (18 kB)
+Installing collected packages: fasteners, pgserver
+Successfully installed fasteners-0.20 pgserver-0.1.4
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /Users/priyam/Documents/ChatGPT/azentio.ai LedgerLens/.venv/bin/python -m pip install --upgrade pip

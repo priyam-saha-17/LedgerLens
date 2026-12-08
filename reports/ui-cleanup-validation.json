@@ -1,0 +1,28 @@
+{
+  "scope": "UI-only simplification",
+  "navigation": [
+    "Overview",
+    "Transactions",
+    "Incidents"
+  ],
+  "overview": [
+    "Money in",
+    "Money out",
+    "Net movement",
+    "Needs review"
+  ],
+  "technical_details": "Model performance and scores removed from product screens; evaluation notebooks and reports retained.",
+  "rules": "Plain-language How alerts work guide preserves current triggers and INR defaults.",
+  "checks": [
+    "Production frontend build",
+    "Statement selection and Arabic currency totals",
+    "Balance-check dialog and source links",
+    "Arabic transaction search",
+    "Category review dialog",
+    "Escape-to-close and focus return",
+    "Incident status and statement filter rendering",
+    "Plain-language alert guide"
+  ],
+  "data_mutations_during_ui_checks": false,
+  "backend_and_model_files_changed": false
+}

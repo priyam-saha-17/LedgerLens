@@ -1,0 +1,15 @@
+{
+  "main_workspace_empty": true,
+  "isolated_browser_upload": {
+    "customer_id": "DEMO-CUST-001",
+    "statements_uploaded": 2,
+    "reconciliation": "passed",
+    "aml_scoring": "passed"
+  },
+  "tests": "69 passed",
+  "frontend_build": "passed",
+  "customer_dropdown": "Customer ID; individual statement selection by period/account",
+  "duplicates": "customer-scoped",
+  "batch_limit": 20,
+  "per_file_limit_mb": 30
+}

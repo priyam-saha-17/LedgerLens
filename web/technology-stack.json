@@ -1,0 +1,56 @@
+{
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "tesseract": "5.5.4",
+  "packages": {
+    "fastapi": "0.162.0",
+    "uvicorn": "0.54.0",
+    "xgboost": "3.4.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "2.2.3",
+    "joblib": "1.6.0",
+    "pdfplumber": "0.11.9",
+    "pypdfium2": "5.13.0",
+    "pytesseract": "0.3.13",
+    "opencv-python": "5.0.0.93",
+    "Babel": "2.18.0",
+    "openpyxl": "3.1.5",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "matplotlib": "3.11.2",
+    "python-multipart": "0.0.32",
+    "imbalanced-learn": "0.14.2",
+    "psycopg": "3.3.9"
+  },
+  "frontend": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "6.4.5",
+    "lucide-react": "0.468.0"
+  },
+  "models": {
+    "classifier": {
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "n_estimators": 80,
+      "scale_pos_weight": null,
+      "class": "xgboost.sklearn.XGBClassifier",
+      "prediction_rounds": 80,
+      "raw_features": 9
+    },
+    "aml": {
+      "max_depth": 8,
+      "learning_rate": 0.08,
+      "n_estimators": 1000,
+      "scale_pos_weight": 991.83469636332,
+      "class": "xgboost.sklearn.XGBClassifier",
+      "prediction_rounds": 51,
+      "raw_features": 18,
+      "threshold": 0.9711941480636597,
+      "encoded_features": 82
+    }
+  }
+}

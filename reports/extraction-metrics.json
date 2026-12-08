@@ -1,0 +1,42 @@
+{
+  "type1": {
+    "source_annotation_rows": 162,
+    "accepted_rows": 162,
+    "expected_rows_with_amount": 162,
+    "row_count_matches": true,
+    "accepted_row_coverage": 1.0,
+    "compared_fields": 648,
+    "exact_field_matches": 648,
+    "exact_field_match_rate": 1.0,
+    "mismatches": [],
+    "unaccepted_source_rows": [],
+    "note": "Comparison covers date/debit/credit/balance on accepted rows of two synthetic digital samples. Type 2 aligns by transaction reference, not row position. Blank-amount source rows remain explicit extraction errors even if JSON annotations encode zero. Not an OCR or general-layout benchmark."
+  },
+  "type2": {
+    "source_annotation_rows": 161,
+    "accepted_rows": 160,
+    "expected_rows_with_amount": 161,
+    "row_count_matches": false,
+    "accepted_row_coverage": 0.9937888198757764,
+    "compared_fields": 640,
+    "exact_field_matches": 640,
+    "exact_field_match_rate": 1.0,
+    "mismatches": [],
+    "unaccepted_source_rows": [
+      {
+        "transaction_id": "S74004038",
+        "date": "08/02/2024",
+        "value_date": "08/02/2024",
+        "txn_posted_date": "08/02/2024 01:26:29 PM",
+        "cheque_no": "-",
+        "description": "FAILED-INSUFFICIENT FUNDS-CASH WITHDRAWAL-Karthik Menon",
+        "cr_dr": "DR",
+        "transaction_amount": 0.0,
+        "available_balance": 3112885.59,
+        "branch_code": "5749",
+        "failed": true
+      }
+    ],
+    "note": "Comparison covers date/debit/credit/balance on accepted rows of two synthetic digital samples. Type 2 aligns by transaction reference, not row position. Blank-amount source rows remain explicit extraction errors even if JSON annotations encode zero. Not an OCR or general-layout benchmark."
+  }
+}

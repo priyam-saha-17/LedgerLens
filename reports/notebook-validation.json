@@ -1,0 +1,26 @@
+[
+  {
+    "notebook": "notebooks/01_transaction_classification.ipynb",
+    "executed_cells": 8,
+    "outputs": 16,
+    "plots": 2,
+    "errors": 0
+  },
+  {
+    "notebook": "notebooks/02_aml_risk.ipynb",
+    "executed_cells": 8,
+    "outputs": 22,
+    "plots": 1,
+    "errors": 0
+  },
+  {
+    "artifact": "models/aml.joblib",
+    "sha256": "ed0fcc7fe1a047c6a81cbf2246c33e1bc550bee71609cb2f05485883666ad15f",
+    "required_keys": "passed"
+  },
+  {
+    "artifact": "models/classifier.joblib",
+    "sha256": "fc0a8e5674ce92e8160a4cba9d515ee18dced320c764063f4db79be8ac002fc7",
+    "required_keys": "passed"
+  }
+]

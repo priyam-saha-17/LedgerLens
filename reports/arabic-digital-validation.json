@@ -1,0 +1,107 @@
+{
+  "id": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+  "filename": "arabic_aed_digital.pdf",
+  "account": {
+    "holder": "عميل تجريبي",
+    "account_number": "DEMO-AED-001",
+    "country": "UAE",
+    "bank_name": "كشف حساب اصطناعي — بنك تجريبي",
+    "currency": "AED",
+    "minor_unit": 2,
+    "currency_source": "document",
+    "currency_raw": "AED",
+    "schema_version": 2,
+    "language": "ar",
+    "ocr_languages": "ara+eng",
+    "number_locale": "auto",
+    "date_order": "DMY",
+    "opening_balance_paise": 100000,
+    "closing_balance_paise": 550000,
+    "period_start": "2024-01-01",
+    "period_end": "2024-01-31"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "status": "processed",
+      "method": "digital_table",
+      "rows": 2,
+      "errors": []
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2024-01-01",
+      "timestamp_raw": "01/01/2024",
+      "description": "راتب شهري",
+      "debit_paise": 0,
+      "credit_paise": 500000,
+      "balance_paise": 600000,
+      "debit_minor": 0,
+      "credit_minor": 500000,
+      "balance_minor": 600000,
+      "currency": "AED",
+      "reference": "",
+      "id": "66e9de0353ff91e55a9613b1",
+      "statement_id": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+      "page": 1,
+      "row": 1,
+      "bbox": [
+        42.52,
+        374.17499999999995,
+        552.757,
+        408.18999999999994
+      ],
+      "raw_cells": [
+        "٦,٠٠٠.٠٠",
+        "٥,٠٠٠.٠٠",
+        "",
+        "يرهش بتار",
+        "٠١/٠١/٢٠٢٤"
+      ],
+      "extraction_method": "digital_table"
+    },
+    {
+      "date": "2024-01-02",
+      "timestamp_raw": "02/01/2024",
+      "description": "إيجار شهري",
+      "debit_paise": 50000,
+      "credit_paise": 0,
+      "balance_paise": 550000,
+      "debit_minor": 50000,
+      "credit_minor": 0,
+      "balance_minor": 550000,
+      "currency": "AED",
+      "reference": "",
+      "id": "31e1a61604a2d318b84e3bfe",
+      "statement_id": "1511ddd600de0eec8877e74cadd8429e21225f9913e39354f81c000bb4e9d366",
+      "page": 1,
+      "row": 2,
+      "bbox": [
+        42.52,
+        408.18999999999994,
+        552.757,
+        442.2099999999999
+      ],
+      "raw_cells": [
+        "٥,٥٠٠.٠٠",
+        "",
+        "٥٠٠.٠٠",
+        "يرهش راجيإ",
+        "٠٢/٠١/٢٠٢٤"
+      ],
+      "extraction_method": "digital_table"
+    }
+  ],
+  "warnings": [],
+  "reconciliation": {
+    "total_credits_paise": 500000,
+    "total_debits_paise": 50000,
+    "computed_closing_paise": 550000,
+    "reported_closing_paise": 550000,
+    "closing_discrepancy_paise": 0,
+    "last_row_matches_closing": true,
+    "row_errors": [],
+    "status": "passed"
+  }
+}

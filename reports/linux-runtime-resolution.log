@@ -1,0 +1,188 @@
+Collecting fastapi==0.162.0 (from -r requirements-runtime.txt (line 1))
+  Using cached fastapi-0.162.0-py3-none-any.whl.metadata (26 kB)
+Collecting uvicorn==0.54.0 (from -r requirements-runtime.txt (line 2))
+  Using cached uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting python-multipart==0.0.32 (from -r requirements-runtime.txt (line 3))
+  Using cached python_multipart-0.0.32-py3-none-any.whl.metadata (2.1 kB)
+Collecting numpy==2.3.5 (from -r requirements-runtime.txt (line 4))
+  Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting scipy==1.18.1 (from -r requirements-runtime.txt (line 5))
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Collecting pandas==2.2.3 (from -r requirements-runtime.txt (line 6))
+  Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (89 kB)
+Collecting xgboost-cpu==3.4.1 (from -r requirements-runtime.txt (line 7))
+  Downloading xgboost_cpu-3.4.1-py3-none-manylinux_2_28_x86_64.whl.metadata (2.5 kB)
+Collecting scikit-learn==1.9.1 (from -r requirements-runtime.txt (line 8))
+  Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+Collecting joblib==1.6.0 (from -r requirements-runtime.txt (line 9))
+  Using cached joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting pdfplumber==0.11.9 (from -r requirements-runtime.txt (line 10))
+  Downloading pdfplumber-0.11.9-py3-none-any.whl.metadata (43 kB)
+Collecting pypdfium2==5.13.0 (from -r requirements-runtime.txt (line 11))
+  Downloading pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (66 kB)
+Collecting pytesseract==0.3.13 (from -r requirements-runtime.txt (line 12))
+  Using cached pytesseract-0.3.13-py3-none-any.whl.metadata (11 kB)
+Collecting opencv-python-headless==5.0.0.93 (from -r requirements-runtime.txt (line 13))
+  Downloading opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (19 kB)
+Collecting Babel==2.18.0 (from -r requirements-runtime.txt (line 14))
+  Using cached babel-2.18.0-py3-none-any.whl.metadata (2.2 kB)
+Collecting openpyxl==3.1.5 (from -r requirements-runtime.txt (line 15))
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting psycopg==3.3.9 (from psycopg[binary]==3.3.9->-r requirements-runtime.txt (line 16))
+  Using cached psycopg-3.3.9-py3-none-any.whl.metadata (4.4 kB)
+Collecting starlette>=0.46.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Using cached starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting pydantic>=2.9.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading opentelemetry_api-1.46.1-py3-none-any.whl.metadata (1.5 kB)
+Collecting click>=7.0 (from uvicorn==0.54.0->-r requirements-runtime.txt (line 2))
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.54.0->-r requirements-runtime.txt (line 2))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r requirements-runtime.txt (line 6))
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas==2.2.3->-r requirements-runtime.txt (line 6))
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.2.3->-r requirements-runtime.txt (line 6))
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1->-r requirements-runtime.txt (line 8))
+  Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn==1.9.1->-r requirements-runtime.txt (line 8))
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting cloudpickle>=3.0 (from joblib==1.6.0->-r requirements-runtime.txt (line 9))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting pdfminer.six==20251230 (from pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading pdfminer_six-20251230-py3-none-any.whl.metadata (4.3 kB)
+Collecting Pillow>=9.1 (from pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting packaging>=21.3 (from pytesseract==0.3.13->-r requirements-runtime.txt (line 12))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting et-xmlfile (from openpyxl==3.1.5->-r requirements-runtime.txt (line 15))
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting psycopg-binary==3.3.9 (from psycopg[binary]==3.3.9->-r requirements-runtime.txt (line 16))
+  Downloading psycopg_binary-3.3.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+Collecting charset-normalizer>=2.0.0 (from pdfminer.six==20251230->pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting cryptography>=36.0.0 (from pdfminer.six==20251230->pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl.metadata (4.5 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+Collecting anyio<5,>=4.0.0 (from starlette>=0.46.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Using cached anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting idna>=2.8 (from anyio<5,>=4.0.0->starlette>=0.46.0->fastapi==0.162.0->-r requirements-runtime.txt (line 1))
+  Downloading idna-3.21-py3-none-any.whl.metadata (7.2 kB)
+Collecting cffi>=2.0.0 (from cryptography>=36.0.0->pdfminer.six==20251230->pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=36.0.0->pdfminer.six==20251230->pdfplumber==0.11.9->-r requirements-runtime.txt (line 10))
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Using cached fastapi-0.162.0-py3-none-any.whl (148 kB)
+Using cached uvicorn-0.54.0-py3-none-any.whl (87 kB)
+Using cached python_multipart-0.0.32-py3-none-any.whl (30 kB)
+Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 6.8 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 7.0 MB/s eta 0:00:00
+Downloading pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.7/12.7 MB 6.2 MB/s eta 0:00:00
+Downloading xgboost_cpu-3.4.1-py3-none-manylinux_2_28_x86_64.whl (5.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.8/5.8 MB 7.0 MB/s eta 0:00:00
+Downloading scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 5.9 MB/s eta 0:00:00
+Using cached joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading pdfplumber-0.11.9-py3-none-any.whl (60 kB)
+Downloading pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 6.0 MB/s eta 0:00:00
+Using cached pytesseract-0.3.13-py3-none-any.whl (14 kB)
+Downloading opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl (61.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 61.2/61.2 MB 6.9 MB/s eta 0:00:00
+Using cached babel-2.18.0-py3-none-any.whl (10.2 MB)
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Using cached psycopg-3.3.9-py3-none-any.whl (219 kB)
+Downloading pdfminer_six-20251230-py3-none-any.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 6.3 MB/s eta 0:00:00
+Downloading psycopg_binary-3.3.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 6.2 MB/s eta 0:00:00
+Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 6.6 MB/s eta 0:00:00
+Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 7.3 MB/s eta 0:00:00
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Using cached starlette-1.10.0-py3-none-any.whl (80 kB)
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Using cached anyio-4.16.0-py3-none-any.whl (134 kB)
+Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 7.0 MB/s eta 0:00:00
+Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Downloading idna-3.21-py3-none-any.whl (69 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Saved ./.runtime/linux-wheels/fastapi-0.162.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/uvicorn-0.54.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/python_multipart-0.0.32-py3-none-any.whl
+Saved ./.runtime/linux-wheels/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/pandas-2.2.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Saved ./.runtime/linux-wheels/xgboost_cpu-3.4.1-py3-none-manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/joblib-1.6.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pdfplumber-0.11.9-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pypdfium2-5.13.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Saved ./.runtime/linux-wheels/pytesseract-0.3.13-py3-none-any.whl
+Saved ./.runtime/linux-wheels/opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/babel-2.18.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/openpyxl-3.1.5-py2.py3-none-any.whl
+Saved ./.runtime/linux-wheels/psycopg-3.3.9-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pdfminer_six-20251230-py3-none-any.whl
+Saved ./.runtime/linux-wheels/psycopg_binary-3.3.9-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved ./.runtime/linux-wheels/annotated_doc-0.0.7-py3-none-any.whl
+Saved ./.runtime/linux-wheels/click-8.5.1-py3-none-any.whl
+Saved ./.runtime/linux-wheels/cloudpickle-3.1.3-py3-none-any.whl
+Saved ./.runtime/linux-wheels/h11-0.16.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/narwhals-2.30.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/opentelemetry_api-1.46.1-py3-none-any.whl
+Saved ./.runtime/linux-wheels/packaging-26.4-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/pydantic-2.14.4-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved ./.runtime/linux-wheels/python_dateutil-4.0.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pytz-2026.6-py2.py3-none-any.whl
+Saved ./.runtime/linux-wheels/starlette-1.10.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/threadpoolctl-3.8.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/typing_extensions-4.16.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/typing_inspection-0.4.5-py3-none-any.whl
+Saved ./.runtime/linux-wheels/tzdata-2026.6-py2.py3-none-any.whl
+Saved ./.runtime/linux-wheels/et_xmlfile-2.0.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/annotated_types-0.8.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/anyio-4.16.0-py3-none-any.whl
+Saved ./.runtime/linux-wheels/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl
+Saved ./.runtime/linux-wheels/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl
+Saved ./.runtime/linux-wheels/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+Saved ./.runtime/linux-wheels/idna-3.21-py3-none-any.whl
+Saved ./.runtime/linux-wheels/pycparser-3.12-py3-none-any.whl
+Successfully downloaded fastapi uvicorn python-multipart numpy scipy pandas xgboost-cpu scikit-learn joblib pdfplumber pypdfium2 pytesseract opencv-python-headless Babel openpyxl psycopg pdfminer.six psycopg-binary annotated-doc click cloudpickle h11 narwhals opentelemetry-api packaging Pillow pydantic pydantic-core python-dateutil pytz starlette threadpoolctl typing-extensions typing-inspection tzdata et-xmlfile annotated-types anyio charset-normalizer cryptography cffi idna pycparser
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /Users/priyam/Documents/ChatGPT/azentio.ai LedgerLens/.venv/bin/python -m pip install --upgrade pip

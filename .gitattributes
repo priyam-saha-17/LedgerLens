@@ -1,0 +1,10 @@
+*.pdf binary
+*.png binary
+*.joblib binary
+*.traineddata binary
+*.json text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.css text eol=lf
+*.md text eol=lf

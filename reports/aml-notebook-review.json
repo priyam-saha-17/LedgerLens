@@ -1,0 +1,30 @@
+{
+  "reference": "https://www.kaggle.com/code/gbiamgaurav/aml-prediction",
+  "author": "Gaurav Bhattacharya",
+  "version": 5,
+  "license": "Apache-2.0",
+  "adopted": [
+    "Log-transform transaction amounts",
+    "Extract calendar features",
+    "Ordinal encoding with unknown-category support",
+    "Robust scaling",
+    "XGBoost depth and learning-rate grid",
+    "Minority oversampling, adapted to SMOTENC for mixed feature types",
+    "Recall-oriented threshold evaluation"
+  ],
+  "corrected": [
+    "The reference drops Time and Date but leaves Laundering_type in X; v2 excludes this target-derived field",
+    "Raw account IDs are excluded because they are unavailable as reliable statement-inference features",
+    "The reference later splits X_train_os after SMOTE; v2 never evaluates on oversampled rows",
+    "SMOTENC and preprocessing are fitted inside each tuning fold",
+    "Threshold is chosen on a separate validation window instead of the test ROC curve",
+    "The full source file is used; the training-only tuning sample is not the final fit dataset",
+    "Absolute year is omitted to avoid treating future statement years as learned account behaviour"
+  ],
+  "compatibility": {
+    "artifact": "models/aml.joblib",
+    "preserved_keys": ["model", "preprocessor", "threshold", "features"],
+    "inference_dependencies": "scikit-learn and XGBoost only; SMOTENC is not embedded in the inference artifact",
+    "rollback_artifact": "models/archive/aml-v1.joblib"
+  }
+}

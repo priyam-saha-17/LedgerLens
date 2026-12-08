@@ -11,6 +11,8 @@ services:
     healthCheckPath: /api/health
     autoDeployTrigger: "off"
     envVars:
+      - key: LEDGERLENS_PUBLIC_DEMO
+        value: "true"
       - key: LEDGERLENS_DATABASE_URL
         sync: false
       - key: LEDGERLENS_ACCESS_USER

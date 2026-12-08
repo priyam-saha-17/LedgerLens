@@ -30,7 +30,8 @@ async def deployment_access(request,call_next):
     user=os.environ.get('LEDGERLENS_ACCESS_USER','')
     password=os.environ.get('LEDGERLENS_ACCESS_PASSWORD','')
     if request.url.path=='/api/health':return await call_next(request)
-    if user or password or os.environ.get('RENDER')=='true':
+    public_demo=os.environ.get('LEDGERLENS_PUBLIC_DEMO','').lower()=='true'
+    if not public_demo and (user or password or os.environ.get('RENDER')=='true'):
         if not user or not password:
             return JSONResponse({'detail':'Deployment access credentials have not been configured'},status_code=503)
         try:

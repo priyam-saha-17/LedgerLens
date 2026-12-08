@@ -10,6 +10,7 @@ def client(tmp_path,monkeypatch):
     monkeypatch.setattr(store,'DATABASE_URL','');monkeypatch.setattr(store,'DB_PATH',str(tmp_path/'test.db'))
     monkeypatch.setenv('LEDGERLENS_UPLOAD_DIR',str(tmp_path/'uploads'))
     monkeypatch.delenv('RENDER',raising=False)
+    monkeypatch.delenv('LEDGERLENS_PUBLIC_DEMO',raising=False)
     monkeypatch.delenv('LEDGERLENS_ACCESS_USER',raising=False);monkeypatch.delenv('LEDGERLENS_ACCESS_PASSWORD',raising=False)
     store.init();return TestClient(app)
 
@@ -39,6 +40,16 @@ def test_hosted_demo_requires_configured_access(client,monkeypatch):
 def test_local_access_stays_compatible(client):
     assert client.get('/api/statements').status_code==200
     assert client.get('/api/health').json()['database']=='sqlite'
+
+def test_public_demo_does_not_require_browser_login(client,monkeypatch):
+    monkeypatch.setenv('RENDER','true')
+    monkeypatch.setenv('LEDGERLENS_PUBLIC_DEMO','true')
+    monkeypatch.setenv('LEDGERLENS_ACCESS_USER','previous-user')
+    monkeypatch.setenv('LEDGERLENS_ACCESS_PASSWORD','previous-password')
+    response=client.get('/api/customers')
+    assert response.status_code==200
+    assert 'www-authenticate' not in response.headers
+    assert response.headers['cache-control']=='no-store'
 
 def test_render_startup_requires_database(client,monkeypatch):
     monkeypatch.setenv('RENDER','true')

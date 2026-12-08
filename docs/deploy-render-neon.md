@@ -60,6 +60,12 @@ original source files; new uploads also save source bytes in the database.
 
 ## Deployment access
 
+The current Blueprint sets `LEDGERLENS_PUBLIC_DEMO=true`, as requested for the
+public demo. This bypasses browser authentication, including any existing access
+credentials. Everyone with the URL can view uploaded statements and operate the
+shared incident register. Use fictional/public sample documents for this demo.
+Set this flag to `false` to restore the protected configuration described below.
+
 Set `LEDGERLENS_ACCESS_USER` and `LEDGERLENS_ACCESS_PASSWORD` on the new service.
 The Blueprint supplies username `ledgerlens` and generates a random password.
 Retrieve the password from your own Render environment settings. The browser

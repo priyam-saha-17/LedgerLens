@@ -1,158 +1,117 @@
 # LedgerLens
 
-Local Level 1 bank-statement analysis prototype for the supplied challenge.
-Python/FastAPI + React/Vite + XGBoost, with SQLite locally and PostgreSQL for
-deployment. Financial arithmetic uses integer source-currency minor units.
-This is a working prototype, not an automated
-credit-decision system.
+Upload bank statements, review cash flow and transaction categories, and track potential AML risks in one dashboard.
 
-## Deploy
+**[Open the live demo](https://ledgerlens-bq6s.onrender.com/)** · [Sample statements](data/samples) · [Model notebooks](notebooks)
 
-See [Render + Neon deployment](docs/deploy-render-neon.md). The repository includes
-a Dockerfile, a separate LedgerLens Render Blueprint, PostgreSQL storage and
-bundled demonstration statements. Use resources dedicated to LedgerLens.
+The demo is public and uses a shared incident register. Use the supplied public or fictional samples rather than private financial documents. The free Render service may take a minute to wake up.
 
-## Run
+## Try it
 
-From this directory:
+1. Open the demo and click **Upload statement**.
+2. Enter a **customer ID** and **account holder name**, then select one or more statements.
+3. Review the **Overview**, inspect **Transactions**, and follow up on **Incidents**.
+4. Open **How it works** to see the exact rules, models and technology used.
+
+Supported uploads: PDF, CSV, Excel and JSON. Statements are grouped by customer ID; the dashboard shows the selected statement. Digital and scanned Arabic/AED fixtures are included alongside English/INR samples. Other languages and layouts may require review.
+
+## Screenshots
+
+Captured from the deployed app using the supplied demonstration statements.
+
+### Overview
+
+Money in, money out, net movement, monthly cash flow and items needing review.
+
+![Overview dashboard](docs/screenshots/overview.png)
+
+### Transactions
+
+Search transactions, filter categories, open the source document and review predictions.
+
+![Transaction review](docs/screenshots/transactions.png)
+
+### Incidents
+
+Review rule-based alerts and potential AML risks, update statuses and retain review history.
+
+![Incident register](docs/screenshots/incidents.png)
+
+### How it works
+
+The extraction flow, exact technology stack, review rules and ML models.
+
+![Rules and machine learning explanation](docs/screenshots/how-it-works.png)
+
+## Run locally
+
+Requires **Python 3.12**, **Node.js 22**, **Git** and **Tesseract OCR**. These commands are for macOS or Linux.
+
+Install system dependencies:
 
 ```sh
+# macOS
+brew install tesseract libomp
+
+# Ubuntu / Debian (use this instead of the macOS command)
+sudo apt-get update
+sudo apt-get install -y tesseract-ocr libgomp1
+```
+
+Clone and install:
+
+```sh
+git clone https://github.com/priyam-saha-17/LedgerLens.git
+cd LedgerLens
 python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-# macOS: XGBoost also requires `brew install libomp`
-npm install --prefix web
-npm run build --prefix web
-.venv/bin/python -m uvicorn ledgerlens.api:app --host 127.0.0.1 --port 8765
-```
-
-Open <http://127.0.0.1:8765>. API documentation: <http://127.0.0.1:8765/docs>.
-The current workspace already has its environment, trained classifier, and built
-frontend. The bundled Codex Python 3.12 runtime was used during development.
-`requirements-lock.txt` records the project-installed packages; base PDF/pandas
-dependencies came from the bundled runtime and are listed in requirements.txt.
-
-For frontend development, `npm run dev --prefix web` starts port 5174 and
-proxies API requests to port 8765. Rebuild and restart the backend after changing
-frontend output or replacing model feature code/artifacts.
-
-## Implemented flows
-
-- Upload AgamiAI Digital Type 1 / Type 2 PDFs, CSV, XLSX, or JSON.
-- Preserve statement ID, page, row, table bounding box, and original cells.
-- Reject ambiguous financial values and show failed rows/pages explicitly.
-- Check every running-balance step and opening + credits - debits = closing.
-- Predict eight classes with a small XGBoost model; show score and evidence.
-- Correct categories with a reason; retain original predictions and all edits.
-- Recalculate monthly credits/debits, estimated income, obligations, cash flow,
-  and observed balance trends, with transaction-level breakdowns.
-- Pair refunds/reversals only with an exact opposing amount, shared reference,
-  and compatible date; ambiguous pairs remain unpaired.
-- Detect repeated file hashes and flag overlapping account statement periods.
-  Indicators are per statement, so overlaps are not silently aggregated twice.
-- Create persistent review incidents; investigate, resolve, close, and reopen
-  with a mandatory note and audit history.
-- Display measured classification and AML reports when their artifacts exist.
-
-## Data and training
-
-Synthetic generator: https://github.com/mbazouz/synthetic-bank-dataset
-Pinned commit: `7418fa18ebc261c81a0133ead633d63e84a03cf9`.
-The user confirmed this is an educational/noncommercial prototype and approved
-Indian localisation. The upstream PolyForm Noncommercial licence still applies;
-commercial use requires a separate licence. The upstream checkout is ignored
-by this repository; retain its LICENSE and NOTICE when redistributing it.
-
-Reproduce the classification data:
-
-```sh
-git clone https://github.com/mbazouz/synthetic-bank-dataset.git vendor/synthetic-bank-dataset
-git -C vendor/synthetic-bank-dataset checkout 7418fa18ebc261c81a0133ead633d63e84a03cf9
-PYTHONPATH=vendor/synthetic-bank-dataset .venv/bin/python -m bank_gen.main --country uk --customers 120 --start 2024-01-01 --end 2024-12-31 --seed 4242 --output data/generated/upstream --format csv
-.venv/bin/python -m scripts.build_training_data
-.venv/bin/python -m scripts.train_classifier
-```
-
-The adapter uses upstream semantic gold labels, adds Indian narrations and
-missing Level 1 scenarios, and uses a documented synthetic amount scale. It is
-not a validated Indian banking simulator. Customer splits prevent the same
-customer appearing in training and evaluation; one narration family is also
-withheld. Synthetic evaluation informed model refinement, so metrics are
-development metrics. The initial failed template-dependent baseline is kept
-in `reports/classification-baseline-metrics.json`. The final small model uses
-seven explicit narration concepts, direction and log amount, so perfect
-synthetic scores are expected to overstate generalisation. Independent
-human-labelled statement evaluation is still required.
-
-AML data: https://www.kaggle.com/datasets/berkanoztas/synthetic-transaction-monitoring-dataset-aml
-
-```sh
-.venv/bin/python -m scripts.download_saml
-.venv/bin/python -m scripts.train_aml --csv data/SAML-D.csv
-```
-
-The downloader resumes byte ranges, validates the complete ZIP's member CRCs,
-and only then extracts the CSV. No AML model is trained on the partial archive.
-The trainer uses the full input, a chronological train/validation/test split,
-class weighting, and a threshold selected on validation only. Target,
-laundering typology, and account IDs are excluded from input features. Reports
-include PR-AUC, precision, recall, F1, ROC-AUC, false-positive/alert rates,
-confusion counts, class prevalence, time boundaries, and source hash.
-
-The command above retains the original v1 baseline for reproducibility. For
-the notebook-inspired retraining pipeline, use `scripts.train_aml_v2`, then
-`scripts.refine_aml_v2`; see [AML v2 training and compatibility](docs/aml-v2-training.md)
-for the full evaluation and atomic-promotion commands. The original notebook's
-label-derived field and oversampled test split are excluded. The inference
-bundle retains its original required dictionary keys and stable joblib path.
-
-## Verification
-
-```sh
-.venv/bin/python -m scripts.validate_samples
-.venv/bin/python -m pytest -q tests
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci --prefix web
 npm run build --prefix web
 ```
 
-See reports/ for source extraction, measured model results and test logs.
+Start the app:
 
-## Current boundaries
+```sh
+source .venv/bin/activate
+python -m uvicorn ledgerlens.api:app --host 127.0.0.1 --port 8765
+```
 
-- Digital tables support shared multilingual headings and configurable column maps.
-  Local Tesseract reconstructs ruled scanned tables. Synthetic Arabic digital and
-  scanned AED statements are validated; other layouts and poor scans require review.
-- Missing amounts, including a failed withdrawal in sample Type 2, remain
-  explicit unresolved source content. A discrepancy does not prove fraud.
-- Period endpoints and no-transaction months cannot establish complete coverage.
-- Account ownership cannot be proven from a SELF narration; transfers are
-  review candidates. Narration classes do not prove genuine sustainable income.
-- Estimated income is qualifying salary/business credits after exclusions,
-  not a guaranteed sustainable-income estimate. Observed balances are not
-  daily-average balances. Thresholds for review rules are prototype settings.
-- Source PDFs and the SQLite database persist locally under data/. No login,
-  multi-user isolation, encryption-at-rest, or hosted deployment is implemented.
-  Bind to localhost for this prototype.
-- Currency comes from the document or explicit confirmation. Amounts use exact
-  source-currency minor units, with no FX conversion. Missing countries remain
-  unknown on new statements. Legacy INR records retain their declared India scope.
-  Indian domestic transfer
-  rails (UPI/NEFT/RTGS/IMPS/NACH/ECS) map to the model's ACH category. These
-  mappings and any missing time or unknown payment type remain visible per row.
-  The model score and saved validation threshold are persisted; threshold
-  breaches create model-versioned incidents, with repeated scoring preserving
-  existing closed incident states. Existing uploads can be scored with
-  `python -m scripts.backfill_aml` or POST `/api/statements/{id}/aml-score`.
-- Cross-statement consolidation and missing-period coverage across many
-  uploads need additional work; current dashboards analyse one statement.
+Open **http://127.0.0.1:8765**. API docs: **http://127.0.0.1:8765/docs**. If that port is busy, choose another with `--port`.
 
-## Executed model notebooks and international statements
+The trained models and English/Arabic/Hindi OCR packs are included; no training or API key is needed. Local data is saved in `data/ledgerlens.db` using SQLite. To stop the server, press **Ctrl+C**.
 
-Customer IDs and batch statement uploads are supported in the upload screen.
-See [customer statements](docs/customer-statements.md) for limits, grouping,
-duplicate handling and API usage.
+## Stack and deployment
 
-Both [classification](notebooks/01_transaction_classification.ipynb) and
-[AML risk](notebooks/02_aml_risk.ipynb) notebooks retain executed cells, metrics,
-plots, model export checks and application inference examples. They export the
-existing `models/classifier.joblib` and `models/aml.joblib` dictionary contracts.
-See [international input and notebook notes](docs/international-statements.md)
-for OCR setup, supported inputs, limitations and reproduction commands.
+| Layer | Technology |
+|---|---|
+| Dashboard | React 19, Vite 6, plain CSS, Lucide icons |
+| API | Python 3.12, FastAPI, Uvicorn |
+| PDF and OCR | pdfplumber, pypdfium2, OpenCV, Tesseract, pytesseract |
+| Models | XGBoost, scikit-learn preprocessing, joblib artifacts |
+| Storage | SQLite locally; Neon PostgreSQL with psycopg for deployment |
+| Hosting | Render Docker service; `render.yaml` Blueprint |
+
+The Docker build serves the dashboard and API together. For your own deployment, create a separate Render service and Neon project, then set `LEDGERLENS_DATABASE_URL`. See the [Render + Neon setup guide](docs/deploy-render-neon.md) for the complete steps and public/protected access settings.
+
+## Models and further reading
+
+- [Transaction classification notebook](notebooks/01_transaction_classification.ipynb) — features, training, evaluation and saved outputs.
+- [AML risk notebook](notebooks/02_aml_risk.ipynb) — preprocessing, model selection, threshold evaluation and saved outputs.
+- [Training and data sources](docs/training-and-validation.md) — reproduction commands and licensing.
+- [Customer and batch uploads](docs/customer-statements.md) · [Currencies, languages and OCR](docs/international-statements.md).
+
+Model bundles are stored in `models/classifier.joblib` and `models/aml.joblib`. Financial calculations use integer minor units of the statement currency; currencies are not converted or combined. Alerts require analyst review and do not confirm fraud or money laundering. The models use synthetic training data and have not been independently validated for production use.
+
+The upstream synthetic-data generator uses a **PolyForm Noncommercial** licence; this is an educational/noncommercial prototype. See the [training guide](docs/training-and-validation.md) before reusing its data commercially.
+
+## Development checks
+
+After activating the virtual environment:
+
+```sh
+python -m pytest -q
+npm run build --prefix web
+```
+
+For frontend development, `npm run dev --prefix web` starts Vite at port 5174 and proxies API requests to the backend at port 8765.
